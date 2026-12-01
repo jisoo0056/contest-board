@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-01T18:33+09:00",
+ "updated": "2026-12-01T20:11+09:00",
  "contests": [
   {
    "source": "링커리어",
@@ -9218,8 +9218,7 @@
    "source": "콘테스트코리아",
    "source_id": "contestkorea",
    "targets": [
-    "일반인",
-    "청소년"
+    "일반인"
    ],
    "team": null,
    "start": "2026-11-23",
@@ -9472,6 +9471,32 @@
    "title": "이것도 부산제품이야 시민참여 공모",
    "url": "https://www.wevity.com/?c=find&s=1&gub=1&gbn=view&ix=112598",
    "form": null,
+   "categories": "기타",
+   "kind": "공모전",
+   "parser": "wevity",
+   "fields": [
+    "공공문제·정책제안"
+   ],
+   "first_seen": "2026-12-01",
+   "initial": false,
+   "detail_checked": false,
+   "last_seen": "2026-12-01",
+   "state": "open"
+  },
+  {
+   "source": "위비티",
+   "source_id": "wevity",
+   "targets": [],
+   "team": null,
+   "start": null,
+   "deadline": "2026-12-11",
+   "reward": null,
+   "org": "김천시시설관리공단",
+   "status_hint": "open",
+   "id": "wevity-112617",
+   "title": "2026년 김천시시설관리공단 재난·안전 아이디어 공모전",
+   "url": "https://www.wevity.com/?c=find&s=1&gub=1&gbn=view&ix=112617",
+   "form": "아이디어 제안",
    "categories": "기타",
    "kind": "공모전",
    "parser": "wevity",
