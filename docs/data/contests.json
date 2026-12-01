@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-30T12:41+09:00",
+ "updated": "2026-12-01T18:33+09:00",
  "contests": [
   {
    "source": "링커리어",
@@ -30,7 +30,7 @@
    "first_seen": "2026-11-25",
    "initial": true,
    "detail_checked": false,
-   "last_seen": "2026-11-30",
+   "last_seen": "2026-12-01",
    "state": "open"
   },
   {
@@ -70,7 +70,7 @@
    "first_seen": "2026-11-25",
    "initial": true,
    "detail_checked": false,
-   "last_seen": "2026-11-30",
+   "last_seen": "2026-12-01",
    "state": "open"
   },
   {
@@ -150,7 +150,7 @@
    "first_seen": "2026-11-25",
    "initial": true,
    "detail_checked": false,
-   "last_seen": "2026-11-30",
+   "last_seen": "2026-12-01",
    "state": "open"
   },
   {
@@ -182,7 +182,7 @@
    "first_seen": "2026-11-25",
    "initial": true,
    "detail_checked": false,
-   "last_seen": "2026-11-30",
+   "last_seen": "2026-12-01",
    "state": "open"
   },
   {
@@ -212,7 +212,7 @@
    "first_seen": "2026-11-25",
    "initial": true,
    "detail_checked": false,
-   "last_seen": "2026-11-30",
+   "last_seen": "2026-12-01",
    "state": "open"
   },
   {
@@ -280,7 +280,7 @@
    "first_seen": "2026-11-25",
    "initial": true,
    "detail_checked": false,
-   "last_seen": "2026-11-30",
+   "last_seen": "2026-12-01",
    "state": "open"
   },
   {
@@ -316,7 +316,7 @@
    "first_seen": "2026-11-25",
    "initial": true,
    "detail_checked": false,
-   "last_seen": "2026-11-30",
+   "last_seen": "2026-12-01",
    "state": "open"
   },
   {
@@ -355,7 +355,7 @@
    "initial": true,
    "detail_checked": false,
    "last_seen": "2026-11-30",
-   "state": "open"
+   "state": "closed"
   },
   {
    "source": "링커리어",
@@ -397,7 +397,7 @@
    "first_seen": "2026-11-25",
    "initial": true,
    "detail_checked": false,
-   "last_seen": "2026-11-30",
+   "last_seen": "2026-12-01",
    "state": "open"
   },
   {
@@ -427,7 +427,7 @@
    "first_seen": "2026-11-25",
    "initial": true,
    "detail_checked": false,
-   "last_seen": "2026-11-30",
+   "last_seen": "2026-12-01",
    "state": "open"
   },
   {
@@ -463,7 +463,7 @@
    "first_seen": "2026-11-25",
    "initial": true,
    "detail_checked": false,
-   "last_seen": "2026-11-30",
+   "last_seen": "2026-12-01",
    "state": "open"
   },
   {
@@ -494,7 +494,7 @@
    "first_seen": "2026-11-25",
    "initial": true,
    "detail_checked": false,
-   "last_seen": "2026-11-30",
+   "last_seen": "2026-12-01",
    "state": "open"
   },
   {
@@ -531,7 +531,7 @@
    "first_seen": "2026-11-25",
    "initial": true,
    "detail_checked": false,
-   "last_seen": "2026-11-30",
+   "last_seen": "2026-12-01",
    "state": "open"
   },
   {
@@ -562,7 +562,7 @@
    "first_seen": "2026-11-25",
    "initial": true,
    "detail_checked": false,
-   "last_seen": "2026-11-30",
+   "last_seen": "2026-12-01",
    "state": "open"
   },
   {
@@ -592,8 +592,8 @@
    "first_seen": "2026-11-25",
    "initial": true,
    "detail_checked": false,
-   "last_seen": "2026-11-30",
-   "state": "upcoming"
+   "last_seen": "2026-12-01",
+   "state": "open"
   },
   {
    "source": "링커리어",
@@ -623,7 +623,7 @@
    "initial": true,
    "detail_checked": false,
    "last_seen": "2026-11-30",
-   "state": "open"
+   "state": "closed"
   },
   {
    "source": "링커리어",
@@ -653,7 +653,7 @@
    "initial": true,
    "detail_checked": false,
    "last_seen": "2026-11-30",
-   "state": "open"
+   "state": "closed"
   },
   {
    "source": "링커리어",
@@ -713,7 +713,7 @@
    "first_seen": "2026-11-25",
    "initial": true,
    "detail_checked": false,
-   "last_seen": "2026-11-30",
+   "last_seen": "2026-12-01",
    "state": "open"
   },
   {
@@ -749,7 +749,7 @@
    "first_seen": "2026-11-25",
    "initial": true,
    "detail_checked": false,
-   "last_seen": "2026-11-30",
+   "last_seen": "2026-12-01",
    "state": "open"
   },
   {
@@ -786,7 +786,7 @@
    "initial": true,
    "detail_checked": false,
    "last_seen": "2026-11-30",
-   "state": "open"
+   "state": "closed"
   },
   {
    "source": "링커리어",
@@ -828,7 +828,7 @@
    "initial": true,
    "detail_checked": false,
    "last_seen": "2026-11-30",
-   "state": "open"
+   "state": "closed"
   },
   {
    "source": "링커리어",
@@ -866,7 +866,7 @@
    "initial": true,
    "detail_checked": false,
    "last_seen": "2026-11-30",
-   "state": "open"
+   "state": "closed"
   },
   {
    "source": "링커리어",
@@ -909,7 +909,7 @@
    "first_seen": "2026-11-25",
    "initial": true,
    "detail_checked": false,
-   "last_seen": "2026-11-30",
+   "last_seen": "2026-12-01",
    "state": "open"
   },
   {
@@ -946,7 +946,7 @@
    "first_seen": "2026-11-25",
    "initial": true,
    "detail_checked": false,
-   "last_seen": "2026-11-30",
+   "last_seen": "2026-12-01",
    "state": "open"
   },
   {
@@ -977,7 +977,7 @@
    "first_seen": "2026-11-25",
    "initial": true,
    "detail_checked": false,
-   "last_seen": "2026-11-30",
+   "last_seen": "2026-12-01",
    "state": "open"
   },
   {
@@ -1008,7 +1008,7 @@
    "initial": true,
    "detail_checked": false,
    "last_seen": "2026-11-30",
-   "state": "open"
+   "state": "closed"
   },
   {
    "source": "링커리어",
@@ -1037,7 +1037,7 @@
    "first_seen": "2026-11-25",
    "initial": true,
    "detail_checked": false,
-   "last_seen": "2026-11-30",
+   "last_seen": "2026-12-01",
    "state": "open"
   },
   {
@@ -1067,7 +1067,7 @@
    "first_seen": "2026-11-25",
    "initial": true,
    "detail_checked": false,
-   "last_seen": "2026-11-30",
+   "last_seen": "2026-12-01",
    "state": "open"
   },
   {
@@ -1100,7 +1100,7 @@
    "initial": true,
    "detail_checked": false,
    "last_seen": "2026-11-30",
-   "state": "open"
+   "state": "closed"
   },
   {
    "source": "링커리어",
@@ -1129,7 +1129,7 @@
    "first_seen": "2026-11-25",
    "initial": true,
    "detail_checked": false,
-   "last_seen": "2026-11-30",
+   "last_seen": "2026-12-01",
    "state": "open"
   },
   {
@@ -1204,7 +1204,7 @@
    "first_seen": "2026-11-25",
    "initial": true,
    "detail_checked": false,
-   "last_seen": "2026-11-30",
+   "last_seen": "2026-12-01",
    "state": "open"
   },
   {
@@ -1234,7 +1234,7 @@
    "first_seen": "2026-11-25",
    "initial": true,
    "detail_checked": false,
-   "last_seen": "2026-11-30",
+   "last_seen": "2026-12-01",
    "state": "open"
   },
   {
@@ -1264,7 +1264,7 @@
    "first_seen": "2026-11-25",
    "initial": true,
    "detail_checked": false,
-   "last_seen": "2026-11-30",
+   "last_seen": "2026-12-01",
    "state": "open"
   },
   {
@@ -1300,7 +1300,7 @@
    "first_seen": "2026-11-25",
    "initial": true,
    "detail_checked": false,
-   "last_seen": "2026-11-30",
+   "last_seen": "2026-12-01",
    "state": "open"
   },
   {
@@ -1344,7 +1344,7 @@
    "first_seen": "2026-11-25",
    "initial": true,
    "detail_checked": false,
-   "last_seen": "2026-11-30",
+   "last_seen": "2026-12-01",
    "state": "open"
   },
   {
@@ -1374,7 +1374,7 @@
    "first_seen": "2026-11-25",
    "initial": true,
    "detail_checked": false,
-   "last_seen": "2026-11-30",
+   "last_seen": "2026-12-01",
    "state": "open"
   },
   {
@@ -1404,7 +1404,7 @@
    "first_seen": "2026-11-25",
    "initial": true,
    "detail_checked": false,
-   "last_seen": "2026-11-30",
+   "last_seen": "2026-12-01",
    "state": "open"
   },
   {
@@ -1434,7 +1434,7 @@
    "first_seen": "2026-11-25",
    "initial": true,
    "detail_checked": false,
-   "last_seen": "2026-11-30",
+   "last_seen": "2026-12-01",
    "state": "open"
   },
   {
@@ -1465,7 +1465,7 @@
    "initial": true,
    "detail_checked": false,
    "last_seen": "2026-11-30",
-   "state": "open"
+   "state": "closed"
   },
   {
    "source": "링커리어",
@@ -1495,7 +1495,7 @@
    "initial": true,
    "detail_checked": false,
    "last_seen": "2026-11-30",
-   "state": "open"
+   "state": "closed"
   },
   {
    "source": "링커리어",
@@ -1525,7 +1525,7 @@
    "initial": true,
    "detail_checked": false,
    "last_seen": "2026-11-30",
-   "state": "open"
+   "state": "closed"
   },
   {
    "source": "링커리어",
@@ -1640,7 +1640,7 @@
    "initial": true,
    "detail_checked": false,
    "last_seen": "2026-11-30",
-   "state": "open"
+   "state": "closed"
   },
   {
    "source": "링커리어",
@@ -1676,7 +1676,7 @@
    "first_seen": "2026-11-25",
    "initial": true,
    "detail_checked": false,
-   "last_seen": "2026-11-30",
+   "last_seen": "2026-12-01",
    "state": "open"
   },
   {
@@ -1716,7 +1716,7 @@
    "first_seen": "2026-11-25",
    "initial": true,
    "detail_checked": false,
-   "last_seen": "2026-11-30",
+   "last_seen": "2026-12-01",
    "state": "open"
   },
   {
@@ -1747,7 +1747,7 @@
    "initial": true,
    "detail_checked": false,
    "last_seen": "2026-11-30",
-   "state": "open"
+   "state": "closed"
   },
   {
    "source": "링커리어",
@@ -1778,7 +1778,7 @@
    "first_seen": "2026-11-25",
    "initial": true,
    "detail_checked": false,
-   "last_seen": "2026-11-30",
+   "last_seen": "2026-12-01",
    "state": "open"
   },
   {
@@ -1883,7 +1883,7 @@
    "initial": true,
    "detail_checked": false,
    "last_seen": "2026-11-30",
-   "state": "open"
+   "state": "closed"
   },
   {
    "source": "링커리어",
@@ -1920,7 +1920,7 @@
    "first_seen": "2026-11-25",
    "initial": true,
    "detail_checked": false,
-   "last_seen": "2026-11-30",
+   "last_seen": "2026-12-01",
    "state": "open"
   },
   {
@@ -1950,7 +1950,7 @@
    "first_seen": "2026-11-25",
    "initial": true,
    "detail_checked": false,
-   "last_seen": "2026-11-30",
+   "last_seen": "2026-12-01",
    "state": "open"
   },
   {
@@ -1986,7 +1986,7 @@
    "first_seen": "2026-11-25",
    "initial": true,
    "detail_checked": false,
-   "last_seen": "2026-11-30",
+   "last_seen": "2026-12-01",
    "state": "upcoming"
   },
   {
@@ -2049,7 +2049,7 @@
    "initial": true,
    "detail_checked": false,
    "last_seen": "2026-11-30",
-   "state": "open"
+   "state": "closed"
   },
   {
    "source": "링커리어",
@@ -2166,7 +2166,7 @@
    "initial": true,
    "detail_checked": false,
    "last_seen": "2026-11-30",
-   "state": "open"
+   "state": "closed"
   },
   {
    "source": "링커리어",
@@ -2270,7 +2270,7 @@
    "initial": true,
    "detail_checked": false,
    "last_seen": "2026-11-30",
-   "state": "open"
+   "state": "closed"
   },
   {
    "source": "링커리어",
@@ -2299,7 +2299,7 @@
    "first_seen": "2026-11-25",
    "initial": true,
    "detail_checked": false,
-   "last_seen": "2026-11-30",
+   "last_seen": "2026-12-01",
    "state": "open"
   },
   {
@@ -2444,7 +2444,7 @@
    "first_seen": "2026-11-25",
    "initial": true,
    "detail_checked": false,
-   "last_seen": "2026-11-30",
+   "last_seen": "2026-12-01",
    "state": "open"
   },
   {
@@ -2504,7 +2504,7 @@
    "first_seen": "2026-11-25",
    "initial": true,
    "detail_checked": false,
-   "last_seen": "2026-11-30",
+   "last_seen": "2026-12-01",
    "state": "open"
   },
   {
@@ -2578,7 +2578,7 @@
    "initial": true,
    "detail_checked": false,
    "last_seen": "2026-11-30",
-   "state": "open"
+   "state": "closed"
   },
   {
    "source": "링커리어",
@@ -2607,7 +2607,7 @@
    "first_seen": "2026-11-25",
    "initial": true,
    "detail_checked": false,
-   "last_seen": "2026-11-30",
+   "last_seen": "2026-12-01",
    "state": "open"
   },
   {
@@ -2678,7 +2678,7 @@
    "first_seen": "2026-11-25",
    "initial": true,
    "detail_checked": false,
-   "last_seen": "2026-11-30",
+   "last_seen": "2026-12-01",
    "state": "open"
   },
   {
@@ -2740,7 +2740,7 @@
    "initial": true,
    "detail_checked": false,
    "last_seen": "2026-11-30",
-   "state": "open"
+   "state": "closed"
   },
   {
    "source": "링커리어",
@@ -2771,7 +2771,7 @@
    "first_seen": "2026-11-25",
    "initial": true,
    "detail_checked": false,
-   "last_seen": "2026-11-30",
+   "last_seen": "2026-12-01",
    "state": "open"
   },
   {
@@ -2809,7 +2809,7 @@
    "initial": true,
    "detail_checked": false,
    "last_seen": "2026-11-30",
-   "state": "open"
+   "state": "closed"
   },
   {
    "source": "링커리어",
@@ -2851,7 +2851,7 @@
    "initial": true,
    "detail_checked": false,
    "last_seen": "2026-11-30",
-   "state": "open"
+   "state": "closed"
   },
   {
    "source": "링커리어",
@@ -2993,7 +2993,7 @@
    "first_seen": "2026-11-25",
    "initial": true,
    "detail_checked": false,
-   "last_seen": "2026-11-30",
+   "last_seen": "2026-12-01",
    "state": "open"
   },
   {
@@ -3032,7 +3032,7 @@
    "initial": true,
    "detail_checked": false,
    "last_seen": "2026-11-30",
-   "state": "open"
+   "state": "closed"
   },
   {
    "source": "링커리어",
@@ -3063,7 +3063,7 @@
    "initial": true,
    "detail_checked": false,
    "last_seen": "2026-11-30",
-   "state": "open"
+   "state": "closed"
   },
   {
    "source": "링커리어",
@@ -3093,7 +3093,7 @@
    "first_seen": "2026-11-25",
    "initial": true,
    "detail_checked": false,
-   "last_seen": "2026-11-30",
+   "last_seen": "2026-12-01",
    "state": "open"
   },
   {
@@ -3124,7 +3124,7 @@
    "initial": true,
    "detail_checked": false,
    "last_seen": "2026-11-30",
-   "state": "open"
+   "state": "closed"
   },
   {
    "source": "링커리어",
@@ -3154,7 +3154,7 @@
    "first_seen": "2026-11-25",
    "initial": true,
    "detail_checked": false,
-   "last_seen": "2026-11-30",
+   "last_seen": "2026-12-01",
    "state": "open"
   },
   {
@@ -3184,7 +3184,7 @@
    "first_seen": "2026-11-25",
    "initial": true,
    "detail_checked": false,
-   "last_seen": "2026-11-30",
+   "last_seen": "2026-12-01",
    "state": "open"
   },
   {
@@ -3221,7 +3221,7 @@
    "first_seen": "2026-11-25",
    "initial": true,
    "detail_checked": false,
-   "last_seen": "2026-11-30",
+   "last_seen": "2026-12-01",
    "state": "open"
   },
   {
@@ -3257,7 +3257,7 @@
    "first_seen": "2026-11-25",
    "initial": true,
    "detail_checked": false,
-   "last_seen": "2026-11-30",
+   "last_seen": "2026-12-01",
    "state": "upcoming"
   },
   {
@@ -3314,10 +3314,16 @@
    "fields": [
     "공공문제·정책제안"
    ],
+   "also": [
+    {
+     "source": "위비티",
+     "url": "https://www.wevity.com/?c=find&s=1&gub=1&gbn=view&ix=112595"
+    }
+   ],
    "first_seen": "2026-11-25",
    "initial": true,
    "detail_checked": false,
-   "last_seen": "2026-11-30",
+   "last_seen": "2026-12-01",
    "state": "open"
   },
   {
@@ -3377,7 +3383,7 @@
    "first_seen": "2026-11-25",
    "initial": true,
    "detail_checked": false,
-   "last_seen": "2026-11-30",
+   "last_seen": "2026-12-01",
    "state": "open"
   },
   {
@@ -3438,7 +3444,7 @@
    "first_seen": "2026-11-25",
    "initial": true,
    "detail_checked": false,
-   "last_seen": "2026-11-30",
+   "last_seen": "2026-12-01",
    "state": "open"
   },
   {
@@ -3468,7 +3474,7 @@
    "first_seen": "2026-11-25",
    "initial": true,
    "detail_checked": false,
-   "last_seen": "2026-11-30",
+   "last_seen": "2026-12-01",
    "state": "open"
   },
   {
@@ -3506,7 +3512,7 @@
    "first_seen": "2026-11-25",
    "initial": true,
    "detail_checked": false,
-   "last_seen": "2026-11-30",
+   "last_seen": "2026-12-01",
    "state": "open"
   },
   {
@@ -3542,7 +3548,7 @@
    "first_seen": "2026-11-25",
    "initial": true,
    "detail_checked": false,
-   "last_seen": "2026-11-30",
+   "last_seen": "2026-12-01",
    "state": "open"
   },
   {
@@ -3572,7 +3578,7 @@
    "first_seen": "2026-11-25",
    "initial": true,
    "detail_checked": false,
-   "last_seen": "2026-11-30",
+   "last_seen": "2026-12-01",
    "state": "open"
   },
   {
@@ -3603,7 +3609,7 @@
    "first_seen": "2026-11-25",
    "initial": true,
    "detail_checked": false,
-   "last_seen": "2026-11-30",
+   "last_seen": "2026-12-01",
    "state": "open"
   },
   {
@@ -3664,7 +3670,7 @@
    "first_seen": "2026-11-25",
    "initial": true,
    "detail_checked": false,
-   "last_seen": "2026-11-30",
+   "last_seen": "2026-12-01",
    "state": "open"
   },
   {
@@ -3700,7 +3706,7 @@
    "first_seen": "2026-11-25",
    "initial": true,
    "detail_checked": false,
-   "last_seen": "2026-11-30",
+   "last_seen": "2026-12-01",
    "state": "open"
   },
   {
@@ -3730,7 +3736,7 @@
    "first_seen": "2026-11-25",
    "initial": true,
    "detail_checked": false,
-   "last_seen": "2026-11-30",
+   "last_seen": "2026-12-01",
    "state": "open"
   },
   {
@@ -3842,7 +3848,7 @@
    "first_seen": "2026-11-25",
    "initial": true,
    "detail_checked": false,
-   "last_seen": "2026-11-30",
+   "last_seen": "2026-12-01",
    "state": "open"
   },
   {
@@ -3888,7 +3894,7 @@
    "first_seen": "2026-11-25",
    "initial": true,
    "detail_checked": false,
-   "last_seen": "2026-11-30",
+   "last_seen": "2026-12-01",
    "state": "open"
   },
   {
@@ -3919,7 +3925,7 @@
    "initial": true,
    "detail_checked": false,
    "last_seen": "2026-11-30",
-   "state": "open"
+   "state": "closed"
   },
   {
    "source": "링커리어",
@@ -3980,7 +3986,7 @@
    "first_seen": "2026-11-25",
    "initial": true,
    "detail_checked": false,
-   "last_seen": "2026-11-30",
+   "last_seen": "2026-12-01",
    "state": "open"
   },
   {
@@ -4010,7 +4016,7 @@
    "first_seen": "2026-11-25",
    "initial": true,
    "detail_checked": false,
-   "last_seen": "2026-11-30",
+   "last_seen": "2026-12-01",
    "state": "open"
   },
   {
@@ -4041,7 +4047,7 @@
    "initial": true,
    "detail_checked": false,
    "last_seen": "2026-11-30",
-   "state": "open"
+   "state": "closed"
   },
   {
    "source": "링커리어",
@@ -4192,7 +4198,7 @@
    "first_seen": "2026-11-25",
    "initial": true,
    "detail_checked": false,
-   "last_seen": "2026-11-30",
+   "last_seen": "2026-12-01",
    "state": "open"
   },
   {
@@ -4223,7 +4229,7 @@
    "initial": true,
    "detail_checked": false,
    "last_seen": "2026-11-30",
-   "state": "open"
+   "state": "closed"
   },
   {
    "source": "링커리어",
@@ -4260,7 +4266,7 @@
    "first_seen": "2026-11-25",
    "initial": true,
    "detail_checked": false,
-   "last_seen": "2026-11-30",
+   "last_seen": "2026-12-01",
    "state": "open"
   },
   {
@@ -4272,7 +4278,7 @@
    ],
    "team": "개인",
    "start": "2026-11-17",
-   "deadline": "2026-11-30",
+   "deadline": "2026-12-02",
    "reward": null,
    "org": "중국남방항공 주식회사",
    "status_hint": null,
@@ -4297,7 +4303,7 @@
    "first_seen": "2026-11-25",
    "initial": true,
    "detail_checked": false,
-   "last_seen": "2026-11-30",
+   "last_seen": "2026-12-01",
    "state": "open"
   },
   {
@@ -4327,7 +4333,7 @@
    "first_seen": "2026-11-25",
    "initial": true,
    "detail_checked": false,
-   "last_seen": "2026-11-30",
+   "last_seen": "2026-12-01",
    "state": "open"
   },
   {
@@ -4394,7 +4400,7 @@
    "first_seen": "2026-11-25",
    "initial": true,
    "detail_checked": false,
-   "last_seen": "2026-11-30",
+   "last_seen": "2026-12-01",
    "state": "open"
   },
   {
@@ -4424,7 +4430,7 @@
    "first_seen": "2026-11-25",
    "initial": true,
    "detail_checked": false,
-   "last_seen": "2026-11-30",
+   "last_seen": "2026-12-01",
    "state": "open"
   },
   {
@@ -4525,7 +4531,7 @@
    "initial": true,
    "detail_checked": false,
    "last_seen": "2026-11-30",
-   "state": "open"
+   "state": "closed"
   },
   {
    "source": "링커리어",
@@ -4555,7 +4561,7 @@
    "initial": true,
    "detail_checked": false,
    "last_seen": "2026-11-30",
-   "state": "open"
+   "state": "closed"
   },
   {
    "source": "링커리어",
@@ -4719,7 +4725,7 @@
    "first_seen": "2026-11-25",
    "initial": true,
    "detail_checked": false,
-   "last_seen": "2026-11-30",
+   "last_seen": "2026-12-01",
    "state": "open"
   },
   {
@@ -4866,7 +4872,7 @@
    "initial": true,
    "detail_checked": false,
    "last_seen": "2026-11-30",
-   "state": "open"
+   "state": "closed"
   },
   {
    "source": "링커리어",
@@ -4927,7 +4933,7 @@
    "first_seen": "2026-11-25",
    "initial": true,
    "detail_checked": false,
-   "last_seen": "2026-11-30",
+   "last_seen": "2026-12-01",
    "state": "open"
   },
   {
@@ -4999,7 +5005,7 @@
    "first_seen": "2026-11-25",
    "initial": true,
    "detail_checked": false,
-   "last_seen": "2026-11-30",
+   "last_seen": "2026-12-01",
    "state": "open"
   },
   {
@@ -5030,7 +5036,7 @@
    "initial": true,
    "detail_checked": false,
    "last_seen": "2026-11-30",
-   "state": "open"
+   "state": "closed"
   },
   {
    "source": "링커리어",
@@ -5090,7 +5096,7 @@
    "initial": true,
    "detail_checked": false,
    "last_seen": "2026-11-30",
-   "state": "open"
+   "state": "closed"
   },
   {
    "source": "링커리어",
@@ -5155,7 +5161,7 @@
    "first_seen": "2026-11-25",
    "initial": true,
    "detail_checked": false,
-   "last_seen": "2026-11-30",
+   "last_seen": "2026-12-01",
    "state": "open"
   },
   {
@@ -5197,7 +5203,7 @@
    "first_seen": "2026-11-25",
    "initial": true,
    "detail_checked": false,
-   "last_seen": "2026-11-30",
+   "last_seen": "2026-12-01",
    "state": "open"
   },
   {
@@ -5229,7 +5235,7 @@
    "initial": true,
    "detail_checked": false,
    "last_seen": "2026-11-30",
-   "state": "open"
+   "state": "closed"
   },
   {
    "source": "링커리어",
@@ -5259,7 +5265,7 @@
    "first_seen": "2026-11-25",
    "initial": true,
    "detail_checked": false,
-   "last_seen": "2026-11-30",
+   "last_seen": "2026-12-01",
    "state": "open"
   },
   {
@@ -5291,7 +5297,7 @@
    "first_seen": "2026-11-25",
    "initial": true,
    "detail_checked": false,
-   "last_seen": "2026-11-30",
+   "last_seen": "2026-12-01",
    "state": "open"
   },
   {
@@ -5322,7 +5328,7 @@
    "first_seen": "2026-11-25",
    "initial": true,
    "detail_checked": false,
-   "last_seen": "2026-11-30",
+   "last_seen": "2026-12-01",
    "state": "open"
   },
   {
@@ -5353,7 +5359,7 @@
    "first_seen": "2026-11-25",
    "initial": true,
    "detail_checked": false,
-   "last_seen": "2026-11-30",
+   "last_seen": "2026-12-01",
    "state": "open"
   },
   {
@@ -5383,7 +5389,7 @@
    "first_seen": "2026-11-25",
    "initial": true,
    "detail_checked": false,
-   "last_seen": "2026-11-30",
+   "last_seen": "2026-12-01",
    "state": "open"
   },
   {
@@ -5415,7 +5421,7 @@
    "first_seen": "2026-11-25",
    "initial": true,
    "detail_checked": false,
-   "last_seen": "2026-11-30",
+   "last_seen": "2026-12-01",
    "state": "open"
   },
   {
@@ -5478,7 +5484,7 @@
    "first_seen": "2026-11-25",
    "initial": true,
    "detail_checked": false,
-   "last_seen": "2026-11-30",
+   "last_seen": "2026-12-01",
    "state": "open"
   },
   {
@@ -5509,7 +5515,7 @@
    "first_seen": "2026-11-25",
    "initial": true,
    "detail_checked": false,
-   "last_seen": "2026-11-30",
+   "last_seen": "2026-12-01",
    "state": "open"
   },
   {
@@ -5548,7 +5554,7 @@
    "first_seen": "2026-11-25",
    "initial": true,
    "detail_checked": false,
-   "last_seen": "2026-11-30",
+   "last_seen": "2026-12-01",
    "state": "open"
   },
   {
@@ -5578,7 +5584,7 @@
    "first_seen": "2026-11-25",
    "initial": true,
    "detail_checked": false,
-   "last_seen": "2026-11-30",
+   "last_seen": "2026-12-01",
    "state": "open"
   },
   {
@@ -5617,7 +5623,7 @@
    "first_seen": "2026-11-25",
    "initial": true,
    "detail_checked": false,
-   "last_seen": "2026-11-30",
+   "last_seen": "2026-12-01",
    "state": "open"
   },
   {
@@ -5648,7 +5654,7 @@
    "first_seen": "2026-11-25",
    "initial": true,
    "detail_checked": false,
-   "last_seen": "2026-11-30",
+   "last_seen": "2026-12-01",
    "state": "open"
   },
   {
@@ -5678,7 +5684,7 @@
    "first_seen": "2026-11-25",
    "initial": true,
    "detail_checked": true,
-   "last_seen": "2026-11-30",
+   "last_seen": "2026-12-01",
    "state": "closed"
   },
   {
@@ -5694,7 +5700,7 @@
    "deadline": "2026-11-30",
    "reward": "상금(총상금 : 40만원 / 1위 : 10만원)",
    "org": "부천도시공사",
-   "status_hint": "open",
+   "status_hint": "closed",
    "id": "ck-202611080005",
    "title": "부천도시공사 2026 ESG 아이디어 공모전",
    "url": "https://www.contestkorea.com/sub/view.php?int_gbn=1&Txt_bcode=031410001&str_no=202611080005",
@@ -5715,8 +5721,8 @@
    "first_seen": "2026-11-25",
    "initial": true,
    "detail_checked": true,
-   "last_seen": "2026-11-30",
-   "state": "open"
+   "last_seen": "2026-12-01",
+   "state": "closed"
   },
   {
    "source": "콘테스트코리아",
@@ -5747,7 +5753,7 @@
    "first_seen": "2026-11-25",
    "initial": true,
    "detail_checked": true,
-   "last_seen": "2026-11-30",
+   "last_seen": "2026-12-01",
    "state": "open"
   },
   {
@@ -5776,7 +5782,7 @@
    "first_seen": "2026-11-25",
    "initial": true,
    "detail_checked": true,
-   "last_seen": "2026-11-30",
+   "last_seen": "2026-12-01",
    "state": "open"
   },
   {
@@ -5807,7 +5813,7 @@
    "first_seen": "2026-11-25",
    "initial": true,
    "detail_checked": true,
-   "last_seen": "2026-11-30",
+   "last_seen": "2026-12-01",
    "state": "closed"
   },
   {
@@ -5844,7 +5850,7 @@
    "first_seen": "2026-11-25",
    "initial": true,
    "detail_checked": true,
-   "last_seen": "2026-11-30",
+   "last_seen": "2026-12-01",
    "state": "closed"
   },
   {
@@ -5881,7 +5887,7 @@
    "first_seen": "2026-11-25",
    "initial": true,
    "detail_checked": true,
-   "last_seen": "2026-11-30",
+   "last_seen": "2026-12-01",
    "state": "open"
   },
   {
@@ -5908,7 +5914,7 @@
    "first_seen": "2026-11-25",
    "initial": true,
    "detail_checked": true,
-   "last_seen": "2026-11-30",
+   "last_seen": "2026-12-01",
    "state": "open"
   },
   {
@@ -5936,7 +5942,7 @@
    "first_seen": "2026-11-25",
    "initial": true,
    "detail_checked": false,
-   "last_seen": "2026-11-30",
+   "last_seen": "2026-12-01",
    "state": "open"
   },
   {
@@ -5964,7 +5970,7 @@
    "first_seen": "2026-11-25",
    "initial": true,
    "detail_checked": false,
-   "last_seen": "2026-11-30",
+   "last_seen": "2026-12-01",
    "state": "open"
   },
   {
@@ -5992,7 +5998,7 @@
    "first_seen": "2026-11-25",
    "initial": true,
    "detail_checked": false,
-   "last_seen": "2026-11-30",
+   "last_seen": "2026-12-01",
    "state": "closed"
   },
   {
@@ -6049,7 +6055,7 @@
    "initial": true,
    "detail_checked": false,
    "last_seen": "2026-11-29",
-   "state": "open"
+   "state": "closed"
   },
   {
    "source": "위비티",
@@ -6076,7 +6082,7 @@
    "first_seen": "2026-11-25",
    "initial": true,
    "detail_checked": false,
-   "last_seen": "2026-11-30",
+   "last_seen": "2026-12-01",
    "state": "open"
   },
   {
@@ -6090,7 +6096,7 @@
    "deadline": "2026-11-30",
    "reward": null,
    "org": "울산광역시 중구",
-   "status_hint": "open",
+   "status_hint": "closed",
    "id": "wevity-112407",
    "title": "2027년 울산광역시 중구 고향사랑기부제 고향사랑기금 사업 아이디어 공모",
    "url": "https://www.wevity.com/?c=find&s=1&gub=1&gbn=view&ix=112407",
@@ -6104,8 +6110,8 @@
    "first_seen": "2026-11-25",
    "initial": true,
    "detail_checked": false,
-   "last_seen": "2026-11-30",
-   "state": "open"
+   "last_seen": "2026-12-01",
+   "state": "closed"
   },
   {
    "source": "위비티",
@@ -6132,7 +6138,7 @@
    "first_seen": "2026-11-25",
    "initial": true,
    "detail_checked": false,
-   "last_seen": "2026-11-30",
+   "last_seen": "2026-12-01",
    "state": "closed"
   },
   {
@@ -6146,7 +6152,7 @@
    "deadline": "2026-11-30",
    "reward": null,
    "org": "철원군",
-   "status_hint": "open",
+   "status_hint": "closed",
    "id": "wevity-112326",
    "title": "2026년 지속가능한 기본소득 추진을 위한 제안 아이디어 공모",
    "url": "https://www.wevity.com/?c=find&s=1&gub=1&gbn=view&ix=112326",
@@ -6160,8 +6166,8 @@
    "first_seen": "2026-11-25",
    "initial": true,
    "detail_checked": false,
-   "last_seen": "2026-11-30",
-   "state": "open"
+   "last_seen": "2026-12-01",
+   "state": "closed"
   },
   {
    "source": "위비티",
@@ -6186,7 +6192,7 @@
    "first_seen": "2026-11-25",
    "initial": true,
    "detail_checked": false,
-   "last_seen": "2026-11-30",
+   "last_seen": "2026-12-01",
    "state": "closed"
   },
   {
@@ -6214,7 +6220,7 @@
    "first_seen": "2026-11-25",
    "initial": true,
    "detail_checked": false,
-   "last_seen": "2026-11-30",
+   "last_seen": "2026-12-01",
    "state": "open"
   },
   {
@@ -6242,7 +6248,7 @@
    "first_seen": "2026-11-25",
    "initial": true,
    "detail_checked": false,
-   "last_seen": "2026-11-30",
+   "last_seen": "2026-12-01",
    "state": "open"
   },
   {
@@ -6271,7 +6277,7 @@
    "first_seen": "2026-11-25",
    "initial": true,
    "detail_checked": false,
-   "last_seen": "2026-11-30",
+   "last_seen": "2026-12-01",
    "state": "open"
   },
   {
@@ -6297,7 +6303,7 @@
    "first_seen": "2026-11-25",
    "initial": true,
    "detail_checked": false,
-   "last_seen": "2026-11-30",
+   "last_seen": "2026-12-01",
    "state": "closed"
   },
   {
@@ -6323,7 +6329,7 @@
    "first_seen": "2026-11-25",
    "initial": true,
    "detail_checked": false,
-   "last_seen": "2026-11-30",
+   "last_seen": "2026-12-01",
    "state": "open"
   },
   {
@@ -6349,7 +6355,7 @@
    "first_seen": "2026-11-25",
    "initial": true,
    "detail_checked": false,
-   "last_seen": "2026-11-30",
+   "last_seen": "2026-12-01",
    "state": "open"
   },
   {
@@ -6377,7 +6383,7 @@
    "first_seen": "2026-11-25",
    "initial": true,
    "detail_checked": false,
-   "last_seen": "2026-11-30",
+   "last_seen": "2026-12-01",
    "state": "open"
   },
   {
@@ -6406,7 +6412,7 @@
    "first_seen": "2026-11-25",
    "initial": true,
    "detail_checked": false,
-   "last_seen": "2026-11-30",
+   "last_seen": "2026-12-01",
    "state": "closed"
   },
   {
@@ -6436,7 +6442,7 @@
    "first_seen": "2026-11-25",
    "initial": true,
    "detail_checked": false,
-   "last_seen": "2026-11-30",
+   "last_seen": "2026-12-01",
    "state": "open"
   },
   {
@@ -6465,7 +6471,7 @@
    "first_seen": "2026-11-25",
    "initial": true,
    "detail_checked": false,
-   "last_seen": "2026-11-30",
+   "last_seen": "2026-12-01",
    "state": "open"
   },
   {
@@ -6494,7 +6500,7 @@
    "first_seen": "2026-11-25",
    "initial": true,
    "detail_checked": false,
-   "last_seen": "2026-11-30",
+   "last_seen": "2026-12-01",
    "state": "open"
   },
   {
@@ -6522,7 +6528,7 @@
    "first_seen": "2026-11-25",
    "initial": true,
    "detail_checked": false,
-   "last_seen": "2026-11-30",
+   "last_seen": "2026-12-01",
    "state": "open"
   },
   {
@@ -6551,7 +6557,7 @@
    "first_seen": "2026-11-25",
    "initial": true,
    "detail_checked": false,
-   "last_seen": "2026-11-30",
+   "last_seen": "2026-12-01",
    "state": "open"
   },
   {
@@ -6581,7 +6587,7 @@
    "initial": true,
    "detail_checked": false,
    "last_seen": "2026-11-30",
-   "state": "open"
+   "state": "closed"
   },
   {
    "source": "링커리어",
@@ -6616,7 +6622,7 @@
    "first_seen": "2026-11-25",
    "initial": false,
    "detail_checked": false,
-   "last_seen": "2026-11-30",
+   "last_seen": "2026-12-01",
    "state": "open"
   },
   {
@@ -6646,7 +6652,7 @@
    "first_seen": "2026-11-25",
    "initial": false,
    "detail_checked": false,
-   "last_seen": "2026-11-30",
+   "last_seen": "2026-12-01",
    "state": "open"
   },
   {
@@ -6687,7 +6693,7 @@
    "first_seen": "2026-11-25",
    "initial": false,
    "detail_checked": false,
-   "last_seen": "2026-11-30",
+   "last_seen": "2026-12-01",
    "state": "open"
   },
   {
@@ -6748,7 +6754,7 @@
    "first_seen": "2026-11-25",
    "initial": false,
    "detail_checked": true,
-   "last_seen": "2026-11-30",
+   "last_seen": "2026-12-01",
    "state": "open"
   },
   {
@@ -6871,7 +6877,7 @@
    "first_seen": "2026-11-26",
    "initial": false,
    "detail_checked": false,
-   "last_seen": "2026-11-30",
+   "last_seen": "2026-12-01",
    "state": "open"
   },
   {
@@ -6914,7 +6920,7 @@
    "first_seen": "2026-11-26",
    "initial": false,
    "detail_checked": false,
-   "last_seen": "2026-11-30",
+   "last_seen": "2026-12-01",
    "state": "open"
   },
   {
@@ -6980,7 +6986,7 @@
    "first_seen": "2026-11-26",
    "initial": false,
    "detail_checked": false,
-   "last_seen": "2026-11-30",
+   "last_seen": "2026-12-01",
    "state": "open"
   },
   {
@@ -7010,7 +7016,7 @@
    "first_seen": "2026-11-26",
    "initial": false,
    "detail_checked": false,
-   "last_seen": "2026-11-30",
+   "last_seen": "2026-12-01",
    "state": "open"
   },
   {
@@ -7041,7 +7047,7 @@
    "first_seen": "2026-11-26",
    "initial": false,
    "detail_checked": false,
-   "last_seen": "2026-11-30",
+   "last_seen": "2026-12-01",
    "state": "open"
   },
   {
@@ -7078,7 +7084,7 @@
    "first_seen": "2026-11-26",
    "initial": false,
    "detail_checked": false,
-   "last_seen": "2026-11-30",
+   "last_seen": "2026-12-01",
    "state": "open"
   },
   {
@@ -7152,7 +7158,7 @@
    "first_seen": "2026-11-26",
    "initial": false,
    "detail_checked": false,
-   "last_seen": "2026-11-30",
+   "last_seen": "2026-12-01",
    "state": "open"
   },
   {
@@ -7197,7 +7203,7 @@
    "deadline": "2026-11-30",
    "reward": null,
    "org": "한전KPS",
-   "status_hint": "open",
+   "status_hint": "closed",
    "id": "wevity-112516",
    "title": "2026 한전KPS 국민안전제안 공모",
    "url": "https://www.wevity.com/?c=find&s=1&gub=1&gbn=view&ix=112516",
@@ -7211,8 +7217,8 @@
    "first_seen": "2026-11-26",
    "initial": false,
    "detail_checked": false,
-   "last_seen": "2026-11-26",
-   "state": "open"
+   "last_seen": "2026-12-01",
+   "state": "closed"
   },
   {
    "source": "위비티",
@@ -7237,7 +7243,7 @@
    "first_seen": "2026-11-26",
    "initial": false,
    "detail_checked": false,
-   "last_seen": "2026-11-30",
+   "last_seen": "2026-12-01",
    "state": "closed"
   },
   {
@@ -7274,7 +7280,7 @@
    "initial": false,
    "detail_checked": false,
    "last_seen": "2026-11-30",
-   "state": "open"
+   "state": "closed"
   },
   {
    "source": "링커리어",
@@ -7305,7 +7311,7 @@
    "first_seen": "2026-11-27",
    "initial": false,
    "detail_checked": false,
-   "last_seen": "2026-11-30",
+   "last_seen": "2026-12-01",
    "state": "open"
   },
   {
@@ -7335,7 +7341,7 @@
    "first_seen": "2026-11-27",
    "initial": false,
    "detail_checked": false,
-   "last_seen": "2026-11-30",
+   "last_seen": "2026-12-01",
    "state": "open"
   },
   {
@@ -7365,7 +7371,7 @@
    "first_seen": "2026-11-27",
    "initial": false,
    "detail_checked": false,
-   "last_seen": "2026-11-30",
+   "last_seen": "2026-12-01",
    "state": "open"
   },
   {
@@ -7395,7 +7401,7 @@
    "first_seen": "2026-11-27",
    "initial": false,
    "detail_checked": false,
-   "last_seen": "2026-11-30",
+   "last_seen": "2026-12-01",
    "state": "open"
   },
   {
@@ -7425,7 +7431,7 @@
    "first_seen": "2026-11-27",
    "initial": false,
    "detail_checked": false,
-   "last_seen": "2026-11-30",
+   "last_seen": "2026-12-01",
    "state": "upcoming"
   },
   {
@@ -7546,7 +7552,7 @@
    "first_seen": "2026-11-27",
    "initial": false,
    "detail_checked": false,
-   "last_seen": "2026-11-30",
+   "last_seen": "2026-12-01",
    "state": "open"
   },
   {
@@ -7639,7 +7645,7 @@
    "first_seen": "2026-11-27",
    "initial": false,
    "detail_checked": false,
-   "last_seen": "2026-11-30",
+   "last_seen": "2026-12-01",
    "state": "open"
   },
   {
@@ -7679,7 +7685,7 @@
    "first_seen": "2026-11-28",
    "initial": false,
    "detail_checked": false,
-   "last_seen": "2026-11-30",
+   "last_seen": "2026-12-01",
    "state": "open"
   },
   {
@@ -7709,7 +7715,7 @@
    "first_seen": "2026-11-28",
    "initial": false,
    "detail_checked": false,
-   "last_seen": "2026-11-30",
+   "last_seen": "2026-12-01",
    "state": "open"
   },
   {
@@ -7741,7 +7747,7 @@
    "first_seen": "2026-11-28",
    "initial": false,
    "detail_checked": false,
-   "last_seen": "2026-11-30",
+   "last_seen": "2026-12-01",
    "state": "open"
   },
   {
@@ -7772,7 +7778,7 @@
    "first_seen": "2026-11-28",
    "initial": false,
    "detail_checked": false,
-   "last_seen": "2026-11-30",
+   "last_seen": "2026-12-01",
    "state": "open"
   },
   {
@@ -7804,14 +7810,18 @@
    "also": [
     {
      "source": "콘테스트코리아",
+     "url": "https://www.contestkorea.com/sub/view.php?int_gbn=1&Txt_bcode=030210001&str_no=202611300020"
+    },
+    {
+     "source": "콘테스트코리아",
      "url": "https://www.contestkorea.com/sub/view.php?int_gbn=1&Txt_bcode=030210001&str_no=202611270004"
     }
    ],
    "first_seen": "2026-11-28",
    "initial": false,
    "detail_checked": false,
-   "last_seen": "2026-11-30",
-   "state": "upcoming"
+   "last_seen": "2026-12-01",
+   "state": "open"
   },
   {
    "source": "링커리어",
@@ -7847,7 +7857,7 @@
    "initial": false,
    "detail_checked": false,
    "last_seen": "2026-11-29",
-   "state": "upcoming"
+   "state": "open"
   },
   {
    "source": "링커리어",
@@ -7886,7 +7896,7 @@
    "first_seen": "2026-11-28",
    "initial": false,
    "detail_checked": false,
-   "last_seen": "2026-11-30",
+   "last_seen": "2026-12-01",
    "state": "open"
   },
   {
@@ -7923,7 +7933,7 @@
    "first_seen": "2026-11-28",
    "initial": false,
    "detail_checked": false,
-   "last_seen": "2026-11-30",
+   "last_seen": "2026-12-01",
    "state": "open"
   },
   {
@@ -7956,7 +7966,7 @@
    "first_seen": "2026-11-28",
    "initial": false,
    "detail_checked": true,
-   "last_seen": "2026-11-30",
+   "last_seen": "2026-12-01",
    "state": "open"
   },
   {
@@ -7993,7 +8003,7 @@
    "first_seen": "2026-11-29",
    "initial": false,
    "detail_checked": false,
-   "last_seen": "2026-11-30",
+   "last_seen": "2026-12-01",
    "state": "upcoming"
   },
   {
@@ -8073,7 +8083,7 @@
    "first_seen": "2026-11-29",
    "initial": false,
    "detail_checked": false,
-   "last_seen": "2026-11-30",
+   "last_seen": "2026-12-01",
    "state": "closed"
   },
   {
@@ -8103,8 +8113,8 @@
    "first_seen": "2026-11-30",
    "initial": false,
    "detail_checked": false,
-   "last_seen": "2026-11-30",
-   "state": "upcoming"
+   "last_seen": "2026-12-01",
+   "state": "open"
   },
   {
    "source": "링커리어",
@@ -8133,7 +8143,7 @@
    "first_seen": "2026-11-30",
    "initial": false,
    "detail_checked": false,
-   "last_seen": "2026-11-30",
+   "last_seen": "2026-12-01",
    "state": "open"
   },
   {
@@ -8147,7 +8157,7 @@
    "start": "2026-11-27",
    "deadline": "2026-12-28",
    "reward": null,
-   "org": "스터닝",
+   "org": "한국잡월드",
    "status_hint": null,
    "id": "linkareer-367508",
    "title": "2027년 메카이브 Y.Class 신규 청년작가 모집 안내",
@@ -8164,7 +8174,7 @@
    "first_seen": "2026-11-30",
    "initial": false,
    "detail_checked": false,
-   "last_seen": "2026-11-30",
+   "last_seen": "2026-12-01",
    "state": "open"
   },
   {
@@ -8202,7 +8212,7 @@
    "first_seen": "2026-11-30",
    "initial": false,
    "detail_checked": false,
-   "last_seen": "2026-11-30",
+   "last_seen": "2026-12-01",
    "state": "open"
   },
   {
@@ -8233,7 +8243,7 @@
    "first_seen": "2026-11-30",
    "initial": false,
    "detail_checked": false,
-   "last_seen": "2026-11-30",
+   "last_seen": "2026-12-01",
    "state": "open"
   },
   {
@@ -8264,7 +8274,7 @@
    "first_seen": "2026-11-30",
    "initial": false,
    "detail_checked": false,
-   "last_seen": "2026-11-30",
+   "last_seen": "2026-12-01",
    "state": "open"
   },
   {
@@ -8280,7 +8290,7 @@
    "deadline": "2026-11-30",
    "reward": "상금(총상금 : 360만원 / 1위 : 100만원)",
    "org": "과학기술정보통신부",
-   "status_hint": "open",
+   "status_hint": "closed",
    "id": "ck-202611200010",
    "title": "제1회 통합데이터플랫폼(원-윈도우) 활용 아이디어 공모전",
    "url": "https://www.contestkorea.com/sub/view.php?int_gbn=1&Txt_bcode=031410001&str_no=202611200010",
@@ -8301,8 +8311,8 @@
    "first_seen": "2026-11-30",
    "initial": false,
    "detail_checked": true,
-   "last_seen": "2026-11-30",
-   "state": "open"
+   "last_seen": "2026-12-01",
+   "state": "closed"
   },
   {
    "source": "콘테스트코리아",
@@ -8344,7 +8354,7 @@
    "deadline": "2026-12-31",
    "reward": null,
    "org": "주식회사 도리당",
-   "status_hint": "upcoming",
+   "status_hint": "open",
    "id": "wevity-112600",
    "title": "닭도리탕은 도리당 연말 콘텐츠 공모전",
    "url": "https://www.wevity.com/?c=find&s=1&gub=1&gbn=view&ix=112600",
@@ -8358,8 +8368,8 @@
    "first_seen": "2026-11-30",
    "initial": false,
    "detail_checked": false,
-   "last_seen": "2026-11-30",
-   "state": "upcoming"
+   "last_seen": "2026-12-01",
+   "state": "open"
   },
   {
    "source": "링커리어",
@@ -8388,8 +8398,1091 @@
    "first_seen": "2026-11-30",
    "initial": false,
    "detail_checked": false,
-   "last_seen": "2026-11-30",
+   "last_seen": "2026-12-01",
+   "state": "open"
+  },
+  {
+   "source": "링커리어",
+   "source_id": "linkareer",
+   "targets": [
+    "일반인"
+   ],
+   "team": null,
+   "start": "2026-11-27",
+   "deadline": "2026-12-11",
+   "reward": "총 20만원",
+   "org": "김천시시설관리공단",
+   "status_hint": null,
+   "id": "linkareer-368147",
+   "title": "[김천시시설관리공단] 2026년도 재난·안전 아이디어 공모전",
+   "url": "https://linkareer.com/activity/368147",
+   "org_type": "공공기관/공기업",
+   "form": "아이디어 제안",
+   "kind": "공모전",
+   "categories": "기획/아이디어",
+   "interests": "정치/사회/법률 환경/에너지",
+   "parser": "linkareer",
+   "fields": [
+    "공공문제·정책제안"
+   ],
+   "first_seen": "2026-12-01",
+   "initial": false,
+   "detail_checked": false,
+   "last_seen": "2026-12-01",
+   "state": "open"
+  },
+  {
+   "source": "링커리어",
+   "source_id": "linkareer",
+   "targets": [
+    "일반인"
+   ],
+   "team": "개인",
+   "start": "2026-11-04",
+   "deadline": "2026-12-06",
+   "reward": "총 290만원",
+   "org": "서울사이버대학교",
+   "status_hint": null,
+   "id": "linkareer-368061",
+   "title": "2026 AI 크리에이티브 챌린지 (AI CREATOR CHALLENGE)",
+   "url": "https://linkareer.com/activity/368061",
+   "org_type": "기타",
+   "form": "결과물",
+   "kind": "공모전",
+   "categories": "사진/영상/UCC 디자인/순수미술/공예",
+   "interests": "디자인/사진/예술/영상 과학/공학/기술/IT",
+   "parser": "linkareer",
+   "fields": [
+    "문화기획"
+   ],
+   "first_seen": "2026-12-01",
+   "initial": false,
+   "detail_checked": false,
+   "last_seen": "2026-12-01",
+   "state": "open"
+  },
+  {
+   "source": "링커리어",
+   "source_id": "linkareer",
+   "targets": [
+    "일반인"
+   ],
+   "team": null,
+   "start": "2026-12-01",
+   "deadline": "2026-12-20",
+   "reward": "총 1,700만원",
+   "org": "주식회사 고투엑스코리아",
+   "status_hint": null,
+   "id": "linkareer-368058",
+   "title": "[매일경제] 매경 AladdinX AI 창업경진대회 (총 상금 1,700만원)",
+   "url": "https://linkareer.com/activity/368058",
+   "org_type": "중소기업",
+   "form": "기획서",
+   "kind": "공모전",
+   "categories": "광고/마케팅 기획/아이디어",
+   "interests": "경영/컨설팅/마케팅 과학/공학/기술/IT",
+   "parser": "linkareer",
+   "fields": [
+    "브랜드·마케팅"
+   ],
+   "first_seen": "2026-12-01",
+   "initial": false,
+   "detail_checked": false,
+   "last_seen": "2026-12-01",
+   "state": "open"
+  },
+  {
+   "source": "링커리어",
+   "source_id": "linkareer",
+   "targets": [
+    "일반인"
+   ],
+   "team": null,
+   "start": "2026-12-01",
+   "deadline": "2027-01-17",
+   "reward": null,
+   "org": "주식회사 메타툰",
+   "status_hint": null,
+   "id": "linkareer-368021",
+   "title": "[메타툰] 여성향 단편 노블코믹스 작화 모집 공모전",
+   "url": "https://linkareer.com/activity/368021",
+   "org_type": "스타트업",
+   "form": "결과물",
+   "kind": "공모전",
+   "categories": "캐릭터/만화/게임",
+   "interests": "디자인/사진/예술/영상 콘텐츠",
+   "parser": "linkareer",
+   "fields": [
+    "문화기획"
+   ],
+   "first_seen": "2026-12-01",
+   "initial": false,
+   "detail_checked": false,
+   "last_seen": "2026-12-01",
+   "state": "open"
+  },
+  {
+   "source": "링커리어",
+   "source_id": "linkareer",
+   "targets": [
+    "일반인"
+   ],
+   "team": null,
+   "start": "2026-12-01",
+   "deadline": "2026-12-13",
+   "reward": null,
+   "org": "국립공원공단",
+   "status_hint": null,
+   "id": "linkareer-368004",
+   "title": "국립공원 60주년 기념 제1회 국립공원 디자인 대전(기념품 부분)",
+   "url": "https://linkareer.com/activity/368004",
+   "org_type": "공공기관/공기업",
+   "form": "결과물",
+   "kind": "공모전",
+   "categories": "디자인/순수미술/공예",
+   "interests": "디자인/사진/예술/영상",
+   "parser": "linkareer",
+   "fields": [
+    "문화기획"
+   ],
+   "first_seen": "2026-12-01",
+   "initial": false,
+   "detail_checked": false,
+   "last_seen": "2026-12-01",
+   "state": "open"
+  },
+  {
+   "source": "링커리어",
+   "source_id": "linkareer",
+   "targets": [
+    "일반인"
+   ],
+   "team": "개인·팀",
+   "start": "2026-12-01",
+   "deadline": "2026-12-18",
+   "reward": "총 500만원",
+   "org": "한국관광학회",
+   "status_hint": null,
+   "id": "linkareer-368003",
+   "title": "제3회 공유숙박을 활용한 지역관광 활성화 방안 공모전",
+   "url": "https://linkareer.com/activity/368003",
+   "org_type": "비영리단체/협회/재단",
+   "form": "아이디어 제안",
+   "kind": "공모전",
+   "categories": "기획/아이디어",
+   "interests": "여행/호텔/항공",
+   "parser": "linkareer",
+   "fields": [
+    "문화기획",
+    "문화정책"
+   ],
+   "first_seen": "2026-12-01",
+   "initial": false,
+   "detail_checked": false,
+   "last_seen": "2026-12-01",
+   "state": "open"
+  },
+  {
+   "source": "링커리어",
+   "source_id": "linkareer",
+   "targets": [
+    "일반인"
+   ],
+   "team": null,
+   "start": "2026-12-01",
+   "deadline": "2027-01-31",
+   "reward": null,
+   "org": "부산광역시",
+   "status_hint": null,
+   "id": "linkareer-367999",
+   "title": "WCF 부산관광 콘텐츠 공모전",
+   "url": "https://linkareer.com/activity/367999",
+   "org_type": "공공기관/공기업",
+   "form": "결과물",
+   "kind": "공모전",
+   "categories": "사진/영상/UCC",
+   "interests": "여행/호텔/항공 콘텐츠",
+   "parser": "linkareer",
+   "fields": [
+    "문화기획"
+   ],
+   "first_seen": "2026-12-01",
+   "initial": false,
+   "detail_checked": false,
+   "last_seen": "2026-12-01",
+   "state": "open"
+  },
+  {
+   "source": "링커리어",
+   "source_id": "linkareer",
+   "targets": [
+    "대학생"
+   ],
+   "team": "팀",
+   "start": "2026-12-01",
+   "deadline": "2027-02-28",
+   "reward": "총 5,000만원",
+   "org": "DB김준기문화재단",
+   "status_hint": null,
+   "id": "linkareer-367983",
+   "title": "2027 제17회 DB보험금융공모전(IFC) 공모요강",
+   "url": "https://linkareer.com/activity/367983",
+   "org_type": "비영리단체/협회/재단",
+   "form": "아이디어 제안",
+   "kind": "공모전",
+   "categories": "기획/아이디어 학술",
+   "interests": "경제/금융 경영/컨설팅/마케팅",
+   "parser": "linkareer",
+   "fields": [
+    "문화정책",
+    "브랜드·마케팅",
+    "공공문제·정책제안"
+   ],
+   "first_seen": "2026-12-01",
+   "initial": false,
+   "detail_checked": false,
+   "last_seen": "2026-12-01",
+   "state": "open"
+  },
+  {
+   "source": "링커리어",
+   "source_id": "linkareer",
+   "targets": [
+    "일반인"
+   ],
+   "team": null,
+   "start": "2026-11-16",
+   "deadline": "2026-12-04",
+   "reward": "총 60만원",
+   "org": "충청북도교육청",
+   "status_hint": null,
+   "id": "linkareer-367874",
+   "title": "2026 학생과 함께하는 충북교육(WITH STUDENTS) 학생 정책 아이디어 공모전",
+   "url": "https://linkareer.com/activity/367874",
+   "org_type": "비영리단체/협회/재단",
+   "form": "아이디어 제안",
+   "kind": "공모전",
+   "categories": "기획/아이디어",
+   "interests": "콘텐츠",
+   "parser": "linkareer",
+   "fields": [
+    "공공문제·정책제안"
+   ],
+   "also": [
+    {
+     "source": "위비티",
+     "url": "https://www.wevity.com/?c=find&s=1&gub=1&gbn=view&ix=112570"
+    }
+   ],
+   "first_seen": "2026-12-01",
+   "initial": false,
+   "detail_checked": false,
+   "last_seen": "2026-12-01",
+   "state": "open"
+  },
+  {
+   "source": "링커리어",
+   "source_id": "linkareer",
+   "targets": [
+    "일반인"
+   ],
+   "team": null,
+   "start": "2026-11-25",
+   "deadline": "2026-12-04",
+   "reward": null,
+   "org": "중소벤처기업부",
+   "status_hint": null,
+   "id": "linkareer-367871",
+   "title": "2026 K-스타트업 그랜드챌린지 (KSGC) COMEUP 데모데이",
+   "url": "https://linkareer.com/activity/367871",
+   "org_type": "비영리단체/협회/재단",
+   "form": "아이디어 제안",
+   "kind": "공모전",
+   "categories": "기획/아이디어",
+   "interests": "콘텐츠",
+   "parser": "linkareer",
+   "fields": [
+    "공공문제·정책제안"
+   ],
+   "first_seen": "2026-12-01",
+   "initial": false,
+   "detail_checked": false,
+   "last_seen": "2026-12-01",
+   "state": "open"
+  },
+  {
+   "source": "링커리어",
+   "source_id": "linkareer",
+   "targets": [
+    "일반인"
+   ],
+   "team": "개인·팀",
+   "start": "2026-11-27",
+   "deadline": "2026-12-15",
+   "reward": "총 1,000만원",
+   "org": "주식회사 님에이아이",
+   "status_hint": null,
+   "id": "linkareer-367864",
+   "title": "상상초월 무비대작전! · 제1회 RAYPLE AI 콘텐츠 공모전",
+   "url": "https://linkareer.com/activity/367864",
+   "org_type": "스타트업",
+   "form": "결과물",
+   "kind": "공모전",
+   "categories": "사진/영상/UCC 캐릭터/만화/게임",
+   "interests": "디자인/사진/예술/영상 과학/공학/기술/IT",
+   "parser": "linkareer",
+   "fields": [
+    "문화기획"
+   ],
+   "first_seen": "2026-12-01",
+   "initial": false,
+   "detail_checked": false,
+   "last_seen": "2026-12-01",
+   "state": "open"
+  },
+  {
+   "source": "링커리어",
+   "source_id": "linkareer",
+   "targets": [
+    "일반인"
+   ],
+   "team": null,
+   "start": "2026-11-02",
+   "deadline": "2026-12-06",
+   "reward": "총 500만원",
+   "org": "알라딘",
+   "status_hint": null,
+   "id": "linkareer-367829",
+   "title": "[외로움없는서울X알라딘] 책읽는 기쁨 서로를 위로하는 독서 기록",
+   "url": "https://linkareer.com/activity/367829",
+   "org_type": "중소기업",
+   "form": null,
+   "kind": "공모전",
+   "categories": "문학/시나리오",
+   "interests": "문화/역사 사회공헌/교류",
+   "parser": "linkareer",
+   "fields": [
+    "문화기획",
+    "공공문제·정책제안"
+   ],
+   "first_seen": "2026-12-01",
+   "initial": false,
+   "detail_checked": false,
+   "last_seen": "2026-12-01",
+   "state": "open"
+  },
+  {
+   "source": "링커리어",
+   "source_id": "linkareer",
+   "targets": [
+    "일반인"
+   ],
+   "team": null,
+   "start": "2026-05-04",
+   "deadline": "2026-12-31",
+   "reward": "총 1,000만원",
+   "org": "도서출판 득수",
+   "status_hint": null,
+   "id": "linkareer-367823",
+   "title": "도서출판 득수 소소한설 공모전",
+   "url": "https://linkareer.com/activity/367823",
+   "org_type": "중소기업",
+   "form": null,
+   "kind": "공모전",
+   "categories": "문학/시나리오",
+   "interests": "문화/역사",
+   "parser": "linkareer",
+   "fields": [
+    "문화기획"
+   ],
+   "first_seen": "2026-12-01",
+   "initial": false,
+   "detail_checked": false,
+   "last_seen": "2026-12-01",
+   "state": "open"
+  },
+  {
+   "source": "링커리어",
+   "source_id": "linkareer",
+   "targets": [
+    "일반인"
+   ],
+   "team": null,
+   "start": "2026-11-27",
+   "deadline": "2026-12-22",
+   "reward": null,
+   "org": "CICA 미술관",
+   "status_hint": null,
+   "id": "linkareer-367813",
+   "title": "CICA 미술관 국제전 “Nature 202CICA 미술관 국제전 “Nature 2027” 공모7” 공모",
+   "url": "https://linkareer.com/activity/367813",
+   "org_type": "중소기업",
+   "form": "결과물",
+   "kind": "공모전",
+   "categories": "디자인/순수미술/공예 사진/영상/UCC",
+   "interests": "문화/역사",
+   "parser": "linkareer",
+   "fields": [
+    "문화기획",
+    "브랜드·마케팅"
+   ],
+   "first_seen": "2026-12-01",
+   "initial": false,
+   "detail_checked": false,
+   "last_seen": "2026-12-01",
+   "state": "open"
+  },
+  {
+   "source": "링커리어",
+   "source_id": "linkareer",
+   "targets": [
+    "대학생",
+    "일반인",
+    "청년"
+   ],
+   "team": null,
+   "start": "2026-12-01",
+   "deadline": "2026-12-08",
+   "reward": null,
+   "org": "화성특례시",
+   "status_hint": null,
+   "id": "linkareer-368146",
+   "title": "[화성특례시] 2026 화성시 청년정책 포럼",
+   "url": "https://linkareer.com/activity/368146",
+   "org_type": "공공기관/공기업",
+   "form": "대외활동",
+   "kind": "대외활동",
+   "categories": "강연",
+   "interests": "정치/사회/법률",
+   "parser": "linkareer",
+   "fields": [
+    "공공문제·정책제안"
+   ],
+   "first_seen": "2026-12-01",
+   "initial": false,
+   "detail_checked": false,
+   "last_seen": "2026-12-01",
+   "state": "open"
+  },
+  {
+   "source": "링커리어",
+   "source_id": "linkareer",
+   "targets": [
+    "대학생",
+    "일반인"
+   ],
+   "team": null,
+   "start": "2026-12-01",
+   "deadline": "2026-12-09",
+   "reward": null,
+   "org": "한국대학생인재협회",
+   "status_hint": null,
+   "id": "linkareer-368138",
+   "title": "이번 겨울방학, AI로 진짜 성과를 만들어 보자! | 대기업 현직자의 AI 활용 노하우 · 영업/마케팅 실무 프로젝트 · 숫자로 증명하는 나만의 성과",
+   "url": "https://linkareer.com/activity/368138",
+   "org_type": "비영리단체/협회/재단",
+   "form": "대외활동",
+   "kind": "대외활동",
+   "categories": "마케터 멘토링",
+   "interests": "경영/컨설팅/마케팅 콘텐츠",
+   "parser": "linkareer",
+   "fields": [
+    "브랜드·마케팅"
+   ],
+   "first_seen": "2026-12-01",
+   "initial": false,
+   "detail_checked": false,
+   "last_seen": "2026-12-01",
+   "state": "open"
+  },
+  {
+   "source": "링커리어",
+   "source_id": "linkareer",
+   "targets": [
+    "일반인"
+   ],
+   "team": "개인",
+   "start": "2026-12-01",
+   "deadline": "2026-12-18",
+   "reward": null,
+   "org": "인디펍 주식회사",
+   "status_hint": null,
+   "id": "linkareer-368083",
+   "title": "독립출판 서포터즈 74기 모집공고",
+   "url": "https://linkareer.com/activity/368083",
+   "org_type": "스타트업",
+   "form": "서포터즈",
+   "kind": "대외활동",
+   "categories": "서포터즈",
+   "interests": "경영/컨설팅/마케팅 콘텐츠",
+   "parser": "linkareer",
+   "fields": [
+    "문화기획"
+   ],
+   "first_seen": "2026-12-01",
+   "initial": false,
+   "detail_checked": false,
+   "last_seen": "2026-12-01",
+   "state": "open"
+  },
+  {
+   "source": "링커리어",
+   "source_id": "linkareer",
+   "targets": [
+    "일반인"
+   ],
+   "team": "개인",
+   "start": "2026-12-01",
+   "deadline": "2026-12-04",
+   "reward": null,
+   "org": "굿네이버스 경기동부사업본부",
+   "status_hint": null,
+   "id": "linkareer-368079",
+   "title": "[굿네이버스] 나의 성향 파악부터 진짜 마케팅까지! 같이, 마케팅 4기 모집",
+   "url": "https://linkareer.com/activity/368079",
+   "org_type": "비영리단체/협회/재단",
+   "form": "서포터즈",
+   "kind": "대외활동",
+   "categories": "서포터즈 마케터",
+   "interests": "경영/컨설팅/마케팅 콘텐츠",
+   "parser": "linkareer",
+   "fields": [
+    "브랜드·마케팅"
+   ],
+   "first_seen": "2026-12-01",
+   "initial": false,
+   "detail_checked": false,
+   "last_seen": "2026-12-01",
+   "state": "open"
+  },
+  {
+   "source": "링커리어",
+   "source_id": "linkareer",
+   "targets": [
+    "일반인"
+   ],
+   "team": "개인",
+   "start": "2026-12-01",
+   "deadline": "2026-12-04",
+   "reward": null,
+   "org": "굿네이버스 경기동부사업본부",
+   "status_hint": null,
+   "id": "linkareer-368066",
+   "title": "[굿네이버스] 환경문제, 이제 ‘스펙’으로 만들자 | 커리어 브랜딩 환경 캠페인 'Environmental Design' 25기 모집",
+   "url": "https://linkareer.com/activity/368066",
+   "org_type": "비영리단체/협회/재단",
+   "form": "서포터즈",
+   "kind": "대외활동",
+   "categories": "서포터즈 마케터",
+   "interests": "교육 환경/에너지",
+   "parser": "linkareer",
+   "fields": [
+    "브랜드·마케팅",
+    "공공문제·정책제안"
+   ],
+   "first_seen": "2026-12-01",
+   "initial": false,
+   "detail_checked": false,
+   "last_seen": "2026-12-01",
+   "state": "open"
+  },
+  {
+   "source": "링커리어",
+   "source_id": "linkareer",
+   "targets": [
+    "일반인"
+   ],
+   "team": "개인",
+   "start": "2026-12-01",
+   "deadline": "2026-12-04",
+   "reward": null,
+   "org": "굿네이버스 경기동부사업본부",
+   "status_hint": null,
+   "id": "linkareer-368062",
+   "title": "[굿네이버스] 2027년 첫 활동으로 딱! ㅣ SDGs PROJECT [ZERO] 25기 모집",
+   "url": "https://linkareer.com/activity/368062",
+   "org_type": "비영리단체/협회/재단",
+   "form": "서포터즈",
+   "kind": "대외활동",
+   "categories": "서포터즈 마케터",
+   "interests": "교육 콘텐츠",
+   "parser": "linkareer",
+   "fields": [
+    "브랜드·마케팅"
+   ],
+   "first_seen": "2026-12-01",
+   "initial": false,
+   "detail_checked": false,
+   "last_seen": "2026-12-01",
+   "state": "open"
+  },
+  {
+   "source": "링커리어",
+   "source_id": "linkareer",
+   "targets": [
+    "일반인"
+   ],
+   "team": null,
+   "start": "2026-12-01",
+   "deadline": "2026-12-13",
+   "reward": null,
+   "org": "사단법인루트임팩트",
+   "status_hint": null,
+   "id": "linkareer-368048",
+   "title": "Trailmark Frontier(사회혁신 리더십 과정) 1기 60명 모집",
+   "url": "https://linkareer.com/activity/368048",
+   "org_type": "비영리단체/협회/재단",
+   "form": "대외활동",
+   "kind": "대외활동",
+   "categories": "기타",
+   "interests": "교육 사회공헌/교류",
+   "parser": "linkareer",
+   "fields": [
+    "공공문제·정책제안"
+   ],
+   "first_seen": "2026-12-01",
+   "initial": false,
+   "detail_checked": false,
+   "last_seen": "2026-12-01",
+   "state": "open"
+  },
+  {
+   "source": "링커리어",
+   "source_id": "linkareer",
+   "targets": [
+    "대학생",
+    "일반인"
+   ],
+   "team": "개인",
+   "start": "2026-12-01",
+   "deadline": "2026-12-04",
+   "reward": null,
+   "org": "아산시먹거리재단",
+   "status_hint": null,
+   "id": "linkareer-367995",
+   "title": "아산시 로컬푸드알리미 '아로미' 모집",
+   "url": "https://linkareer.com/activity/367995",
+   "org_type": "비영리단체/협회/재단",
+   "form": "서포터즈",
+   "kind": "대외활동",
+   "categories": "서포터즈",
+   "interests": "요리/식품 콘텐츠",
+   "parser": "linkareer",
+   "fields": [
+    "문화기획"
+   ],
+   "also": [
+    {
+     "source": "콘테스트코리아",
+     "url": "https://www.contestkorea.com/sub/view.php?int_gbn=2&Txt_bcode=040710001&str_no=202611200021"
+    }
+   ],
+   "first_seen": "2026-12-01",
+   "initial": false,
+   "detail_checked": false,
+   "last_seen": "2026-12-01",
+   "state": "open"
+  },
+  {
+   "source": "링커리어",
+   "source_id": "linkareer",
+   "targets": [
+    "대학생"
+   ],
+   "team": "개인",
+   "start": "2026-12-01",
+   "deadline": "2026-12-10",
+   "reward": null,
+   "org": "비쳉향푸드 주식회사",
+   "status_hint": null,
+   "id": "linkareer-367985",
+   "title": "[싱가포르 육포 브랜드 비첸향] 대학생 서포터즈 BCH Friends 1기 모집",
+   "url": "https://linkareer.com/activity/367985",
+   "org_type": "중소기업",
+   "form": "서포터즈",
+   "kind": "대외활동",
+   "categories": "서포터즈",
+   "interests": "경영/컨설팅/마케팅 콘텐츠",
+   "parser": "linkareer",
+   "fields": [
+    "브랜드·마케팅"
+   ],
+   "also": [
+    {
+     "source": "링커리어",
+     "url": "https://linkareer.com/activity/367860"
+    },
+    {
+     "source": "위비티",
+     "url": "https://www.wevity.com/?c=find&s=1&gub=1&gbn=view&ix=112643"
+    }
+   ],
+   "first_seen": "2026-12-01",
+   "initial": false,
+   "detail_checked": false,
+   "last_seen": "2026-12-01",
+   "state": "open"
+  },
+  {
+   "source": "링커리어",
+   "source_id": "linkareer",
+   "targets": [
+    "대학생",
+    "일반인"
+   ],
+   "team": null,
+   "start": "2026-11-30",
+   "deadline": "2026-12-21",
+   "reward": null,
+   "org": "한화금융서비스",
+   "status_hint": null,
+   "id": "linkareer-367912",
+   "title": "2026년 한화생명금융서비스 WM컨설팅지사 [Special 금융캠퍼스] 대외활동",
+   "url": "https://linkareer.com/activity/367912",
+   "org_type": "대기업",
+   "form": "대외활동",
+   "kind": "대외활동",
+   "categories": "멘토링 강연",
+   "interests": "경제/금융 경영/컨설팅/마케팅",
+   "parser": "linkareer",
+   "fields": [
+    "브랜드·마케팅"
+   ],
+   "first_seen": "2026-12-01",
+   "initial": false,
+   "detail_checked": false,
+   "last_seen": "2026-12-01",
+   "state": "open"
+  },
+  {
+   "source": "링커리어",
+   "source_id": "linkareer",
+   "targets": [
+    "일반인"
+   ],
+   "team": "개인",
+   "start": "2026-11-30",
+   "deadline": "2026-12-04",
+   "reward": null,
+   "org": "(주)디오씨씨",
+   "status_hint": null,
+   "id": "linkareer-367901",
+   "title": "이데일리 문화대상 시상식 서포터즈 모집",
+   "url": "https://linkareer.com/activity/367901",
+   "org_type": "중소기업",
+   "form": "서포터즈",
+   "kind": "대외활동",
+   "categories": "서포터즈 기타",
+   "interests": "행사/페스티벌 디자인/사진/예술/영상",
+   "parser": "linkareer",
+   "fields": [
+    "문화기획"
+   ],
+   "first_seen": "2026-12-01",
+   "initial": false,
+   "detail_checked": false,
+   "last_seen": "2026-12-01",
+   "state": "open"
+  },
+  {
+   "source": "링커리어",
+   "source_id": "linkareer",
+   "targets": [
+    "대학생"
+   ],
+   "team": null,
+   "start": "2026-12-01",
+   "deadline": "2026-12-30",
+   "reward": null,
+   "org": "마인드앤매뉴얼",
+   "status_hint": null,
+   "id": "linkareer-367889",
+   "title": "CPR 메신저스 12기 모여라! 배우고 전달하자!",
+   "url": "https://linkareer.com/activity/367889",
+   "org_type": "중소기업",
+   "form": "대외활동",
+   "kind": "대외활동",
+   "categories": "멘토링",
+   "interests": "교육 의료/보건",
+   "parser": "linkareer",
+   "fields": [
+    "브랜드·마케팅"
+   ],
+   "first_seen": "2026-12-01",
+   "initial": false,
+   "detail_checked": false,
+   "last_seen": "2026-12-01",
+   "state": "open"
+  },
+  {
+   "source": "콘테스트코리아",
+   "source_id": "contestkorea",
+   "targets": [
+    "일반인",
+    "청소년"
+   ],
+   "team": null,
+   "start": "2026-11-23",
+   "deadline": "2026-12-10",
+   "reward": "없음",
+   "org": "한국사회적기업진흥원",
+   "status_hint": "open",
+   "id": "ck-202611230026",
+   "title": "2026년 3차 사회연대경제 SE브릿지 공모전",
+   "url": "https://www.contestkorea.com/sub/view.php?int_gbn=1&Txt_bcode=031410001&str_no=202611230026",
+   "form": "아이디어 제안",
+   "categories": "아이디어•건축•창업",
+   "kind": "공모전",
+   "posted": "2026-11-23",
+   "parser": "contestkorea",
+   "fields": [
+    "공공문제·정책제안"
+   ],
+   "first_seen": "2026-12-01",
+   "initial": false,
+   "detail_checked": true,
+   "last_seen": "2026-12-01",
+   "state": "open"
+  },
+  {
+   "source": "콘테스트코리아",
+   "source_id": "contestkorea",
+   "targets": [
+    "대학생",
+    "일반인",
+    "청소년"
+   ],
+   "team": null,
+   "start": "2026-11-23",
+   "deadline": "2026-12-13",
+   "reward": "기타 :커피쿠폰",
+   "org": "한국세라믹기술원",
+   "status_hint": "open",
+   "id": "ck-202611230009",
+   "title": "【한국세라믹기술원】 대국민 안전제안 공모전",
+   "url": "https://www.contestkorea.com/sub/view.php?int_gbn=1&Txt_bcode=031410001&str_no=202611230009",
+   "form": "아이디어 제안",
+   "categories": "아이디어•건축•창업",
+   "kind": "공모전",
+   "posted": "2026-11-23",
+   "parser": "contestkorea",
+   "fields": [
+    "공공문제·정책제안"
+   ],
+   "first_seen": "2026-12-01",
+   "initial": false,
+   "detail_checked": true,
+   "last_seen": "2026-12-01",
+   "state": "open"
+  },
+  {
+   "source": "콘테스트코리아",
+   "source_id": "contestkorea",
+   "targets": [
+    "대학생",
+    "일반인",
+    "청소년"
+   ],
+   "team": "개인·팀",
+   "start": "2026-11-30",
+   "deadline": "2026-12-11",
+   "reward": "상금(총상금 : 100만원 / 1위 : 100만원)",
+   "org": "(재)전남테크노파크",
+   "status_hint": "open",
+   "id": "ck-202612010021",
+   "title": "호남권 반도체 첨단국가산업단지 브랜드 명칭 공모전",
+   "url": "https://www.contestkorea.com/sub/view.php?int_gbn=1&Txt_bcode=030210001&str_no=202612010021",
+   "form": "아이디어 제안",
+   "categories": "네이밍•슬로건",
+   "kind": "공모전",
+   "posted": "2026-12-01",
+   "parser": "contestkorea",
+   "fields": [
+    "브랜드·마케팅"
+   ],
+   "also": [
+    {
+     "source": "위비티",
+     "url": "https://www.wevity.com/?c=find&s=1&gub=1&gbn=view&ix=112648"
+    }
+   ],
+   "first_seen": "2026-12-01",
+   "initial": false,
+   "detail_checked": true,
+   "last_seen": "2026-12-01",
+   "state": "open"
+  },
+  {
+   "source": "위비티",
+   "source_id": "wevity",
+   "targets": [
+    "일반인",
+    "대학생"
+   ],
+   "team": null,
+   "start": null,
+   "deadline": "2026-12-14",
+   "reward": null,
+   "org": "국립한국교통대학교 앵커사업단",
+   "status_hint": "upcoming",
+   "id": "wevity-112665",
+   "title": "FLIP 48 충주 48시간 지역 문제해결 해커톤 참가자 모집",
+   "url": "https://www.wevity.com/?c=find&s=1&gub=1&gbn=view&ix=112665",
+   "form": "기획서",
+   "categories": "기획/아이디어",
+   "kind": "공모전",
+   "parser": "wevity",
+   "fields": [
+    "공공문제·정책제안"
+   ],
+   "first_seen": "2026-12-01",
+   "initial": false,
+   "detail_checked": false,
+   "last_seen": "2026-12-01",
    "state": "upcoming"
+  },
+  {
+   "source": "위비티",
+   "source_id": "wevity",
+   "targets": [
+    "대학생"
+   ],
+   "team": null,
+   "start": null,
+   "deadline": "2027-02-28",
+   "reward": null,
+   "org": "B김준기문화재단",
+   "status_hint": "open",
+   "id": "wevity-112646",
+   "title": "2027 제17회 DB보험 금융 공모전 (IFC)",
+   "url": "https://www.wevity.com/?c=find&s=1&gub=1&gbn=view&ix=112646",
+   "form": "아이디어 제안",
+   "categories": "기획/아이디어",
+   "kind": "공모전",
+   "parser": "wevity",
+   "fields": [
+    "문화정책",
+    "공공문제·정책제안"
+   ],
+   "first_seen": "2026-12-01",
+   "initial": false,
+   "detail_checked": false,
+   "last_seen": "2026-12-01",
+   "state": "open"
+  },
+  {
+   "source": "위비티",
+   "source_id": "wevity",
+   "targets": [
+    "일반인"
+   ],
+   "team": null,
+   "start": null,
+   "deadline": "2026-12-31",
+   "reward": null,
+   "org": "인사혁신처",
+   "status_hint": "open",
+   "id": "wevity-112585",
+   "title": "[인사혁신처] 우리가 쓰는 국민추천제 첫 문장 - 국민추천제 홍보 문구 공모",
+   "url": "https://www.wevity.com/?c=find&s=1&gub=1&gbn=view&ix=112585",
+   "form": "아이디어 제안",
+   "categories": "네이밍/슬로건",
+   "kind": "공모전",
+   "parser": "wevity",
+   "fields": [
+    "브랜드·마케팅",
+    "공공문제·정책제안"
+   ],
+   "first_seen": "2026-12-01",
+   "initial": false,
+   "detail_checked": false,
+   "last_seen": "2026-12-01",
+   "state": "open"
+  },
+  {
+   "source": "위비티",
+   "source_id": "wevity",
+   "targets": [
+    "일반인"
+   ],
+   "team": null,
+   "start": null,
+   "deadline": "2026-12-08",
+   "reward": null,
+   "org": "조달청",
+   "status_hint": "open",
+   "id": "wevity-112593",
+   "title": "[조달청] 2026년 3차 혁신제품 스카우터 데모데이 국민평가단(대면) 모집",
+   "url": "https://www.wevity.com/?c=find&s=1&gub=1&gbn=view&ix=112593",
+   "form": "대외활동",
+   "categories": "대외활동/서포터즈",
+   "kind": "대외활동",
+   "parser": "wevity",
+   "fields": [
+    "공공문제·정책제안"
+   ],
+   "first_seen": "2026-12-01",
+   "initial": false,
+   "detail_checked": false,
+   "last_seen": "2026-12-01",
+   "state": "open"
+  },
+  {
+   "source": "위비티",
+   "source_id": "wevity",
+   "targets": [
+    "일반인"
+   ],
+   "team": null,
+   "start": null,
+   "deadline": "2027-01-31",
+   "reward": null,
+   "org": "인사혁신처",
+   "status_hint": "open",
+   "id": "wevity-112587",
+   "title": "[인사혁신처] 국민추천제 개편 누리집 탐정단 모집",
+   "url": "https://www.wevity.com/?c=find&s=1&gub=1&gbn=view&ix=112587",
+   "form": "서포터즈",
+   "categories": "대외활동/서포터즈",
+   "kind": "대외활동",
+   "parser": "wevity",
+   "fields": [
+    "공공문제·정책제안"
+   ],
+   "first_seen": "2026-12-01",
+   "initial": false,
+   "detail_checked": false,
+   "last_seen": "2026-12-01",
+   "state": "open"
+  },
+  {
+   "source": "위비티",
+   "source_id": "wevity",
+   "targets": [
+    "일반인",
+    "대학생"
+   ],
+   "team": null,
+   "start": null,
+   "deadline": "2026-12-08",
+   "reward": null,
+   "org": "부산광역시",
+   "status_hint": "open",
+   "id": "wevity-112598",
+   "title": "이것도 부산제품이야 시민참여 공모",
+   "url": "https://www.wevity.com/?c=find&s=1&gub=1&gbn=view&ix=112598",
+   "form": null,
+   "categories": "기타",
+   "kind": "공모전",
+   "parser": "wevity",
+   "fields": [
+    "공공문제·정책제안"
+   ],
+   "first_seen": "2026-12-01",
+   "initial": false,
+   "detail_checked": false,
+   "last_seen": "2026-12-01",
+   "state": "open"
   }
  ]
 }
