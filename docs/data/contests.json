@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-04T06:48+09:00",
+ "updated": "2026-12-04T20:15+09:00",
  "contests": [
   {
    "source": "링커리어",
@@ -5172,9 +5172,7 @@
    "source": "링커리어",
    "source_id": "linkareer",
    "targets": [
-    "대학생",
-    "일반인",
-    "청소년"
+    "일반인"
    ],
    "team": "개인",
    "start": "2026-01-01",
@@ -5198,10 +5196,6 @@
     {
      "source": "링커리어",
      "url": "https://linkareer.com/activity/352199"
-    },
-    {
-     "source": "콘테스트코리아",
-     "url": "https://www.contestkorea.com/sub/view.php?int_gbn=2&Txt_bcode=040110001&str_no=202609180018"
     }
    ],
    "first_seen": "2026-11-25",
@@ -5929,7 +5923,7 @@
    ],
    "team": null,
    "start": null,
-   "deadline": "2026-12-07",
+   "deadline": "2026-12-06",
    "reward": null,
    "org": "SK행복나눔재단",
    "status_hint": "open",
@@ -6207,7 +6201,7 @@
    ],
    "team": null,
    "start": null,
-   "deadline": "2026-12-12",
+   "deadline": "2026-12-11",
    "reward": null,
    "org": "음성군",
    "status_hint": "open",
@@ -6235,7 +6229,7 @@
    ],
    "team": null,
    "start": null,
-   "deadline": "2026-12-07",
+   "deadline": "2026-12-06",
    "reward": null,
    "org": "넥슨",
    "status_hint": "open",
@@ -6263,7 +6257,7 @@
    ],
    "team": null,
    "start": null,
-   "deadline": "2026-12-12",
+   "deadline": "2026-12-11",
    "reward": null,
    "org": "충청남도",
    "status_hint": "open",
@@ -6316,7 +6310,7 @@
    "targets": [],
    "team": null,
    "start": null,
-   "deadline": "2027-01-01",
+   "deadline": "2026-12-31",
    "reward": null,
    "org": "영남대학교 법학전문대학원",
    "status_hint": "open",
@@ -6342,7 +6336,7 @@
    "targets": [],
    "team": null,
    "start": null,
-   "deadline": "2026-12-12",
+   "deadline": "2026-12-11",
    "reward": null,
    "org": "음성군장애인복지관",
    "status_hint": "open",
@@ -6370,7 +6364,7 @@
    ],
    "team": null,
    "start": null,
-   "deadline": "2026-12-09",
+   "deadline": "2026-12-08",
    "reward": null,
    "org": "한국철강협회",
    "status_hint": "open",
@@ -6458,7 +6452,7 @@
    ],
    "team": null,
    "start": null,
-   "deadline": "2026-12-14",
+   "deadline": "2026-12-13",
    "reward": null,
    "org": "국토안전관리원",
    "status_hint": "open",
@@ -6487,7 +6481,7 @@
    ],
    "team": null,
    "start": null,
-   "deadline": "2026-12-16",
+   "deadline": "2026-12-15",
    "reward": null,
    "org": "글로벌지식협력단지",
    "status_hint": "open",
@@ -6515,7 +6509,7 @@
    ],
    "team": null,
    "start": null,
-   "deadline": "2026-12-21",
+   "deadline": "2026-12-20",
    "reward": null,
    "org": "세종사이버대학교 상담심리학부",
    "status_hint": "open",
@@ -6544,7 +6538,7 @@
    ],
    "team": null,
    "start": null,
-   "deadline": "2027-01-01",
+   "deadline": "2026-12-31",
    "reward": null,
    "org": "관악구장애인종합복지관",
    "status_hint": "open",
@@ -8057,7 +8051,7 @@
    "first_seen": "2026-11-29",
    "initial": false,
    "detail_checked": false,
-   "last_seen": "2026-11-29",
+   "last_seen": "2026-12-04",
    "state": "open"
   },
   {
@@ -8351,7 +8345,7 @@
    ],
    "team": null,
    "start": null,
-   "deadline": "2027-01-01",
+   "deadline": "2026-12-31",
    "reward": null,
    "org": "주식회사 도리당",
    "status_hint": "open",
@@ -9348,7 +9342,7 @@
    ],
    "team": null,
    "start": null,
-   "deadline": "2027-03-01",
+   "deadline": "2027-02-28",
    "reward": null,
    "org": "B김준기문화재단",
    "status_hint": "open",
@@ -9489,7 +9483,7 @@
    "targets": [],
    "team": null,
    "start": null,
-   "deadline": "2026-12-12",
+   "deadline": "2026-12-11",
    "reward": null,
    "org": "김천시시설관리공단",
    "status_hint": "open",
@@ -9918,6 +9912,10 @@
     "공공문제·정책제안"
    ],
    "also": [
+    {
+     "source": "콘테스트코리아",
+     "url": "https://www.contestkorea.com/sub/view.php?int_gbn=1&Txt_bcode=031410001&str_no=202612030032"
+    },
     {
      "source": "위비티",
      "url": "https://www.wevity.com/?c=find&s=1&gub=1&gbn=view&ix=112665"
@@ -10415,7 +10413,7 @@
    ],
    "team": null,
    "start": null,
-   "deadline": "2026-12-17",
+   "deadline": "2026-12-16",
    "reward": null,
    "org": "경찰대학 치안정책연구소",
    "status_hint": "open",
@@ -10443,7 +10441,7 @@
    ],
    "team": null,
    "start": null,
-   "deadline": "2026-12-19",
+   "deadline": "2026-12-18",
    "reward": null,
    "org": "제주중앙여자중학교",
    "status_hint": "open",
@@ -10471,7 +10469,7 @@
    ],
    "team": null,
    "start": null,
-   "deadline": "2026-12-12",
+   "deadline": "2026-12-11",
    "reward": null,
    "org": "경찰청",
    "status_hint": "open",
@@ -10501,13 +10499,427 @@
    ],
    "team": null,
    "start": null,
-   "deadline": "2026-12-18",
+   "deadline": "2026-12-17",
    "reward": null,
    "org": "자양종합사회복지관",
    "status_hint": "open",
    "id": "wevity-112690",
    "title": "[자양종합사회복지관] 진로 경험치 UP! 사회복지사 직로체험&봉사활동 참가자 모집",
    "url": "https://www.wevity.com/?c=find&s=1&gub=1&gbn=view&ix=112690",
+   "form": null,
+   "categories": "기타",
+   "kind": "공모전",
+   "parser": "wevity",
+   "fields": [
+    "공공문제·정책제안"
+   ],
+   "first_seen": "2026-12-04",
+   "initial": false,
+   "detail_checked": false,
+   "last_seen": "2026-12-04",
+   "state": "open"
+  },
+  {
+   "source": "링커리어",
+   "source_id": "linkareer",
+   "targets": [
+    "일반인"
+   ],
+   "team": null,
+   "start": "2026-12-01",
+   "deadline": "2026-12-25",
+   "reward": "총 30,000만원",
+   "org": "도서출판 하영인",
+   "status_hint": null,
+   "id": "linkareer-369085",
+   "title": "월간 「삶의 온기」 27. 2월 호 원고 모집",
+   "url": "https://linkareer.com/activity/369085",
+   "org_type": "중소기업",
+   "form": null,
+   "kind": "공모전",
+   "categories": "문학/시나리오",
+   "interests": "문화/역사 콘텐츠",
+   "parser": "linkareer",
+   "fields": [
+    "문화기획"
+   ],
+   "first_seen": "2026-12-04",
+   "initial": false,
+   "detail_checked": false,
+   "last_seen": "2026-12-04",
+   "state": "open"
+  },
+  {
+   "source": "링커리어",
+   "source_id": "linkareer",
+   "targets": [
+    "대학생"
+   ],
+   "team": null,
+   "start": "2027-01-04",
+   "deadline": "2027-01-29",
+   "reward": "총 100만원",
+   "org": "캠퍼스 불편수집소",
+   "status_hint": null,
+   "id": "linkareer-369081",
+   "title": "캠퍼스 불편수집소 대학생 창업 아이디어 공모전",
+   "url": "https://linkareer.com/activity/369081",
+   "org_type": "기타",
+   "form": "아이디어 제안",
+   "kind": "공모전",
+   "categories": "기획/아이디어",
+   "interests": "창업/자기계발",
+   "parser": "linkareer",
+   "fields": [
+    "공공문제·정책제안"
+   ],
+   "first_seen": "2026-12-04",
+   "initial": false,
+   "detail_checked": false,
+   "last_seen": "2026-12-04",
+   "state": "upcoming"
+  },
+  {
+   "source": "링커리어",
+   "source_id": "linkareer",
+   "targets": [
+    "일반인"
+   ],
+   "team": "개인",
+   "start": "2026-12-01",
+   "deadline": "2026-12-09",
+   "reward": "총 260만원",
+   "org": "사립학교교직원연금공단",
+   "status_hint": null,
+   "id": "linkareer-369046",
+   "title": "생성형 AI를 활용한 사학연금 ESG경영 콘텐츠 공모전",
+   "url": "https://linkareer.com/activity/369046",
+   "org_type": "비영리단체/협회/재단",
+   "form": "아이디어 제안",
+   "kind": "공모전",
+   "categories": "기획/아이디어",
+   "interests": "콘텐츠",
+   "parser": "linkareer",
+   "fields": [
+    "문화기획",
+    "공공문제·정책제안"
+   ],
+   "first_seen": "2026-12-04",
+   "initial": false,
+   "detail_checked": false,
+   "last_seen": "2026-12-04",
+   "state": "open"
+  },
+  {
+   "source": "링커리어",
+   "source_id": "linkareer",
+   "targets": [
+    "대학생",
+    "일반인"
+   ],
+   "team": null,
+   "start": "2026-11-27",
+   "deadline": "2026-12-08",
+   "reward": "총 300만원",
+   "org": "부산광역시",
+   "status_hint": null,
+   "id": "linkareer-369045",
+   "title": "이것도 부산제품이야 시민참여 공모",
+   "url": "https://linkareer.com/activity/369045",
+   "org_type": "기타",
+   "form": "아이디어 제안",
+   "kind": "공모전",
+   "categories": "기타 기획/아이디어",
+   "interests": "콘텐츠",
+   "parser": "linkareer",
+   "fields": [
+    "공공문제·정책제안"
+   ],
+   "also": [
+    {
+     "source": "위비티",
+     "url": "https://www.wevity.com/?c=find&s=1&gub=1&gbn=view&ix=112598"
+    }
+   ],
+   "first_seen": "2026-12-04",
+   "initial": false,
+   "detail_checked": false,
+   "last_seen": "2026-12-04",
+   "state": "open"
+  },
+  {
+   "source": "링커리어",
+   "source_id": "linkareer",
+   "targets": [
+    "일반인"
+   ],
+   "team": null,
+   "start": "2026-11-26",
+   "deadline": "2026-12-11",
+   "reward": "총 300만원",
+   "org": "부산예술문화단체총연합회",
+   "status_hint": null,
+   "id": "linkareer-368977",
+   "title": "<2027 문화가 있는 날: 예감> 지원 모집공고",
+   "url": "https://linkareer.com/activity/368977",
+   "org_type": "비영리단체/협회/재단",
+   "form": null,
+   "kind": "공모전",
+   "categories": "예체능/패션 전시/페스티벌",
+   "interests": "행사/페스티벌 디자인/사진/예술/영상",
+   "parser": "linkareer",
+   "fields": [
+    "문화기획"
+   ],
+   "first_seen": "2026-12-04",
+   "initial": false,
+   "detail_checked": false,
+   "last_seen": "2026-12-04",
+   "state": "open"
+  },
+  {
+   "source": "링커리어",
+   "source_id": "linkareer",
+   "targets": [
+    "대학생",
+    "일반인"
+   ],
+   "team": "개인",
+   "start": "2026-12-04",
+   "deadline": "2026-12-27",
+   "reward": null,
+   "org": "국립세계문자박물관",
+   "status_hint": null,
+   "id": "linkareer-369162",
+   "title": "국립세계문자박물관 모우먼트(MoWment) 기자단 2기 모집",
+   "url": "https://linkareer.com/activity/369162",
+   "org_type": "비영리단체/협회/재단",
+   "form": "서포터즈",
+   "kind": "대외활동",
+   "categories": "기자단",
+   "interests": "디자인/사진/예술/영상 콘텐츠",
+   "parser": "linkareer",
+   "fields": [
+    "문화기획"
+   ],
+   "also": [
+    {
+     "source": "위비티",
+     "url": "https://www.wevity.com/?c=find&s=1&gub=1&gbn=view&ix=112737"
+    }
+   ],
+   "first_seen": "2026-12-04",
+   "initial": false,
+   "detail_checked": false,
+   "last_seen": "2026-12-04",
+   "state": "open"
+  },
+  {
+   "source": "링커리어",
+   "source_id": "linkareer",
+   "targets": [
+    "대학생",
+    "일반인"
+   ],
+   "team": "개인",
+   "start": "2026-12-04",
+   "deadline": "2026-12-30",
+   "reward": null,
+   "org": "굿네이버스 경기2사업본부",
+   "status_hint": null,
+   "id": "linkareer-369054",
+   "title": "[굿네이버스] 2027년 콘텐츠 기획 스펙의 시작ㅣ 사회문제해결 서포터즈 모집",
+   "url": "https://linkareer.com/activity/369054",
+   "org_type": "비영리단체/협회/재단",
+   "form": "서포터즈",
+   "kind": "대외활동",
+   "categories": "마케터 서포터즈",
+   "interests": "교육 경영/컨설팅/마케팅",
+   "parser": "linkareer",
+   "fields": [
+    "문화기획",
+    "공공문제·정책제안"
+   ],
+   "first_seen": "2026-12-04",
+   "initial": false,
+   "detail_checked": false,
+   "last_seen": "2026-12-04",
+   "state": "open"
+  },
+  {
+   "source": "링커리어",
+   "source_id": "linkareer",
+   "targets": [
+    "대학생",
+    "일반인",
+    "청년",
+    "청소년"
+   ],
+   "team": "개인",
+   "start": "2026-12-04",
+   "deadline": "2027-02-13",
+   "reward": null,
+   "org": "재단법인 수원시청소년청년재단",
+   "status_hint": null,
+   "id": "linkareer-369025",
+   "title": "수원시청소년청년재단 홍보 기자단 2기 모집",
+   "url": "https://linkareer.com/activity/369025",
+   "org_type": "비영리단체/협회/재단",
+   "form": "서포터즈",
+   "kind": "대외활동",
+   "categories": "서포터즈 기자단",
+   "interests": "언론/미디어 콘텐츠",
+   "parser": "linkareer",
+   "fields": [
+    "브랜드·마케팅"
+   ],
+   "also": [
+    {
+     "source": "링커리어",
+     "url": "https://linkareer.com/activity/368894"
+    }
+   ],
+   "first_seen": "2026-12-04",
+   "initial": false,
+   "detail_checked": false,
+   "last_seen": "2026-12-04",
+   "state": "open"
+  },
+  {
+   "source": "링커리어",
+   "source_id": "linkareer",
+   "targets": [
+    "대학생"
+   ],
+   "team": "개인",
+   "start": "2026-12-04",
+   "deadline": "2026-12-12",
+   "reward": null,
+   "org": "주식회사 에이피크",
+   "status_hint": null,
+   "id": "linkareer-369019",
+   "title": "알디콤 대학생 로컬 캠페인 서포터즈 1기 (~12/12)",
+   "url": "https://linkareer.com/activity/369019",
+   "org_type": "중소기업",
+   "form": "서포터즈",
+   "kind": "대외활동",
+   "categories": "서포터즈",
+   "interests": "경영/컨설팅/마케팅 유통/물류",
+   "parser": "linkareer",
+   "fields": [
+    "문화기획",
+    "브랜드·마케팅"
+   ],
+   "first_seen": "2026-12-04",
+   "initial": false,
+   "detail_checked": false,
+   "last_seen": "2026-12-04",
+   "state": "open"
+  },
+  {
+   "source": "콘테스트코리아",
+   "source_id": "contestkorea",
+   "targets": [
+    "일반인",
+    "청년",
+    "청소년"
+   ],
+   "team": "개인·팀",
+   "start": "2026-11-17",
+   "deadline": "2026-12-13",
+   "reward": "상금+상품(총상금 : 300만원 / 1위 : 100만원 / 참가상품 )",
+   "org": "무역투자연구센터",
+   "status_hint": "open",
+   "id": "ck-202611260048",
+   "title": "「Post 수출 1조 달러 아이디어」 공모전",
+   "url": "https://www.contestkorea.com/sub/view.php?int_gbn=1&Txt_bcode=031410001&str_no=202611260048",
+   "form": "아이디어 제안",
+   "categories": "아이디어•건축•창업",
+   "kind": "공모전",
+   "posted": "2026-11-26",
+   "parser": "contestkorea",
+   "fields": [
+    "공공문제·정책제안"
+   ],
+   "first_seen": "2026-12-04",
+   "initial": false,
+   "detail_checked": true,
+   "last_seen": "2026-12-04",
+   "state": "open"
+  },
+  {
+   "source": "콘테스트코리아",
+   "source_id": "contestkorea",
+   "targets": [
+    "대학생",
+    "일반인",
+    "청년",
+    "청소년"
+   ],
+   "team": null,
+   "start": "2026-12-07",
+   "deadline": "2027-01-31",
+   "reward": "없음",
+   "org": "서울특별시의회",
+   "status_hint": "upcoming",
+   "id": "ck-202612030016",
+   "title": "2027년도 서울특별시의회 청년 학술 논문 공모전 주제 제안",
+   "url": "https://www.contestkorea.com/sub/view.php?int_gbn=1&Txt_bcode=031410001&str_no=202612030016",
+   "form": "기획서",
+   "categories": "학문•과학•IT",
+   "kind": "공모전",
+   "posted": "2026-12-03",
+   "parser": "contestkorea",
+   "fields": [
+    "공공문제·정책제안"
+   ],
+   "first_seen": "2026-12-04",
+   "initial": false,
+   "detail_checked": true,
+   "last_seen": "2026-12-04",
+   "state": "upcoming"
+  },
+  {
+   "source": "위비티",
+   "source_id": "wevity",
+   "targets": [
+    "대학생"
+   ],
+   "team": null,
+   "start": null,
+   "deadline": "2027-01-02",
+   "reward": null,
+   "org": "Zentryx",
+   "status_hint": "open",
+   "id": "wevity-112736",
+   "title": "ZENprep Global AI Marketing Challenge",
+   "url": "https://www.wevity.com/?c=find&s=1&gub=1&gbn=view&ix=112736",
+   "form": "기획서",
+   "categories": "광고/마케팅",
+   "kind": "공모전",
+   "parser": "wevity",
+   "fields": [
+    "브랜드·마케팅"
+   ],
+   "first_seen": "2026-12-04",
+   "initial": false,
+   "detail_checked": false,
+   "last_seen": "2026-12-04",
+   "state": "open"
+  },
+  {
+   "source": "위비티",
+   "source_id": "wevity",
+   "targets": [],
+   "team": null,
+   "start": null,
+   "deadline": "2026-12-24",
+   "reward": null,
+   "org": "사단법인 한국주거복지포럼",
+   "status_hint": "open",
+   "id": "wevity-112694",
+   "title": "제13회 주거복지활동 우수사례 공모",
+   "url": "https://www.wevity.com/?c=find&s=1&gub=1&gbn=view&ix=112694",
    "form": null,
    "categories": "기타",
    "kind": "공모전",
