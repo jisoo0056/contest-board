@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-08T15:53+09:00",
+ "updated": "2026-12-08T16:51+09:00",
  "contests": [
   {
    "source": "링커리어",
@@ -12053,8 +12053,7 @@
    "source_id": "contestkorea",
    "targets": [
     "대학생",
-    "일반인",
-    "청소년"
+    "일반인"
    ],
    "team": null,
    "start": "2026-11-24",
@@ -12085,8 +12084,7 @@
    "targets": [
     "대학생",
     "일반인",
-    "청년",
-    "청소년"
+    "청년"
    ],
    "team": null,
    "start": "2026-12-01",
@@ -12117,8 +12115,7 @@
    "targets": [
     "대학생",
     "일반인",
-    "청년",
-    "청소년"
+    "청년"
    ],
    "team": "팀",
    "start": "2026-11-30",
@@ -12191,6 +12188,36 @@
    "categories": "대외활동/서포터즈",
    "kind": "대외활동",
    "parser": "wevity",
+   "fields": [
+    "문화기획"
+   ],
+   "first_seen": "2026-12-08",
+   "initial": false,
+   "detail_checked": false,
+   "last_seen": "2026-12-08",
+   "state": "open"
+  },
+  {
+   "source": "링커리어",
+   "source_id": "linkareer",
+   "targets": [
+    "대학생"
+   ],
+   "team": "개인·팀",
+   "start": "2026-12-01",
+   "deadline": "2027-01-26",
+   "reward": "총 2,000만원",
+   "org": "전건작 / 출판사 감도",
+   "status_hint": null,
+   "id": "linkareer-369910",
+   "title": "전국건축작품자랑 공모전 2026-2027",
+   "url": "https://linkareer.com/activity/369910",
+   "org_type": "중소기업",
+   "form": null,
+   "kind": "공모전",
+   "categories": "건축/건설/인테리어",
+   "interests": "디자인/사진/예술/영상",
+   "parser": "linkareer",
    "fields": [
     "문화기획"
    ],
