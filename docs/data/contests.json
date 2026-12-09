@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-09T13:59+09:00",
+ "updated": "2026-12-09T16:06+09:00",
  "contests": [
   {
    "source": "링커리어",
@@ -12010,10 +12010,6 @@
     {
      "source": "링커리어",
      "url": "https://linkareer.com/activity/369487"
-    },
-    {
-     "source": "위비티",
-     "url": "https://www.wevity.com/?c=find&s=1&gub=1&gbn=view&ix=112748"
     }
    ],
    "first_seen": "2026-12-08",
@@ -12394,10 +12390,7 @@
   {
    "source": "콘테스트코리아",
    "source_id": "contestkorea",
-   "targets": [
-    "일반인",
-    "청소년"
-   ],
+   "targets": [],
    "team": "개인",
    "start": "2026-11-27",
    "deadline": "2026-12-11",
@@ -12456,6 +12449,36 @@
    "first_seen": "2026-12-09",
    "initial": false,
    "detail_checked": true,
+   "last_seen": "2026-12-09",
+   "state": "open"
+  },
+  {
+   "source": "링커리어",
+   "source_id": "linkareer",
+   "targets": [
+    "일반인"
+   ],
+   "team": "개인",
+   "start": "2026-12-09",
+   "deadline": "2026-12-20",
+   "reward": null,
+   "org": "(주) 세정서울지사",
+   "status_hint": null,
+   "id": "linkareer-370161",
+   "title": "[세정] 디지털 매거진 해피커 콘텐츠 에디터 서포터즈 모집 (~12/20)",
+   "url": "https://linkareer.com/activity/370161",
+   "org_type": "중견기업",
+   "form": "서포터즈",
+   "kind": "대외활동",
+   "categories": "서포터즈 마케터",
+   "interests": "언론/미디어 경영/컨설팅/마케팅",
+   "parser": "linkareer",
+   "fields": [
+    "문화기획"
+   ],
+   "first_seen": "2026-12-09",
+   "initial": false,
+   "detail_checked": false,
    "last_seen": "2026-12-09",
    "state": "open"
   }
