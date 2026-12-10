@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-10T17:59+09:00",
+ "updated": "2026-12-10T19:46+09:00",
  "contests": [
   {
    "source": "링커리어",
@@ -12819,9 +12819,7 @@
    "source": "콘테스트코리아",
    "source_id": "contestkorea",
    "targets": [
-    "대학생",
-    "일반인",
-    "청소년"
+    "대학생"
    ],
    "team": null,
    "start": "2026-12-07",
@@ -12852,8 +12850,7 @@
    "targets": [
     "대학생",
     "일반인",
-    "청년",
-    "청소년"
+    "청년"
    ],
    "team": null,
    "start": "2026-12-04",
@@ -12897,6 +12894,65 @@
    "parser": "wevity",
    "fields": [
     "문화기획"
+   ],
+   "first_seen": "2026-12-10",
+   "initial": false,
+   "detail_checked": false,
+   "last_seen": "2026-12-10",
+   "state": "open"
+  },
+  {
+   "source": "링커리어",
+   "source_id": "linkareer",
+   "targets": [
+    "대학생",
+    "일반인"
+   ],
+   "team": null,
+   "start": "2026-12-01",
+   "deadline": "2026-12-29",
+   "reward": null,
+   "org": "주식회사 라이즈러닝",
+   "status_hint": null,
+   "id": "linkareer-370548",
+   "title": "비전공자도 가능한 3D 콘텐츠 제작 과정, 내일배움카드로 시작하세요",
+   "url": "https://linkareer.com/activity/370548",
+   "org_type": "중소기업",
+   "form": "결과물",
+   "kind": "공모전",
+   "categories": "사진/영상/UCC 캐릭터/만화/게임",
+   "interests": "디자인/사진/예술/영상",
+   "parser": "linkareer",
+   "fields": [
+    "문화기획"
+   ],
+   "first_seen": "2026-12-10",
+   "initial": false,
+   "detail_checked": false,
+   "last_seen": "2026-12-10",
+   "state": "open"
+  },
+  {
+   "source": "위비티",
+   "source_id": "wevity",
+   "targets": [
+    "대학생"
+   ],
+   "team": null,
+   "start": null,
+   "deadline": "2026-12-27",
+   "reward": null,
+   "org": "국민연금공단 국민연금연구원",
+   "status_hint": "open",
+   "id": "wevity-112734",
+   "title": "제11회 국민노후보장패널조사 학술대회 연구계획서 공모",
+   "url": "https://www.wevity.com/?c=find&s=1&gub=1&gbn=view&ix=112734",
+   "form": "기획서",
+   "categories": "논문/리포트",
+   "kind": "공모전",
+   "parser": "wevity",
+   "fields": [
+    "공공문제·정책제안"
    ],
    "first_seen": "2026-12-10",
    "initial": false,
