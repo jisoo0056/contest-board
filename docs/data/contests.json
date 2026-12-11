@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-11T19:35+09:00",
+ "updated": "2026-12-11T20:46+09:00",
  "contests": [
   {
    "source": "링커리어",
@@ -13131,6 +13131,42 @@
    "first_seen": "2026-12-11",
    "initial": false,
    "detail_checked": true,
+   "last_seen": "2026-12-11",
+   "state": "open"
+  },
+  {
+   "source": "링커리어",
+   "source_id": "linkareer",
+   "targets": [
+    "대학생"
+   ],
+   "team": "개인",
+   "start": "2026-12-11",
+   "deadline": "2026-12-28",
+   "reward": null,
+   "org": "국립전주박물관",
+   "status_hint": null,
+   "id": "linkareer-370813",
+   "title": "국립전주박물관 제7기 대학생 SNS 기자단",
+   "url": "https://linkareer.com/activity/370813",
+   "org_type": "공공기관/공기업",
+   "form": "서포터즈",
+   "kind": "대외활동",
+   "categories": "기자단",
+   "interests": "콘텐츠",
+   "parser": "linkareer",
+   "fields": [
+    "문화기획"
+   ],
+   "also": [
+    {
+     "source": "콘테스트코리아",
+     "url": "https://www.contestkorea.com/sub/view.php?int_gbn=2&Txt_bcode=040110001&str_no=202612100016"
+    }
+   ],
+   "first_seen": "2026-12-11",
+   "initial": false,
+   "detail_checked": false,
    "last_seen": "2026-12-11",
    "state": "open"
   }
