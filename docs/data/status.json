@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-12T19:43+09:00",
+ "updated": "2026-12-12T20:58+09:00",
  "sources": {
   "linkareer": {
    "ok": true,
@@ -10,8 +10,8 @@
    "count": 957
   },
   "wevity": {
-   "ok": true,
-   "count": 328
+   "ok": false,
+   "error": "ReadTimeout: HTTPSConnectionPool(host='www.wevity.com', port=443): Read timed out. (read timeout=30)"
   },
   "mcst": {
    "ok": true,
