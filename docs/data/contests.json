@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-12T20:58+09:00",
+ "updated": "2026-12-13T17:52+09:00",
  "contests": [
   {
    "source": "링커리어",
@@ -30,7 +30,7 @@
    "first_seen": "2026-11-25",
    "initial": true,
    "detail_checked": false,
-   "last_seen": "2026-12-12",
+   "last_seen": "2026-12-13",
    "state": "open"
   },
   {
@@ -141,12 +141,16 @@
     {
      "source": "콘테스트코리아",
      "url": "https://www.contestkorea.com/sub/view.php?int_gbn=1&Txt_bcode=030210001&str_no=202611240019"
+    },
+    {
+     "source": "위비티",
+     "url": "https://www.wevity.com/?c=find&s=1&gub=1&gbn=view&ix=112490"
     }
    ],
    "first_seen": "2026-11-25",
    "initial": true,
    "detail_checked": false,
-   "last_seen": "2026-12-12",
+   "last_seen": "2026-12-13",
    "state": "open"
   },
   {
@@ -208,7 +212,7 @@
    "first_seen": "2026-11-25",
    "initial": true,
    "detail_checked": false,
-   "last_seen": "2026-12-12",
+   "last_seen": "2026-12-13",
    "state": "open"
   },
   {
@@ -276,7 +280,7 @@
    "first_seen": "2026-11-25",
    "initial": true,
    "detail_checked": false,
-   "last_seen": "2026-12-12",
+   "last_seen": "2026-12-13",
    "state": "open"
   },
   {
@@ -303,10 +307,16 @@
    "fields": [
     "문화기획"
    ],
+   "also": [
+    {
+     "source": "위비티",
+     "url": "https://www.wevity.com/?c=find&s=1&gub=1&gbn=view&ix=112541"
+    }
+   ],
    "first_seen": "2026-11-25",
    "initial": true,
    "detail_checked": false,
-   "last_seen": "2026-12-12",
+   "last_seen": "2026-12-13",
    "state": "open"
   },
   {
@@ -444,10 +454,16 @@
    "fields": [
     "공공문제·정책제안"
    ],
+   "also": [
+    {
+     "source": "위비티",
+     "url": "https://www.wevity.com/?c=find&s=1&gub=1&gbn=view&ix=112567"
+    }
+   ],
    "first_seen": "2026-11-25",
    "initial": true,
    "detail_checked": false,
-   "last_seen": "2026-12-12",
+   "last_seen": "2026-12-13",
    "state": "open"
   },
   {
@@ -576,7 +592,7 @@
    "first_seen": "2026-11-25",
    "initial": true,
    "detail_checked": false,
-   "last_seen": "2026-12-12",
+   "last_seen": "2026-12-13",
    "state": "open"
   },
   {
@@ -697,7 +713,7 @@
    "first_seen": "2026-11-25",
    "initial": true,
    "detail_checked": false,
-   "last_seen": "2026-12-12",
+   "last_seen": "2026-12-13",
    "state": "open"
   },
   {
@@ -724,10 +740,16 @@
    "fields": [
     "공공문제·정책제안"
    ],
+   "also": [
+    {
+     "source": "위비티",
+     "url": "https://www.wevity.com/?c=find&s=1&gub=1&gbn=view&ix=112445"
+    }
+   ],
    "first_seen": "2026-11-25",
    "initial": true,
    "detail_checked": false,
-   "last_seen": "2026-12-12",
+   "last_seen": "2026-12-13",
    "state": "open"
   },
   {
@@ -878,12 +900,16 @@
     {
      "source": "콘테스트코리아",
      "url": "https://www.contestkorea.com/sub/view.php?int_gbn=1&Txt_bcode=030210001&str_no=202611180019"
+    },
+    {
+     "source": "위비티",
+     "url": "https://www.wevity.com/?c=find&s=1&gub=1&gbn=view&ix=112443"
     }
    ],
    "first_seen": "2026-11-25",
    "initial": true,
    "detail_checked": false,
-   "last_seen": "2026-12-12",
+   "last_seen": "2026-12-13",
    "state": "open"
   },
   {
@@ -1011,7 +1037,7 @@
    "first_seen": "2026-11-25",
    "initial": true,
    "detail_checked": false,
-   "last_seen": "2026-12-12",
+   "last_seen": "2026-12-13",
    "state": "open"
   },
   {
@@ -1041,7 +1067,7 @@
    "first_seen": "2026-11-25",
    "initial": true,
    "detail_checked": false,
-   "last_seen": "2026-12-12",
+   "last_seen": "2026-12-13",
    "state": "open"
   },
   {
@@ -1103,7 +1129,7 @@
    "first_seen": "2026-11-25",
    "initial": true,
    "detail_checked": false,
-   "last_seen": "2026-12-12",
+   "last_seen": "2026-12-13",
    "state": "open"
   },
   {
@@ -1178,7 +1204,7 @@
    "first_seen": "2026-11-25",
    "initial": true,
    "detail_checked": false,
-   "last_seen": "2026-12-12",
+   "last_seen": "2026-12-13",
    "state": "open"
   },
   {
@@ -1274,7 +1300,7 @@
    "first_seen": "2026-11-25",
    "initial": true,
    "detail_checked": false,
-   "last_seen": "2026-12-12",
+   "last_seen": "2026-12-13",
    "state": "open"
   },
   {
@@ -1348,7 +1374,7 @@
    "first_seen": "2026-11-25",
    "initial": true,
    "detail_checked": false,
-   "last_seen": "2026-12-12",
+   "last_seen": "2026-12-13",
    "state": "open"
   },
   {
@@ -1681,12 +1707,16 @@
     {
      "source": "콘테스트코리아",
      "url": "https://www.contestkorea.com/sub/view.php?int_gbn=1&Txt_bcode=031410001&str_no=202611120025"
+    },
+    {
+     "source": "위비티",
+     "url": "https://www.wevity.com/?c=find&s=1&gub=1&gbn=view&ix=112293"
     }
    ],
    "first_seen": "2026-11-25",
    "initial": true,
    "detail_checked": false,
-   "last_seen": "2026-12-12",
+   "last_seen": "2026-12-13",
    "state": "open"
   },
   {
@@ -1920,7 +1950,7 @@
    "first_seen": "2026-11-25",
    "initial": true,
    "detail_checked": false,
-   "last_seen": "2026-12-12",
+   "last_seen": "2026-12-13",
    "state": "open"
   },
   {
@@ -2577,7 +2607,7 @@
    "first_seen": "2026-11-25",
    "initial": true,
    "detail_checked": false,
-   "last_seen": "2026-12-12",
+   "last_seen": "2026-12-13",
    "state": "open"
   },
   {
@@ -2639,12 +2669,16 @@
     {
      "source": "콘테스트코리아",
      "url": "https://www.contestkorea.com/sub/view.php?int_gbn=1&Txt_bcode=031410001&str_no=202610260008"
+    },
+    {
+     "source": "위비티",
+     "url": "https://www.wevity.com/?c=find&s=1&gub=1&gbn=view&ix=111964"
     }
    ],
    "first_seen": "2026-11-25",
    "initial": true,
    "detail_checked": false,
-   "last_seen": "2026-12-12",
+   "last_seen": "2026-12-13",
    "state": "open"
   },
   {
@@ -2959,7 +2993,7 @@
    "first_seen": "2026-11-25",
    "initial": true,
    "detail_checked": false,
-   "last_seen": "2026-12-12",
+   "last_seen": "2026-12-13",
    "state": "open"
   },
   {
@@ -3059,7 +3093,7 @@
    "first_seen": "2026-11-25",
    "initial": true,
    "detail_checked": false,
-   "last_seen": "2026-12-12",
+   "last_seen": "2026-12-13",
    "state": "open"
   },
   {
@@ -3150,7 +3184,7 @@
    "first_seen": "2026-11-25",
    "initial": true,
    "detail_checked": false,
-   "last_seen": "2026-12-12",
+   "last_seen": "2026-12-13",
    "state": "open"
   },
   {
@@ -3178,10 +3212,16 @@
    "fields": [
     "문화기획"
    ],
+   "also": [
+    {
+     "source": "위비티",
+     "url": "https://www.wevity.com/?c=find&s=1&gub=1&gbn=view&ix=110750"
+    }
+   ],
    "first_seen": "2026-11-25",
    "initial": true,
    "detail_checked": false,
-   "last_seen": "2026-12-12",
+   "last_seen": "2026-12-13",
    "state": "open"
   },
   {
@@ -3274,10 +3314,16 @@
    "fields": [
     "공공문제·정책제안"
    ],
+   "also": [
+    {
+     "source": "위비티",
+     "url": "https://www.wevity.com/?c=find&s=1&gub=1&gbn=view&ix=112595"
+    }
+   ],
    "first_seen": "2026-11-25",
    "initial": true,
    "detail_checked": false,
-   "last_seen": "2026-12-12",
+   "last_seen": "2026-12-13",
    "state": "open"
   },
   {
@@ -3337,7 +3383,7 @@
    "first_seen": "2026-11-25",
    "initial": true,
    "detail_checked": false,
-   "last_seen": "2026-12-12",
+   "last_seen": "2026-12-13",
    "state": "open"
   },
   {
@@ -3398,7 +3444,7 @@
    "first_seen": "2026-11-25",
    "initial": true,
    "detail_checked": false,
-   "last_seen": "2026-12-12",
+   "last_seen": "2026-12-13",
    "state": "open"
   },
   {
@@ -3428,7 +3474,7 @@
    "first_seen": "2026-11-25",
    "initial": true,
    "detail_checked": false,
-   "last_seen": "2026-12-12",
+   "last_seen": "2026-12-13",
    "state": "open"
   },
   {
@@ -3493,10 +3539,16 @@
    "fields": [
     "문화기획"
    ],
+   "also": [
+    {
+     "source": "위비티",
+     "url": "https://www.wevity.com/?c=find&s=1&gub=1&gbn=view&ix=112553"
+    }
+   ],
    "first_seen": "2026-11-25",
    "initial": true,
    "detail_checked": false,
-   "last_seen": "2026-12-12",
+   "last_seen": "2026-12-13",
    "state": "open"
   },
   {
@@ -3557,7 +3609,7 @@
    "first_seen": "2026-11-25",
    "initial": true,
    "detail_checked": false,
-   "last_seen": "2026-12-12",
+   "last_seen": "2026-12-13",
    "state": "open"
   },
   {
@@ -3618,7 +3670,7 @@
    "first_seen": "2026-11-25",
    "initial": true,
    "detail_checked": false,
-   "last_seen": "2026-12-12",
+   "last_seen": "2026-12-13",
    "state": "open"
   },
   {
@@ -3684,7 +3736,7 @@
    "first_seen": "2026-11-25",
    "initial": true,
    "detail_checked": false,
-   "last_seen": "2026-12-12",
+   "last_seen": "2026-12-13",
    "state": "open"
   },
   {
@@ -3964,7 +4016,7 @@
    "first_seen": "2026-11-25",
    "initial": true,
    "detail_checked": false,
-   "last_seen": "2026-12-12",
+   "last_seen": "2026-12-13",
    "state": "open"
   },
   {
@@ -4673,7 +4725,7 @@
    "first_seen": "2026-11-25",
    "initial": true,
    "detail_checked": false,
-   "last_seen": "2026-12-12",
+   "last_seen": "2026-12-13",
    "state": "open"
   },
   {
@@ -4881,7 +4933,7 @@
    "first_seen": "2026-11-25",
    "initial": true,
    "detail_checked": false,
-   "last_seen": "2026-12-12",
+   "last_seen": "2026-12-13",
    "state": "open"
   },
   {
@@ -4953,7 +5005,7 @@
    "first_seen": "2026-11-25",
    "initial": true,
    "detail_checked": false,
-   "last_seen": "2026-12-12",
+   "last_seen": "2026-12-13",
    "state": "open"
   },
   {
@@ -5113,7 +5165,7 @@
    "first_seen": "2026-11-25",
    "initial": true,
    "detail_checked": false,
-   "last_seen": "2026-12-12",
+   "last_seen": "2026-12-13",
    "state": "open"
   },
   {
@@ -5149,7 +5201,7 @@
    "first_seen": "2026-11-25",
    "initial": true,
    "detail_checked": false,
-   "last_seen": "2026-12-12",
+   "last_seen": "2026-12-13",
    "state": "open"
   },
   {
@@ -5211,7 +5263,7 @@
    "first_seen": "2026-11-25",
    "initial": true,
    "detail_checked": false,
-   "last_seen": "2026-12-12",
+   "last_seen": "2026-12-13",
    "state": "open"
   },
   {
@@ -5243,7 +5295,7 @@
    "first_seen": "2026-11-25",
    "initial": true,
    "detail_checked": false,
-   "last_seen": "2026-12-12",
+   "last_seen": "2026-12-13",
    "state": "open"
   },
   {
@@ -5274,7 +5326,7 @@
    "first_seen": "2026-11-25",
    "initial": true,
    "detail_checked": false,
-   "last_seen": "2026-12-12",
+   "last_seen": "2026-12-13",
    "state": "open"
   },
   {
@@ -5305,7 +5357,7 @@
    "first_seen": "2026-11-25",
    "initial": true,
    "detail_checked": false,
-   "last_seen": "2026-12-12",
+   "last_seen": "2026-12-13",
    "state": "open"
   },
   {
@@ -5335,7 +5387,7 @@
    "first_seen": "2026-11-25",
    "initial": true,
    "detail_checked": false,
-   "last_seen": "2026-12-12",
+   "last_seen": "2026-12-13",
    "state": "open"
   },
   {
@@ -5367,7 +5419,7 @@
    "first_seen": "2026-11-25",
    "initial": true,
    "detail_checked": false,
-   "last_seen": "2026-12-12",
+   "last_seen": "2026-12-13",
    "state": "open"
   },
   {
@@ -5461,13 +5513,14 @@
    "first_seen": "2026-11-25",
    "initial": true,
    "detail_checked": false,
-   "last_seen": "2026-12-12",
+   "last_seen": "2026-12-13",
    "state": "open"
   },
   {
    "source": "링커리어",
    "source_id": "linkareer",
    "targets": [
+    "대학생",
     "일반인",
     "청년",
     "청소년"
@@ -5490,10 +5543,16 @@
    "fields": [
     "브랜드·마케팅"
    ],
+   "also": [
+    {
+     "source": "위비티",
+     "url": "https://www.wevity.com/?c=find&s=1&gub=1&gbn=view&ix=110233"
+    }
+   ],
    "first_seen": "2026-11-25",
    "initial": true,
    "detail_checked": false,
-   "last_seen": "2026-12-12",
+   "last_seen": "2026-12-13",
    "state": "open"
   },
   {
@@ -5523,7 +5582,7 @@
    "first_seen": "2026-11-25",
    "initial": true,
    "detail_checked": false,
-   "last_seen": "2026-12-12",
+   "last_seen": "2026-12-13",
    "state": "open"
   },
   {
@@ -5562,7 +5621,7 @@
    "first_seen": "2026-11-25",
    "initial": true,
    "detail_checked": false,
-   "last_seen": "2026-12-12",
+   "last_seen": "2026-12-13",
    "state": "open"
   },
   {
@@ -5593,7 +5652,7 @@
    "first_seen": "2026-11-25",
    "initial": true,
    "detail_checked": false,
-   "last_seen": "2026-12-12",
+   "last_seen": "2026-12-13",
    "state": "open"
   },
   {
@@ -5623,7 +5682,7 @@
    "first_seen": "2026-11-25",
    "initial": true,
    "detail_checked": true,
-   "last_seen": "2026-12-12",
+   "last_seen": "2026-12-13",
    "state": "closed"
   },
   {
@@ -5651,10 +5710,16 @@
    "fields": [
     "공공문제·정책제안"
    ],
+   "also": [
+    {
+     "source": "위비티",
+     "url": "https://www.wevity.com/?c=find&s=1&gub=1&gbn=view&ix=112308"
+    }
+   ],
    "first_seen": "2026-11-25",
    "initial": true,
    "detail_checked": true,
-   "last_seen": "2026-12-12",
+   "last_seen": "2026-12-13",
    "state": "closed"
   },
   {
@@ -5686,7 +5751,7 @@
    "first_seen": "2026-11-25",
    "initial": true,
    "detail_checked": true,
-   "last_seen": "2026-12-12",
+   "last_seen": "2026-12-13",
    "state": "closed"
   },
   {
@@ -5715,7 +5780,7 @@
    "first_seen": "2026-11-25",
    "initial": true,
    "detail_checked": true,
-   "last_seen": "2026-12-12",
+   "last_seen": "2026-12-13",
    "state": "closed"
   },
   {
@@ -5746,7 +5811,7 @@
    "first_seen": "2026-11-25",
    "initial": true,
    "detail_checked": true,
-   "last_seen": "2026-12-12",
+   "last_seen": "2026-12-13",
    "state": "closed"
   },
   {
@@ -5783,7 +5848,7 @@
    "first_seen": "2026-11-25",
    "initial": true,
    "detail_checked": true,
-   "last_seen": "2026-12-12",
+   "last_seen": "2026-12-13",
    "state": "closed"
   },
   {
@@ -5847,7 +5912,7 @@
    "first_seen": "2026-11-25",
    "initial": true,
    "detail_checked": true,
-   "last_seen": "2026-12-12",
+   "last_seen": "2026-12-13",
    "state": "open"
   },
   {
@@ -5875,7 +5940,7 @@
    "first_seen": "2026-11-25",
    "initial": true,
    "detail_checked": false,
-   "last_seen": "2026-12-12",
+   "last_seen": "2026-12-13",
    "state": "closed"
   },
   {
@@ -5931,7 +5996,7 @@
    "first_seen": "2026-11-25",
    "initial": true,
    "detail_checked": false,
-   "last_seen": "2026-12-12",
+   "last_seen": "2026-12-13",
    "state": "closed"
   },
   {
@@ -6015,7 +6080,7 @@
    "first_seen": "2026-11-25",
    "initial": true,
    "detail_checked": false,
-   "last_seen": "2026-12-12",
+   "last_seen": "2026-12-13",
    "state": "closed"
   },
   {
@@ -6043,7 +6108,7 @@
    "first_seen": "2026-11-25",
    "initial": true,
    "detail_checked": false,
-   "last_seen": "2026-12-12",
+   "last_seen": "2026-12-13",
    "state": "closed"
   },
   {
@@ -6071,7 +6136,7 @@
    "first_seen": "2026-11-25",
    "initial": true,
    "detail_checked": false,
-   "last_seen": "2026-12-12",
+   "last_seen": "2026-12-13",
    "state": "closed"
   },
   {
@@ -6099,7 +6164,7 @@
    "first_seen": "2026-11-25",
    "initial": true,
    "detail_checked": false,
-   "last_seen": "2026-12-12",
+   "last_seen": "2026-12-13",
    "state": "closed"
   },
   {
@@ -6125,7 +6190,7 @@
    "first_seen": "2026-11-25",
    "initial": true,
    "detail_checked": false,
-   "last_seen": "2026-12-12",
+   "last_seen": "2026-12-13",
    "state": "closed"
   },
   {
@@ -6153,7 +6218,7 @@
    "first_seen": "2026-11-25",
    "initial": true,
    "detail_checked": false,
-   "last_seen": "2026-12-12",
+   "last_seen": "2026-12-13",
    "state": "closed"
   },
   {
@@ -6181,7 +6246,7 @@
    "first_seen": "2026-11-25",
    "initial": true,
    "detail_checked": false,
-   "last_seen": "2026-12-12",
+   "last_seen": "2026-12-13",
    "state": "closed"
   },
   {
@@ -6210,7 +6275,7 @@
    "first_seen": "2026-11-25",
    "initial": true,
    "detail_checked": false,
-   "last_seen": "2026-12-12",
+   "last_seen": "2026-12-13",
    "state": "closed"
   },
   {
@@ -6236,7 +6301,7 @@
    "first_seen": "2026-11-25",
    "initial": true,
    "detail_checked": false,
-   "last_seen": "2026-12-12",
+   "last_seen": "2026-12-13",
    "state": "closed"
   },
   {
@@ -6262,7 +6327,7 @@
    "first_seen": "2026-11-25",
    "initial": true,
    "detail_checked": false,
-   "last_seen": "2026-12-12",
+   "last_seen": "2026-12-13",
    "state": "open"
   },
   {
@@ -6288,7 +6353,7 @@
    "first_seen": "2026-11-25",
    "initial": true,
    "detail_checked": false,
-   "last_seen": "2026-12-12",
+   "last_seen": "2026-12-13",
    "state": "closed"
   },
   {
@@ -6316,7 +6381,7 @@
    "first_seen": "2026-11-25",
    "initial": true,
    "detail_checked": false,
-   "last_seen": "2026-12-12",
+   "last_seen": "2026-12-13",
    "state": "closed"
   },
   {
@@ -6345,7 +6410,7 @@
    "first_seen": "2026-11-25",
    "initial": true,
    "detail_checked": false,
-   "last_seen": "2026-12-12",
+   "last_seen": "2026-12-13",
    "state": "closed"
   },
   {
@@ -6404,7 +6469,7 @@
    "first_seen": "2026-11-25",
    "initial": true,
    "detail_checked": false,
-   "last_seen": "2026-12-12",
+   "last_seen": "2026-12-13",
    "state": "open"
   },
   {
@@ -6433,7 +6498,7 @@
    "first_seen": "2026-11-25",
    "initial": true,
    "detail_checked": false,
-   "last_seen": "2026-12-12",
+   "last_seen": "2026-12-13",
    "state": "open"
   },
   {
@@ -6461,7 +6526,7 @@
    "first_seen": "2026-11-25",
    "initial": true,
    "detail_checked": false,
-   "last_seen": "2026-12-12",
+   "last_seen": "2026-12-13",
    "state": "open"
   },
   {
@@ -6490,7 +6555,7 @@
    "first_seen": "2026-11-25",
    "initial": true,
    "detail_checked": false,
-   "last_seen": "2026-12-12",
+   "last_seen": "2026-12-13",
    "state": "open"
   },
   {
@@ -6546,10 +6611,16 @@
    "fields": [
     "공공문제·정책제안"
    ],
+   "also": [
+    {
+     "source": "위비티",
+     "url": "https://www.wevity.com/?c=find&s=1&gub=1&gbn=view&ix=112451"
+    }
+   ],
    "first_seen": "2026-11-25",
    "initial": false,
    "detail_checked": false,
-   "last_seen": "2026-12-12",
+   "last_seen": "2026-12-13",
    "state": "open"
   },
   {
@@ -6611,12 +6682,16 @@
     {
      "source": "콘테스트코리아",
      "url": "https://www.contestkorea.com/sub/view.php?int_gbn=1&Txt_bcode=031410001&str_no=202611250027"
+    },
+    {
+     "source": "위비티",
+     "url": "https://www.wevity.com/?c=find&s=1&gub=1&gbn=view&ix=112569"
     }
    ],
    "first_seen": "2026-11-25",
    "initial": false,
    "detail_checked": false,
-   "last_seen": "2026-12-12",
+   "last_seen": "2026-12-13",
    "state": "open"
   },
   {
@@ -6677,7 +6752,7 @@
    "first_seen": "2026-11-25",
    "initial": false,
    "detail_checked": true,
-   "last_seen": "2026-12-12",
+   "last_seen": "2026-12-13",
    "state": "closed"
   },
   {
@@ -6707,7 +6782,7 @@
    "first_seen": "2026-11-25",
    "initial": false,
    "detail_checked": true,
-   "last_seen": "2026-12-12",
+   "last_seen": "2026-12-13",
    "state": "closed"
   },
   {
@@ -6799,7 +6874,7 @@
    "first_seen": "2026-11-26",
    "initial": false,
    "detail_checked": false,
-   "last_seen": "2026-12-12",
+   "last_seen": "2026-12-13",
    "state": "open"
   },
   {
@@ -7071,10 +7146,16 @@
    "fields": [
     "브랜드·마케팅"
    ],
+   "also": [
+    {
+     "source": "위비티",
+     "url": "https://www.wevity.com/?c=find&s=1&gub=1&gbn=view&ix=112583"
+    }
+   ],
    "first_seen": "2026-11-26",
    "initial": false,
    "detail_checked": false,
-   "last_seen": "2026-12-12",
+   "last_seen": "2026-12-13",
    "state": "open"
   },
   {
@@ -7133,7 +7214,7 @@
    "first_seen": "2026-11-26",
    "initial": false,
    "detail_checked": false,
-   "last_seen": "2026-12-12",
+   "last_seen": "2026-12-13",
    "state": "closed"
   },
   {
@@ -7159,7 +7240,7 @@
    "first_seen": "2026-11-26",
    "initial": false,
    "detail_checked": false,
-   "last_seen": "2026-12-12",
+   "last_seen": "2026-12-13",
    "state": "closed"
   },
   {
@@ -7347,7 +7428,7 @@
    "first_seen": "2026-11-27",
    "initial": false,
    "detail_checked": false,
-   "last_seen": "2026-12-12",
+   "last_seen": "2026-12-13",
    "state": "open"
   },
   {
@@ -7474,7 +7555,7 @@
    "first_seen": "2026-11-27",
    "initial": false,
    "detail_checked": false,
-   "last_seen": "2026-12-12",
+   "last_seen": "2026-12-13",
    "state": "open"
   },
   {
@@ -7504,7 +7585,7 @@
    "first_seen": "2026-11-27",
    "initial": false,
    "detail_checked": true,
-   "last_seen": "2026-12-12",
+   "last_seen": "2026-12-13",
    "state": "closed"
   },
   {
@@ -7598,12 +7679,16 @@
     {
      "source": "링커리어",
      "url": "https://linkareer.com/activity/367143"
+    },
+    {
+     "source": "위비티",
+     "url": "https://www.wevity.com/?c=find&s=1&gub=1&gbn=view&ix=112503"
     }
    ],
    "first_seen": "2026-11-28",
    "initial": false,
    "detail_checked": false,
-   "last_seen": "2026-12-12",
+   "last_seen": "2026-12-13",
    "state": "open"
   },
   {
@@ -7633,7 +7718,7 @@
    "first_seen": "2026-11-28",
    "initial": false,
    "detail_checked": false,
-   "last_seen": "2026-12-12",
+   "last_seen": "2026-12-13",
    "state": "open"
   },
   {
@@ -7665,7 +7750,7 @@
    "first_seen": "2026-11-28",
    "initial": false,
    "detail_checked": false,
-   "last_seen": "2026-12-12",
+   "last_seen": "2026-12-13",
    "state": "open"
   },
   {
@@ -7734,7 +7819,7 @@
    "first_seen": "2026-11-28",
    "initial": false,
    "detail_checked": false,
-   "last_seen": "2026-12-12",
+   "last_seen": "2026-12-13",
    "state": "open"
   },
   {
@@ -7917,7 +8002,7 @@
    "first_seen": "2026-11-29",
    "initial": false,
    "detail_checked": false,
-   "last_seen": "2026-12-12",
+   "last_seen": "2026-12-13",
    "state": "open"
   },
   {
@@ -7943,7 +8028,7 @@
    "first_seen": "2026-11-29",
    "initial": false,
    "detail_checked": false,
-   "last_seen": "2026-12-12",
+   "last_seen": "2026-12-13",
    "state": "closed"
   },
   {
@@ -7997,7 +8082,7 @@
    "first_seen": "2026-11-29",
    "initial": false,
    "detail_checked": false,
-   "last_seen": "2026-12-12",
+   "last_seen": "2026-12-13",
    "state": "closed"
   },
   {
@@ -8058,7 +8143,7 @@
    "initial": false,
    "detail_checked": false,
    "last_seen": "2026-12-12",
-   "state": "open"
+   "state": "closed"
   },
   {
    "source": "링커리어",
@@ -8088,7 +8173,7 @@
    "first_seen": "2026-11-30",
    "initial": false,
    "detail_checked": false,
-   "last_seen": "2026-12-12",
+   "last_seen": "2026-12-13",
    "state": "open"
   },
   {
@@ -8117,10 +8202,16 @@
     "브랜드·마케팅",
     "공공문제·정책제안"
    ],
+   "also": [
+    {
+     "source": "위비티",
+     "url": "https://www.wevity.com/?c=find&s=1&gub=1&gbn=view&ix=112571"
+    }
+   ],
    "first_seen": "2026-11-30",
    "initial": false,
    "detail_checked": false,
-   "last_seen": "2026-12-12",
+   "last_seen": "2026-12-13",
    "state": "open"
   },
   {
@@ -8151,7 +8242,7 @@
    "first_seen": "2026-11-30",
    "initial": false,
    "detail_checked": false,
-   "last_seen": "2026-12-12",
+   "last_seen": "2026-12-13",
    "state": "open"
   },
   {
@@ -8182,7 +8273,7 @@
    "first_seen": "2026-11-30",
    "initial": false,
    "detail_checked": false,
-   "last_seen": "2026-12-12",
+   "last_seen": "2026-12-13",
    "state": "open"
   },
   {
@@ -8210,10 +8301,16 @@
    "fields": [
     "공공문제·정책제안"
    ],
+   "also": [
+    {
+     "source": "위비티",
+     "url": "https://www.wevity.com/?c=find&s=1&gub=1&gbn=view&ix=112449"
+    }
+   ],
    "first_seen": "2026-11-30",
    "initial": false,
    "detail_checked": true,
-   "last_seen": "2026-12-12",
+   "last_seen": "2026-12-13",
    "state": "closed"
   },
   {
@@ -8242,7 +8339,7 @@
    "first_seen": "2026-11-30",
    "initial": false,
    "detail_checked": true,
-   "last_seen": "2026-12-12",
+   "last_seen": "2026-12-13",
    "state": "closed"
   },
   {
@@ -8270,7 +8367,7 @@
    "first_seen": "2026-11-30",
    "initial": false,
    "detail_checked": false,
-   "last_seen": "2026-12-12",
+   "last_seen": "2026-12-13",
    "state": "open"
   },
   {
@@ -8300,7 +8397,7 @@
    "first_seen": "2026-11-30",
    "initial": false,
    "detail_checked": false,
-   "last_seen": "2026-12-12",
+   "last_seen": "2026-12-13",
    "state": "open"
   },
   {
@@ -8390,7 +8487,7 @@
    "first_seen": "2026-12-01",
    "initial": false,
    "detail_checked": false,
-   "last_seen": "2026-12-12",
+   "last_seen": "2026-12-13",
    "state": "open"
   },
   {
@@ -8420,7 +8517,7 @@
    "first_seen": "2026-12-01",
    "initial": false,
    "detail_checked": false,
-   "last_seen": "2026-12-12",
+   "last_seen": "2026-12-13",
    "state": "open"
   },
   {
@@ -8450,7 +8547,7 @@
    "first_seen": "2026-12-01",
    "initial": false,
    "detail_checked": false,
-   "last_seen": "2026-12-12",
+   "last_seen": "2026-12-13",
    "state": "open"
   },
   {
@@ -8481,7 +8578,7 @@
    "first_seen": "2026-12-01",
    "initial": false,
    "detail_checked": false,
-   "last_seen": "2026-12-12",
+   "last_seen": "2026-12-13",
    "state": "open"
   },
   {
@@ -8511,7 +8608,7 @@
    "first_seen": "2026-12-01",
    "initial": false,
    "detail_checked": false,
-   "last_seen": "2026-12-12",
+   "last_seen": "2026-12-13",
    "state": "open"
   },
   {
@@ -8543,7 +8640,7 @@
    "first_seen": "2026-12-01",
    "initial": false,
    "detail_checked": false,
-   "last_seen": "2026-12-12",
+   "last_seen": "2026-12-13",
    "state": "open"
   },
   {
@@ -8639,7 +8736,7 @@
    "first_seen": "2026-12-01",
    "initial": false,
    "detail_checked": false,
-   "last_seen": "2026-12-12",
+   "last_seen": "2026-12-13",
    "state": "open"
   },
   {
@@ -8700,7 +8797,7 @@
    "first_seen": "2026-12-01",
    "initial": false,
    "detail_checked": false,
-   "last_seen": "2026-12-12",
+   "last_seen": "2026-12-13",
    "state": "open"
   },
   {
@@ -8731,7 +8828,7 @@
    "first_seen": "2026-12-01",
    "initial": false,
    "detail_checked": false,
-   "last_seen": "2026-12-12",
+   "last_seen": "2026-12-13",
    "state": "open"
   },
   {
@@ -8824,7 +8921,7 @@
    "first_seen": "2026-12-01",
    "initial": false,
    "detail_checked": false,
-   "last_seen": "2026-12-12",
+   "last_seen": "2026-12-13",
    "state": "open"
   },
   {
@@ -9053,7 +9150,7 @@
    "first_seen": "2026-12-01",
    "initial": false,
    "detail_checked": false,
-   "last_seen": "2026-12-12",
+   "last_seen": "2026-12-13",
    "state": "open"
   },
   {
@@ -9113,7 +9210,7 @@
    "first_seen": "2026-12-01",
    "initial": false,
    "detail_checked": false,
-   "last_seen": "2026-12-12",
+   "last_seen": "2026-12-13",
    "state": "open"
   },
   {
@@ -9142,7 +9239,7 @@
    "first_seen": "2026-12-01",
    "initial": false,
    "detail_checked": true,
-   "last_seen": "2026-12-12",
+   "last_seen": "2026-12-13",
    "state": "closed"
   },
   {
@@ -9173,7 +9270,7 @@
    "first_seen": "2026-12-01",
    "initial": false,
    "detail_checked": true,
-   "last_seen": "2026-12-12",
+   "last_seen": "2026-12-13",
    "state": "open"
   },
   {
@@ -9201,10 +9298,16 @@
    "fields": [
     "브랜드·마케팅"
    ],
+   "also": [
+    {
+     "source": "위비티",
+     "url": "https://www.wevity.com/?c=find&s=1&gub=1&gbn=view&ix=112648"
+    }
+   ],
    "first_seen": "2026-12-01",
    "initial": false,
    "detail_checked": true,
-   "last_seen": "2026-12-12",
+   "last_seen": "2026-12-13",
    "state": "closed"
   },
   {
@@ -9262,7 +9365,7 @@
    "first_seen": "2026-12-01",
    "initial": false,
    "detail_checked": false,
-   "last_seen": "2026-12-12",
+   "last_seen": "2026-12-13",
    "state": "open"
   },
   {
@@ -9319,7 +9422,7 @@
    "first_seen": "2026-12-01",
    "initial": false,
    "detail_checked": false,
-   "last_seen": "2026-12-12",
+   "last_seen": "2026-12-13",
    "state": "closed"
   },
   {
@@ -9673,10 +9776,16 @@
     "브랜드·마케팅",
     "공공문제·정책제안"
    ],
+   "also": [
+    {
+     "source": "위비티",
+     "url": "https://www.wevity.com/?c=find&s=1&gub=1&gbn=view&ix=112585"
+    }
+   ],
    "first_seen": "2026-12-03",
    "initial": false,
    "detail_checked": false,
-   "last_seen": "2026-12-12",
+   "last_seen": "2026-12-13",
    "state": "upcoming"
   },
   {
@@ -9734,10 +9843,16 @@
    "fields": [
     "공공문제·정책제안"
    ],
+   "also": [
+    {
+     "source": "위비티",
+     "url": "https://www.wevity.com/?c=find&s=1&gub=1&gbn=view&ix=112587"
+    }
+   ],
    "first_seen": "2026-12-03",
    "initial": false,
    "detail_checked": false,
-   "last_seen": "2026-12-12",
+   "last_seen": "2026-12-13",
    "state": "open"
   },
   {
@@ -9805,12 +9920,16 @@
     {
      "source": "콘테스트코리아",
      "url": "https://www.contestkorea.com/sub/view.php?int_gbn=1&Txt_bcode=031410001&str_no=202612030032"
+    },
+    {
+     "source": "위비티",
+     "url": "https://www.wevity.com/?c=find&s=1&gub=1&gbn=view&ix=112665"
     }
    ],
    "first_seen": "2026-12-03",
    "initial": false,
    "detail_checked": false,
-   "last_seen": "2026-12-12",
+   "last_seen": "2026-12-13",
    "state": "open"
   },
   {
@@ -9869,7 +9988,7 @@
    "first_seen": "2026-12-03",
    "initial": false,
    "detail_checked": true,
-   "last_seen": "2026-12-12",
+   "last_seen": "2026-12-13",
    "state": "open"
   },
   {
@@ -9895,10 +10014,16 @@
    "fields": [
     "공공문제·정책제안"
    ],
+   "also": [
+    {
+     "source": "위비티",
+     "url": "https://www.wevity.com/?c=find&s=1&gub=1&gbn=view&ix=112488"
+    }
+   ],
    "first_seen": "2026-12-03",
    "initial": false,
    "detail_checked": true,
-   "last_seen": "2026-12-12",
+   "last_seen": "2026-12-13",
    "state": "open"
   },
   {
@@ -9928,7 +10053,7 @@
    "first_seen": "2026-12-04",
    "initial": false,
    "detail_checked": false,
-   "last_seen": "2026-12-12",
+   "last_seen": "2026-12-13",
    "state": "upcoming"
   },
   {
@@ -9995,7 +10120,7 @@
    "initial": false,
    "detail_checked": false,
    "last_seen": "2026-12-12",
-   "state": "open"
+   "state": "closed"
   },
   {
    "source": "링커리어",
@@ -10032,7 +10157,7 @@
    "first_seen": "2026-12-04",
    "initial": false,
    "detail_checked": false,
-   "last_seen": "2026-12-12",
+   "last_seen": "2026-12-13",
    "state": "open"
   },
   {
@@ -10064,7 +10189,7 @@
    "first_seen": "2026-12-04",
    "initial": false,
    "detail_checked": false,
-   "last_seen": "2026-12-12",
+   "last_seen": "2026-12-13",
    "state": "open"
   },
   {
@@ -10128,7 +10253,7 @@
    "first_seen": "2026-12-04",
    "initial": false,
    "detail_checked": false,
-   "last_seen": "2026-12-12",
+   "last_seen": "2026-12-13",
    "state": "open"
   },
   {
@@ -10159,7 +10284,7 @@
    "first_seen": "2026-12-04",
    "initial": false,
    "detail_checked": false,
-   "last_seen": "2026-12-12",
+   "last_seen": "2026-12-13",
    "state": "open"
   },
   {
@@ -10220,7 +10345,7 @@
    "first_seen": "2026-12-04",
    "initial": false,
    "detail_checked": true,
-   "last_seen": "2026-12-12",
+   "last_seen": "2026-12-13",
    "state": "open"
   },
   {
@@ -10251,7 +10376,7 @@
    "first_seen": "2026-12-04",
    "initial": false,
    "detail_checked": true,
-   "last_seen": "2026-12-12",
+   "last_seen": "2026-12-13",
    "state": "closed"
   },
   {
@@ -10310,7 +10435,7 @@
    "first_seen": "2026-12-04",
    "initial": false,
    "detail_checked": false,
-   "last_seen": "2026-12-12",
+   "last_seen": "2026-12-13",
    "state": "open"
   },
   {
@@ -10338,7 +10463,7 @@
    "first_seen": "2026-12-04",
    "initial": false,
    "detail_checked": false,
-   "last_seen": "2026-12-12",
+   "last_seen": "2026-12-13",
    "state": "open"
   },
   {
@@ -10367,7 +10492,7 @@
    "first_seen": "2026-12-04",
    "initial": false,
    "detail_checked": false,
-   "last_seen": "2026-12-12",
+   "last_seen": "2026-12-13",
    "state": "closed"
   },
   {
@@ -10396,7 +10521,7 @@
    "first_seen": "2026-12-04",
    "initial": false,
    "detail_checked": false,
-   "last_seen": "2026-12-12",
+   "last_seen": "2026-12-13",
    "state": "open"
   },
   {
@@ -10426,7 +10551,7 @@
    "first_seen": "2026-12-04",
    "initial": false,
    "detail_checked": false,
-   "last_seen": "2026-12-12",
+   "last_seen": "2026-12-13",
    "state": "open"
   },
   {
@@ -10456,7 +10581,7 @@
    "first_seen": "2026-12-04",
    "initial": false,
    "detail_checked": false,
-   "last_seen": "2026-12-12",
+   "last_seen": "2026-12-13",
    "state": "upcoming"
   },
   {
@@ -10586,12 +10711,16 @@
     {
      "source": "콘테스트코리아",
      "url": "https://www.contestkorea.com/sub/view.php?int_gbn=2&Txt_bcode=040110001&str_no=202612040056"
+    },
+    {
+     "source": "위비티",
+     "url": "https://www.wevity.com/?c=find&s=1&gub=1&gbn=view&ix=112737"
     }
    ],
    "first_seen": "2026-12-04",
    "initial": false,
    "detail_checked": false,
-   "last_seen": "2026-12-12",
+   "last_seen": "2026-12-13",
    "state": "open"
   },
   {
@@ -10662,7 +10791,7 @@
    "first_seen": "2026-12-04",
    "initial": false,
    "detail_checked": false,
-   "last_seen": "2026-12-12",
+   "last_seen": "2026-12-13",
    "state": "open"
   },
   {
@@ -10694,12 +10823,13 @@
    "initial": false,
    "detail_checked": false,
    "last_seen": "2026-12-12",
-   "state": "open"
+   "state": "closed"
   },
   {
    "source": "콘테스트코리아",
    "source_id": "contestkorea",
    "targets": [
+    "대학생",
     "일반인"
    ],
    "team": "개인·팀",
@@ -10719,10 +10849,16 @@
    "fields": [
     "공공문제·정책제안"
    ],
+   "also": [
+    {
+     "source": "위비티",
+     "url": "https://www.wevity.com/?c=find&s=1&gub=1&gbn=view&ix=112703"
+    }
+   ],
    "first_seen": "2026-12-04",
    "initial": false,
    "detail_checked": true,
-   "last_seen": "2026-12-12",
+   "last_seen": "2026-12-13",
    "state": "open"
   },
   {
@@ -10808,7 +10944,7 @@
    "first_seen": "2026-12-04",
    "initial": false,
    "detail_checked": false,
-   "last_seen": "2026-12-12",
+   "last_seen": "2026-12-13",
    "state": "open"
   },
   {
@@ -10846,7 +10982,7 @@
    "first_seen": "2026-12-05",
    "initial": false,
    "detail_checked": false,
-   "last_seen": "2026-12-12",
+   "last_seen": "2026-12-13",
    "state": "open"
   },
   {
@@ -10915,7 +11051,7 @@
    "first_seen": "2026-12-05",
    "initial": false,
    "detail_checked": false,
-   "last_seen": "2026-12-12",
+   "last_seen": "2026-12-13",
    "state": "open"
   },
   {
@@ -10945,7 +11081,7 @@
    "first_seen": "2026-12-05",
    "initial": false,
    "detail_checked": false,
-   "last_seen": "2026-12-12",
+   "last_seen": "2026-12-13",
    "state": "open"
   },
   {
@@ -11003,10 +11139,16 @@
    "fields": [
     "브랜드·마케팅"
    ],
+   "also": [
+    {
+     "source": "위비티",
+     "url": "https://www.wevity.com/?c=find&s=1&gub=1&gbn=view&ix=112736"
+    }
+   ],
    "first_seen": "2026-12-05",
    "initial": false,
    "detail_checked": false,
-   "last_seen": "2026-12-12",
+   "last_seen": "2026-12-13",
    "state": "open"
   },
   {
@@ -11044,7 +11186,7 @@
    "first_seen": "2026-12-05",
    "initial": false,
    "detail_checked": false,
-   "last_seen": "2026-12-12",
+   "last_seen": "2026-12-13",
    "state": "open"
   },
   {
@@ -11161,7 +11303,7 @@
    "first_seen": "2026-12-05",
    "initial": false,
    "detail_checked": false,
-   "last_seen": "2026-12-12",
+   "last_seen": "2026-12-13",
    "state": "open"
   },
   {
@@ -11189,7 +11331,7 @@
    "first_seen": "2026-12-06",
    "initial": false,
    "detail_checked": false,
-   "last_seen": "2026-12-12",
+   "last_seen": "2026-12-13",
    "state": "closed"
   },
   {
@@ -11217,7 +11359,7 @@
    "first_seen": "2026-12-06",
    "initial": false,
    "detail_checked": false,
-   "last_seen": "2026-12-12",
+   "last_seen": "2026-12-13",
    "state": "closed"
   },
   {
@@ -11278,7 +11420,7 @@
    "first_seen": "2026-12-07",
    "initial": false,
    "detail_checked": false,
-   "last_seen": "2026-12-12",
+   "last_seen": "2026-12-13",
    "state": "upcoming"
   },
   {
@@ -11308,7 +11450,7 @@
    "first_seen": "2026-12-07",
    "initial": false,
    "detail_checked": false,
-   "last_seen": "2026-12-12",
+   "last_seen": "2026-12-13",
    "state": "upcoming"
   },
   {
@@ -11338,12 +11480,16 @@
     {
      "source": "콘테스트코리아",
      "url": "https://www.contestkorea.com/sub/view.php?int_gbn=1&Txt_bcode=031410001&str_no=202611260034"
+    },
+    {
+     "source": "위비티",
+     "url": "https://www.wevity.com/?c=find&s=1&gub=1&gbn=view&ix=112592"
     }
    ],
    "first_seen": "2026-12-07",
    "initial": false,
    "detail_checked": true,
-   "last_seen": "2026-12-12",
+   "last_seen": "2026-12-13",
    "state": "closed"
   },
   {
@@ -11372,7 +11518,7 @@
    "initial": false,
    "detail_checked": false,
    "last_seen": "2026-12-07",
-   "state": "open"
+   "state": "closed"
   },
   {
    "source": "링커리어",
@@ -11407,7 +11553,7 @@
    "first_seen": "2026-12-07",
    "initial": false,
    "detail_checked": false,
-   "last_seen": "2026-12-12",
+   "last_seen": "2026-12-13",
    "state": "open"
   },
   {
@@ -11437,7 +11583,7 @@
    "first_seen": "2026-12-08",
    "initial": false,
    "detail_checked": false,
-   "last_seen": "2026-12-12",
+   "last_seen": "2026-12-13",
    "state": "open"
   },
   {
@@ -11467,7 +11613,7 @@
    "first_seen": "2026-12-08",
    "initial": false,
    "detail_checked": false,
-   "last_seen": "2026-12-12",
+   "last_seen": "2026-12-13",
    "state": "open"
   },
   {
@@ -11537,7 +11683,7 @@
    "first_seen": "2026-12-08",
    "initial": false,
    "detail_checked": false,
-   "last_seen": "2026-12-12",
+   "last_seen": "2026-12-13",
    "state": "open"
   },
   {
@@ -11576,7 +11722,7 @@
    "first_seen": "2026-12-08",
    "initial": false,
    "detail_checked": false,
-   "last_seen": "2026-12-12",
+   "last_seen": "2026-12-13",
    "state": "open"
   },
   {
@@ -11607,7 +11753,7 @@
    "first_seen": "2026-12-08",
    "initial": false,
    "detail_checked": false,
-   "last_seen": "2026-12-12",
+   "last_seen": "2026-12-13",
    "state": "upcoming"
   },
   {
@@ -11638,13 +11784,14 @@
    "first_seen": "2026-12-08",
    "initial": false,
    "detail_checked": false,
-   "last_seen": "2026-12-12",
+   "last_seen": "2026-12-13",
    "state": "open"
   },
   {
    "source": "링커리어",
    "source_id": "linkareer",
    "targets": [
+    "대학생",
     "일반인"
    ],
    "team": null,
@@ -11665,10 +11812,16 @@
    "fields": [
     "공공문제·정책제안"
    ],
+   "also": [
+    {
+     "source": "위비티",
+     "url": "https://www.wevity.com/?c=find&s=1&gub=1&gbn=view&ix=112711"
+    }
+   ],
    "first_seen": "2026-12-08",
    "initial": false,
    "detail_checked": false,
-   "last_seen": "2026-12-12",
+   "last_seen": "2026-12-13",
    "state": "open"
   },
   {
@@ -11696,10 +11849,16 @@
     "문화기획",
     "브랜드·마케팅"
    ],
+   "also": [
+    {
+     "source": "위비티",
+     "url": "https://www.wevity.com/?c=find&s=1&gub=1&gbn=view&ix=112755"
+    }
+   ],
    "first_seen": "2026-12-08",
    "initial": false,
    "detail_checked": false,
-   "last_seen": "2026-12-12",
+   "last_seen": "2026-12-13",
    "state": "open"
   },
   {
@@ -11789,7 +11948,7 @@
    "first_seen": "2026-12-08",
    "initial": false,
    "detail_checked": false,
-   "last_seen": "2026-12-12",
+   "last_seen": "2026-12-13",
    "state": "open"
   },
   {
@@ -11819,7 +11978,7 @@
    "first_seen": "2026-12-08",
    "initial": false,
    "detail_checked": false,
-   "last_seen": "2026-12-12",
+   "last_seen": "2026-12-13",
    "state": "open"
   },
   {
@@ -11856,7 +12015,7 @@
    "first_seen": "2026-12-08",
    "initial": false,
    "detail_checked": false,
-   "last_seen": "2026-12-12",
+   "last_seen": "2026-12-13",
    "state": "open"
   },
   {
@@ -11886,7 +12045,7 @@
    "first_seen": "2026-12-08",
    "initial": false,
    "detail_checked": false,
-   "last_seen": "2026-12-12",
+   "last_seen": "2026-12-13",
    "state": "open"
   },
   {
@@ -11916,7 +12075,7 @@
    "first_seen": "2026-12-08",
    "initial": false,
    "detail_checked": true,
-   "last_seen": "2026-12-12",
+   "last_seen": "2026-12-13",
    "state": "open"
   },
   {
@@ -11947,7 +12106,7 @@
    "first_seen": "2026-12-08",
    "initial": false,
    "detail_checked": true,
-   "last_seen": "2026-12-12",
+   "last_seen": "2026-12-13",
    "state": "open"
   },
   {
@@ -11978,7 +12137,7 @@
    "first_seen": "2026-12-08",
    "initial": false,
    "detail_checked": true,
-   "last_seen": "2026-12-12",
+   "last_seen": "2026-12-13",
    "state": "open"
   },
   {
@@ -12007,7 +12166,7 @@
    "first_seen": "2026-12-08",
    "initial": false,
    "detail_checked": false,
-   "last_seen": "2026-12-12",
+   "last_seen": "2026-12-13",
    "state": "open"
   },
   {
@@ -12035,7 +12194,7 @@
    "first_seen": "2026-12-08",
    "initial": false,
    "detail_checked": false,
-   "last_seen": "2026-12-12",
+   "last_seen": "2026-12-13",
    "state": "closed"
   },
   {
@@ -12072,7 +12231,7 @@
    "first_seen": "2026-12-08",
    "initial": false,
    "detail_checked": false,
-   "last_seen": "2026-12-12",
+   "last_seen": "2026-12-13",
    "state": "open"
   },
   {
@@ -12102,7 +12261,7 @@
    "first_seen": "2026-12-09",
    "initial": false,
    "detail_checked": false,
-   "last_seen": "2026-12-12",
+   "last_seen": "2026-12-13",
    "state": "open"
   },
   {
@@ -12133,7 +12292,7 @@
    "first_seen": "2026-12-09",
    "initial": false,
    "detail_checked": false,
-   "last_seen": "2026-12-12",
+   "last_seen": "2026-12-13",
    "state": "open"
   },
   {
@@ -12164,7 +12323,7 @@
    "first_seen": "2026-12-09",
    "initial": false,
    "detail_checked": false,
-   "last_seen": "2026-12-12",
+   "last_seen": "2026-12-13",
    "state": "open"
   },
   {
@@ -12196,7 +12355,7 @@
    "first_seen": "2026-12-09",
    "initial": false,
    "detail_checked": false,
-   "last_seen": "2026-12-12",
+   "last_seen": "2026-12-13",
    "state": "open"
   },
   {
@@ -12226,7 +12385,7 @@
    "first_seen": "2026-12-09",
    "initial": false,
    "detail_checked": false,
-   "last_seen": "2026-12-12",
+   "last_seen": "2026-12-13",
    "state": "open"
   },
   {
@@ -12253,7 +12412,7 @@
    "first_seen": "2026-12-09",
    "initial": false,
    "detail_checked": true,
-   "last_seen": "2026-12-12",
+   "last_seen": "2026-12-13",
    "state": "closed"
   },
   {
@@ -12347,7 +12506,7 @@
    "first_seen": "2026-12-10",
    "initial": false,
    "detail_checked": false,
-   "last_seen": "2026-12-12",
+   "last_seen": "2026-12-13",
    "state": "open"
   },
   {
@@ -12386,7 +12545,7 @@
    "first_seen": "2026-12-10",
    "initial": false,
    "detail_checked": false,
-   "last_seen": "2026-12-12",
+   "last_seen": "2026-12-13",
    "state": "open"
   },
   {
@@ -12420,12 +12579,16 @@
     {
      "source": "콘테스트코리아",
      "url": "https://www.contestkorea.com/sub/view.php?int_gbn=1&Txt_bcode=030210001&str_no=202612090011"
+    },
+    {
+     "source": "위비티",
+     "url": "https://www.wevity.com/?c=find&s=1&gub=1&gbn=view&ix=112729"
     }
    ],
    "first_seen": "2026-12-10",
    "initial": false,
    "detail_checked": false,
-   "last_seen": "2026-12-12",
+   "last_seen": "2026-12-13",
    "state": "open"
   },
   {
@@ -12456,7 +12619,7 @@
    "first_seen": "2026-12-10",
    "initial": false,
    "detail_checked": false,
-   "last_seen": "2026-12-12",
+   "last_seen": "2026-12-13",
    "state": "open"
   },
   {
@@ -12486,7 +12649,7 @@
    "first_seen": "2026-12-10",
    "initial": false,
    "detail_checked": false,
-   "last_seen": "2026-12-12",
+   "last_seen": "2026-12-13",
    "state": "open"
   },
   {
@@ -12516,7 +12679,7 @@
    "first_seen": "2026-12-10",
    "initial": false,
    "detail_checked": false,
-   "last_seen": "2026-12-12",
+   "last_seen": "2026-12-13",
    "state": "open"
   },
   {
@@ -12547,7 +12710,7 @@
    "first_seen": "2026-12-10",
    "initial": false,
    "detail_checked": false,
-   "last_seen": "2026-12-12",
+   "last_seen": "2026-12-13",
    "state": "open"
   },
   {
@@ -12577,7 +12740,7 @@
    "first_seen": "2026-12-10",
    "initial": false,
    "detail_checked": false,
-   "last_seen": "2026-12-12",
+   "last_seen": "2026-12-13",
    "state": "open"
   },
   {
@@ -12607,7 +12770,7 @@
    "first_seen": "2026-12-10",
    "initial": false,
    "detail_checked": false,
-   "last_seen": "2026-12-12",
+   "last_seen": "2026-12-13",
    "state": "open"
   },
   {
@@ -12637,7 +12800,7 @@
    "first_seen": "2026-12-10",
    "initial": false,
    "detail_checked": false,
-   "last_seen": "2026-12-12",
+   "last_seen": "2026-12-13",
    "state": "open"
   },
   {
@@ -12697,7 +12860,7 @@
    "first_seen": "2026-12-10",
    "initial": false,
    "detail_checked": true,
-   "last_seen": "2026-12-12",
+   "last_seen": "2026-12-13",
    "state": "open"
   },
   {
@@ -12723,7 +12886,7 @@
    "first_seen": "2026-12-10",
    "initial": false,
    "detail_checked": false,
-   "last_seen": "2026-12-12",
+   "last_seen": "2026-12-13",
    "state": "open"
   },
   {
@@ -12754,7 +12917,7 @@
    "first_seen": "2026-12-10",
    "initial": false,
    "detail_checked": false,
-   "last_seen": "2026-12-12",
+   "last_seen": "2026-12-13",
    "state": "open"
   },
   {
@@ -12782,7 +12945,7 @@
    "first_seen": "2026-12-10",
    "initial": false,
    "detail_checked": false,
-   "last_seen": "2026-12-12",
+   "last_seen": "2026-12-13",
    "state": "open"
   },
   {
@@ -12813,7 +12976,7 @@
    "first_seen": "2026-12-11",
    "initial": false,
    "detail_checked": false,
-   "last_seen": "2026-12-12",
+   "last_seen": "2026-12-13",
    "state": "open"
   },
   {
@@ -12843,7 +13006,7 @@
    "first_seen": "2026-12-11",
    "initial": false,
    "detail_checked": false,
-   "last_seen": "2026-12-12",
+   "last_seen": "2026-12-13",
    "state": "open"
   },
   {
@@ -12873,7 +13036,7 @@
    "first_seen": "2026-12-11",
    "initial": false,
    "detail_checked": false,
-   "last_seen": "2026-12-12",
+   "last_seen": "2026-12-13",
    "state": "open"
   },
   {
@@ -12905,7 +13068,7 @@
    "first_seen": "2026-12-11",
    "initial": false,
    "detail_checked": false,
-   "last_seen": "2026-12-12",
+   "last_seen": "2026-12-13",
    "state": "open"
   },
   {
@@ -12935,7 +13098,7 @@
    "first_seen": "2026-12-11",
    "initial": false,
    "detail_checked": false,
-   "last_seen": "2026-12-12",
+   "last_seen": "2026-12-13",
    "state": "open"
   },
   {
@@ -12962,7 +13125,7 @@
    "first_seen": "2026-12-11",
    "initial": false,
    "detail_checked": true,
-   "last_seen": "2026-12-12",
+   "last_seen": "2026-12-13",
    "state": "open"
   },
   {
@@ -12998,7 +13161,7 @@
    "first_seen": "2026-12-11",
    "initial": false,
    "detail_checked": false,
-   "last_seen": "2026-12-12",
+   "last_seen": "2026-12-13",
    "state": "open"
   },
   {
@@ -13028,7 +13191,7 @@
    "first_seen": "2026-12-12",
    "initial": false,
    "detail_checked": false,
-   "last_seen": "2026-12-12",
+   "last_seen": "2026-12-13",
    "state": "open"
   },
   {
@@ -13059,7 +13222,7 @@
    "first_seen": "2026-12-12",
    "initial": false,
    "detail_checked": false,
-   "last_seen": "2026-12-12",
+   "last_seen": "2026-12-13",
    "state": "open"
   },
   {
@@ -13089,7 +13252,7 @@
    "first_seen": "2026-12-12",
    "initial": false,
    "detail_checked": false,
-   "last_seen": "2026-12-12",
+   "last_seen": "2026-12-13",
    "state": "open"
   }
  ]

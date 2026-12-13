@@ -1,17 +1,17 @@
 {
- "updated": "2026-12-12T20:58+09:00",
+ "updated": "2026-12-13T17:52+09:00",
  "sources": {
   "linkareer": {
    "ok": true,
-   "count": 756
+   "count": 749
   },
   "contestkorea": {
    "ok": true,
    "count": 957
   },
   "wevity": {
-   "ok": false,
-   "error": "ReadTimeout: HTTPSConnectionPool(host='www.wevity.com', port=443): Read timed out. (read timeout=30)"
+   "ok": true,
+   "count": 328
   },
   "mcst": {
    "ok": true,
