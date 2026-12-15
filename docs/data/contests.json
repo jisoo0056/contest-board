@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-14T19:12+09:00",
+ "updated": "2026-12-16T00:05+09:00",
  "contests": [
   {
    "source": "링커리어",
@@ -150,7 +150,7 @@
    "first_seen": "2026-11-25",
    "initial": true,
    "detail_checked": false,
-   "last_seen": "2026-12-14",
+   "last_seen": "2026-12-16",
    "state": "open"
   },
   {
@@ -212,7 +212,7 @@
    "first_seen": "2026-11-25",
    "initial": true,
    "detail_checked": false,
-   "last_seen": "2026-12-14",
+   "last_seen": "2026-12-16",
    "state": "open"
   },
   {
@@ -280,7 +280,7 @@
    "first_seen": "2026-11-25",
    "initial": true,
    "detail_checked": false,
-   "last_seen": "2026-12-14",
+   "last_seen": "2026-12-16",
    "state": "open"
   },
   {
@@ -317,7 +317,7 @@
    "initial": true,
    "detail_checked": false,
    "last_seen": "2026-12-14",
-   "state": "open"
+   "state": "closed"
   },
   {
    "source": "링커리어",
@@ -463,7 +463,7 @@
    "first_seen": "2026-11-25",
    "initial": true,
    "detail_checked": false,
-   "last_seen": "2026-12-14",
+   "last_seen": "2026-12-16",
    "state": "open"
   },
   {
@@ -592,7 +592,7 @@
    "first_seen": "2026-11-25",
    "initial": true,
    "detail_checked": false,
-   "last_seen": "2026-12-14",
+   "last_seen": "2026-12-16",
    "state": "open"
   },
   {
@@ -713,7 +713,7 @@
    "first_seen": "2026-11-25",
    "initial": true,
    "detail_checked": false,
-   "last_seen": "2026-12-14",
+   "last_seen": "2026-12-16",
    "state": "open"
   },
   {
@@ -749,7 +749,7 @@
    "first_seen": "2026-11-25",
    "initial": true,
    "detail_checked": false,
-   "last_seen": "2026-12-14",
+   "last_seen": "2026-12-16",
    "state": "open"
   },
   {
@@ -909,7 +909,7 @@
    "first_seen": "2026-11-25",
    "initial": true,
    "detail_checked": false,
-   "last_seen": "2026-12-14",
+   "last_seen": "2026-12-16",
    "state": "open"
   },
   {
@@ -1037,7 +1037,7 @@
    "first_seen": "2026-11-25",
    "initial": true,
    "detail_checked": false,
-   "last_seen": "2026-12-14",
+   "last_seen": "2026-12-16",
    "state": "open"
   },
   {
@@ -1129,7 +1129,7 @@
    "first_seen": "2026-11-25",
    "initial": true,
    "detail_checked": false,
-   "last_seen": "2026-12-14",
+   "last_seen": "2026-12-16",
    "state": "open"
   },
   {
@@ -1205,7 +1205,7 @@
    "initial": true,
    "detail_checked": false,
    "last_seen": "2026-12-14",
-   "state": "open"
+   "state": "closed"
   },
   {
    "source": "링커리어",
@@ -1300,7 +1300,7 @@
    "first_seen": "2026-11-25",
    "initial": true,
    "detail_checked": false,
-   "last_seen": "2026-12-14",
+   "last_seen": "2026-12-16",
    "state": "open"
   },
   {
@@ -1374,7 +1374,7 @@
    "first_seen": "2026-11-25",
    "initial": true,
    "detail_checked": false,
-   "last_seen": "2026-12-14",
+   "last_seen": "2026-12-16",
    "state": "open"
   },
   {
@@ -1716,7 +1716,7 @@
    "first_seen": "2026-11-25",
    "initial": true,
    "detail_checked": false,
-   "last_seen": "2026-12-14",
+   "last_seen": "2026-12-16",
    "state": "open"
   },
   {
@@ -1950,7 +1950,7 @@
    "first_seen": "2026-11-25",
    "initial": true,
    "detail_checked": false,
-   "last_seen": "2026-12-14",
+   "last_seen": "2026-12-16",
    "state": "open"
   },
   {
@@ -2607,7 +2607,7 @@
    "first_seen": "2026-11-25",
    "initial": true,
    "detail_checked": false,
-   "last_seen": "2026-12-14",
+   "last_seen": "2026-12-16",
    "state": "open"
   },
   {
@@ -2678,7 +2678,7 @@
    "first_seen": "2026-11-25",
    "initial": true,
    "detail_checked": false,
-   "last_seen": "2026-12-14",
+   "last_seen": "2026-12-16",
    "state": "open"
   },
   {
@@ -2993,7 +2993,7 @@
    "first_seen": "2026-11-25",
    "initial": true,
    "detail_checked": false,
-   "last_seen": "2026-12-14",
+   "last_seen": "2026-12-16",
    "state": "open"
   },
   {
@@ -3093,7 +3093,7 @@
    "first_seen": "2026-11-25",
    "initial": true,
    "detail_checked": false,
-   "last_seen": "2026-12-14",
+   "last_seen": "2026-12-16",
    "state": "open"
   },
   {
@@ -3184,7 +3184,7 @@
    "first_seen": "2026-11-25",
    "initial": true,
    "detail_checked": false,
-   "last_seen": "2026-12-14",
+   "last_seen": "2026-12-16",
    "state": "open"
   },
   {
@@ -3221,7 +3221,7 @@
    "first_seen": "2026-11-25",
    "initial": true,
    "detail_checked": false,
-   "last_seen": "2026-12-14",
+   "last_seen": "2026-12-16",
    "state": "open"
   },
   {
@@ -3323,7 +3323,7 @@
    "first_seen": "2026-11-25",
    "initial": true,
    "detail_checked": false,
-   "last_seen": "2026-12-14",
+   "last_seen": "2026-12-16",
    "state": "open"
   },
   {
@@ -3383,7 +3383,7 @@
    "first_seen": "2026-11-25",
    "initial": true,
    "detail_checked": false,
-   "last_seen": "2026-12-14",
+   "last_seen": "2026-12-16",
    "state": "open"
   },
   {
@@ -3444,7 +3444,7 @@
    "first_seen": "2026-11-25",
    "initial": true,
    "detail_checked": false,
-   "last_seen": "2026-12-14",
+   "last_seen": "2026-12-16",
    "state": "open"
   },
   {
@@ -3474,7 +3474,7 @@
    "first_seen": "2026-11-25",
    "initial": true,
    "detail_checked": false,
-   "last_seen": "2026-12-14",
+   "last_seen": "2026-12-16",
    "state": "open"
   },
   {
@@ -3548,7 +3548,7 @@
    "first_seen": "2026-11-25",
    "initial": true,
    "detail_checked": false,
-   "last_seen": "2026-12-14",
+   "last_seen": "2026-12-16",
    "state": "open"
   },
   {
@@ -3610,7 +3610,7 @@
    "initial": true,
    "detail_checked": false,
    "last_seen": "2026-12-14",
-   "state": "open"
+   "state": "closed"
   },
   {
    "source": "링커리어",
@@ -3670,7 +3670,7 @@
    "first_seen": "2026-11-25",
    "initial": true,
    "detail_checked": false,
-   "last_seen": "2026-12-14",
+   "last_seen": "2026-12-16",
    "state": "open"
   },
   {
@@ -3736,7 +3736,7 @@
    "first_seen": "2026-11-25",
    "initial": true,
    "detail_checked": false,
-   "last_seen": "2026-12-14",
+   "last_seen": "2026-12-16",
    "state": "open"
   },
   {
@@ -4016,7 +4016,7 @@
    "first_seen": "2026-11-25",
    "initial": true,
    "detail_checked": false,
-   "last_seen": "2026-12-14",
+   "last_seen": "2026-12-16",
    "state": "open"
   },
   {
@@ -4725,7 +4725,7 @@
    "first_seen": "2026-11-25",
    "initial": true,
    "detail_checked": false,
-   "last_seen": "2026-12-14",
+   "last_seen": "2026-12-16",
    "state": "open"
   },
   {
@@ -4933,7 +4933,7 @@
    "first_seen": "2026-11-25",
    "initial": true,
    "detail_checked": false,
-   "last_seen": "2026-12-14",
+   "last_seen": "2026-12-16",
    "state": "open"
   },
   {
@@ -5005,7 +5005,7 @@
    "first_seen": "2026-11-25",
    "initial": true,
    "detail_checked": false,
-   "last_seen": "2026-12-14",
+   "last_seen": "2026-12-16",
    "state": "open"
   },
   {
@@ -5169,7 +5169,7 @@
    "first_seen": "2026-11-25",
    "initial": true,
    "detail_checked": false,
-   "last_seen": "2026-12-14",
+   "last_seen": "2026-12-16",
    "state": "open"
   },
   {
@@ -5205,7 +5205,7 @@
    "first_seen": "2026-11-25",
    "initial": true,
    "detail_checked": false,
-   "last_seen": "2026-12-14",
+   "last_seen": "2026-12-16",
    "state": "open"
   },
   {
@@ -5267,7 +5267,7 @@
    "first_seen": "2026-11-25",
    "initial": true,
    "detail_checked": false,
-   "last_seen": "2026-12-14",
+   "last_seen": "2026-12-16",
    "state": "open"
   },
   {
@@ -5299,7 +5299,7 @@
    "first_seen": "2026-11-25",
    "initial": true,
    "detail_checked": false,
-   "last_seen": "2026-12-14",
+   "last_seen": "2026-12-16",
    "state": "open"
   },
   {
@@ -5330,7 +5330,7 @@
    "first_seen": "2026-11-25",
    "initial": true,
    "detail_checked": false,
-   "last_seen": "2026-12-14",
+   "last_seen": "2026-12-16",
    "state": "open"
   },
   {
@@ -5361,7 +5361,7 @@
    "first_seen": "2026-11-25",
    "initial": true,
    "detail_checked": false,
-   "last_seen": "2026-12-14",
+   "last_seen": "2026-12-16",
    "state": "open"
   },
   {
@@ -5392,7 +5392,7 @@
    "initial": true,
    "detail_checked": false,
    "last_seen": "2026-12-14",
-   "state": "open"
+   "state": "closed"
   },
   {
    "source": "링커리어",
@@ -5423,7 +5423,7 @@
    "first_seen": "2026-11-25",
    "initial": true,
    "detail_checked": false,
-   "last_seen": "2026-12-14",
+   "last_seen": "2026-12-16",
    "state": "open"
   },
   {
@@ -5517,7 +5517,7 @@
    "first_seen": "2026-11-25",
    "initial": true,
    "detail_checked": false,
-   "last_seen": "2026-12-14",
+   "last_seen": "2026-12-16",
    "state": "open"
   },
   {
@@ -5556,7 +5556,7 @@
    "first_seen": "2026-11-25",
    "initial": true,
    "detail_checked": false,
-   "last_seen": "2026-12-14",
+   "last_seen": "2026-12-16",
    "state": "open"
   },
   {
@@ -5586,7 +5586,7 @@
    "first_seen": "2026-11-25",
    "initial": true,
    "detail_checked": false,
-   "last_seen": "2026-12-14",
+   "last_seen": "2026-12-16",
    "state": "open"
   },
   {
@@ -5625,7 +5625,7 @@
    "first_seen": "2026-11-25",
    "initial": true,
    "detail_checked": false,
-   "last_seen": "2026-12-14",
+   "last_seen": "2026-12-16",
    "state": "open"
   },
   {
@@ -5656,7 +5656,7 @@
    "first_seen": "2026-11-25",
    "initial": true,
    "detail_checked": false,
-   "last_seen": "2026-12-14",
+   "last_seen": "2026-12-16",
    "state": "open"
   },
   {
@@ -5686,7 +5686,7 @@
    "first_seen": "2026-11-25",
    "initial": true,
    "detail_checked": true,
-   "last_seen": "2026-12-14",
+   "last_seen": "2026-12-16",
    "state": "closed"
   },
   {
@@ -5723,7 +5723,7 @@
    "first_seen": "2026-11-25",
    "initial": true,
    "detail_checked": true,
-   "last_seen": "2026-12-14",
+   "last_seen": "2026-12-16",
    "state": "closed"
   },
   {
@@ -5755,7 +5755,7 @@
    "first_seen": "2026-11-25",
    "initial": true,
    "detail_checked": true,
-   "last_seen": "2026-12-14",
+   "last_seen": "2026-12-16",
    "state": "closed"
   },
   {
@@ -5784,7 +5784,7 @@
    "first_seen": "2026-11-25",
    "initial": true,
    "detail_checked": true,
-   "last_seen": "2026-12-14",
+   "last_seen": "2026-12-16",
    "state": "closed"
   },
   {
@@ -5815,7 +5815,7 @@
    "first_seen": "2026-11-25",
    "initial": true,
    "detail_checked": true,
-   "last_seen": "2026-12-14",
+   "last_seen": "2026-12-16",
    "state": "closed"
   },
   {
@@ -5846,7 +5846,7 @@
    "first_seen": "2026-11-25",
    "initial": true,
    "detail_checked": true,
-   "last_seen": "2026-12-14",
+   "last_seen": "2026-12-16",
    "state": "closed"
   },
   {
@@ -5910,7 +5910,7 @@
    "first_seen": "2026-11-25",
    "initial": true,
    "detail_checked": true,
-   "last_seen": "2026-12-14",
+   "last_seen": "2026-12-16",
    "state": "open"
   },
   {
@@ -5938,7 +5938,7 @@
    "first_seen": "2026-11-25",
    "initial": true,
    "detail_checked": false,
-   "last_seen": "2026-12-14",
+   "last_seen": "2026-12-16",
    "state": "closed"
   },
   {
@@ -5994,7 +5994,7 @@
    "first_seen": "2026-11-25",
    "initial": true,
    "detail_checked": false,
-   "last_seen": "2026-12-14",
+   "last_seen": "2026-12-16",
    "state": "closed"
   },
   {
@@ -6022,7 +6022,7 @@
    "first_seen": "2026-11-25",
    "initial": true,
    "detail_checked": false,
-   "last_seen": "2026-12-14",
+   "last_seen": "2026-12-16",
    "state": "closed"
   },
   {
@@ -6078,7 +6078,7 @@
    "first_seen": "2026-11-25",
    "initial": true,
    "detail_checked": false,
-   "last_seen": "2026-12-14",
+   "last_seen": "2026-12-16",
    "state": "closed"
   },
   {
@@ -6106,7 +6106,7 @@
    "first_seen": "2026-11-25",
    "initial": true,
    "detail_checked": false,
-   "last_seen": "2026-12-14",
+   "last_seen": "2026-12-16",
    "state": "closed"
   },
   {
@@ -6134,7 +6134,7 @@
    "first_seen": "2026-11-25",
    "initial": true,
    "detail_checked": false,
-   "last_seen": "2026-12-14",
+   "last_seen": "2026-12-16",
    "state": "closed"
   },
   {
@@ -6162,7 +6162,7 @@
    "first_seen": "2026-11-25",
    "initial": true,
    "detail_checked": false,
-   "last_seen": "2026-12-14",
+   "last_seen": "2026-12-16",
    "state": "closed"
   },
   {
@@ -6188,7 +6188,7 @@
    "first_seen": "2026-11-25",
    "initial": true,
    "detail_checked": false,
-   "last_seen": "2026-12-14",
+   "last_seen": "2026-12-16",
    "state": "closed"
   },
   {
@@ -6216,7 +6216,7 @@
    "first_seen": "2026-11-25",
    "initial": true,
    "detail_checked": false,
-   "last_seen": "2026-12-14",
+   "last_seen": "2026-12-16",
    "state": "closed"
   },
   {
@@ -6244,7 +6244,7 @@
    "first_seen": "2026-11-25",
    "initial": true,
    "detail_checked": false,
-   "last_seen": "2026-12-14",
+   "last_seen": "2026-12-16",
    "state": "closed"
   },
   {
@@ -6273,7 +6273,7 @@
    "first_seen": "2026-11-25",
    "initial": true,
    "detail_checked": false,
-   "last_seen": "2026-12-14",
+   "last_seen": "2026-12-16",
    "state": "closed"
   },
   {
@@ -6299,7 +6299,7 @@
    "first_seen": "2026-11-25",
    "initial": true,
    "detail_checked": false,
-   "last_seen": "2026-12-14",
+   "last_seen": "2026-12-16",
    "state": "closed"
   },
   {
@@ -6308,7 +6308,7 @@
    "targets": [],
    "team": null,
    "start": null,
-   "deadline": "2026-12-31",
+   "deadline": "2027-01-01",
    "reward": null,
    "org": "영남대학교 법학전문대학원",
    "status_hint": "open",
@@ -6325,7 +6325,7 @@
    "first_seen": "2026-11-25",
    "initial": true,
    "detail_checked": false,
-   "last_seen": "2026-12-14",
+   "last_seen": "2026-12-16",
    "state": "open"
   },
   {
@@ -6351,7 +6351,7 @@
    "first_seen": "2026-11-25",
    "initial": true,
    "detail_checked": false,
-   "last_seen": "2026-12-14",
+   "last_seen": "2026-12-16",
    "state": "closed"
   },
   {
@@ -6379,7 +6379,7 @@
    "first_seen": "2026-11-25",
    "initial": true,
    "detail_checked": false,
-   "last_seen": "2026-12-14",
+   "last_seen": "2026-12-16",
    "state": "closed"
   },
   {
@@ -6408,7 +6408,7 @@
    "first_seen": "2026-11-25",
    "initial": true,
    "detail_checked": false,
-   "last_seen": "2026-12-14",
+   "last_seen": "2026-12-16",
    "state": "closed"
   },
   {
@@ -6497,7 +6497,7 @@
    "initial": true,
    "detail_checked": false,
    "last_seen": "2026-12-14",
-   "state": "open"
+   "state": "closed"
   },
   {
    "source": "위비티",
@@ -6507,7 +6507,7 @@
    ],
    "team": null,
    "start": null,
-   "deadline": "2026-12-20",
+   "deadline": "2026-12-21",
    "reward": null,
    "org": "세종사이버대학교 상담심리학부",
    "status_hint": "open",
@@ -6524,7 +6524,7 @@
    "first_seen": "2026-11-25",
    "initial": true,
    "detail_checked": false,
-   "last_seen": "2026-12-14",
+   "last_seen": "2026-12-16",
    "state": "open"
   },
   {
@@ -6536,7 +6536,7 @@
    ],
    "team": null,
    "start": null,
-   "deadline": "2026-12-31",
+   "deadline": "2027-01-01",
    "reward": null,
    "org": "관악구장애인종합복지관",
    "status_hint": "open",
@@ -6553,7 +6553,7 @@
    "first_seen": "2026-11-25",
    "initial": true,
    "detail_checked": false,
-   "last_seen": "2026-12-14",
+   "last_seen": "2026-12-16",
    "state": "open"
   },
   {
@@ -6693,7 +6693,7 @@
    "first_seen": "2026-11-25",
    "initial": false,
    "detail_checked": false,
-   "last_seen": "2026-12-14",
+   "last_seen": "2026-12-16",
    "state": "open"
   },
   {
@@ -6754,7 +6754,7 @@
    "first_seen": "2026-11-25",
    "initial": false,
    "detail_checked": true,
-   "last_seen": "2026-12-14",
+   "last_seen": "2026-12-16",
    "state": "closed"
   },
   {
@@ -6784,7 +6784,7 @@
    "first_seen": "2026-11-25",
    "initial": false,
    "detail_checked": true,
-   "last_seen": "2026-12-14",
+   "last_seen": "2026-12-16",
    "state": "closed"
   },
   {
@@ -6877,7 +6877,7 @@
    "initial": false,
    "detail_checked": false,
    "last_seen": "2026-12-14",
-   "state": "open"
+   "state": "closed"
   },
   {
    "source": "링커리어",
@@ -7157,7 +7157,7 @@
    "first_seen": "2026-11-26",
    "initial": false,
    "detail_checked": false,
-   "last_seen": "2026-12-14",
+   "last_seen": "2026-12-16",
    "state": "open"
   },
   {
@@ -7216,7 +7216,7 @@
    "first_seen": "2026-11-26",
    "initial": false,
    "detail_checked": false,
-   "last_seen": "2026-12-14",
+   "last_seen": "2026-12-16",
    "state": "closed"
   },
   {
@@ -7242,7 +7242,7 @@
    "first_seen": "2026-11-26",
    "initial": false,
    "detail_checked": false,
-   "last_seen": "2026-12-14",
+   "last_seen": "2026-12-16",
    "state": "closed"
   },
   {
@@ -7430,7 +7430,7 @@
    "first_seen": "2026-11-27",
    "initial": false,
    "detail_checked": false,
-   "last_seen": "2026-12-14",
+   "last_seen": "2026-12-16",
    "state": "open"
   },
   {
@@ -7587,7 +7587,7 @@
    "first_seen": "2026-11-27",
    "initial": false,
    "detail_checked": true,
-   "last_seen": "2026-12-14",
+   "last_seen": "2026-12-16",
    "state": "closed"
   },
   {
@@ -7690,7 +7690,7 @@
    "first_seen": "2026-11-28",
    "initial": false,
    "detail_checked": false,
-   "last_seen": "2026-12-14",
+   "last_seen": "2026-12-16",
    "state": "open"
   },
   {
@@ -7720,7 +7720,7 @@
    "first_seen": "2026-11-28",
    "initial": false,
    "detail_checked": false,
-   "last_seen": "2026-12-14",
+   "last_seen": "2026-12-16",
    "state": "open"
   },
   {
@@ -7752,7 +7752,7 @@
    "first_seen": "2026-11-28",
    "initial": false,
    "detail_checked": false,
-   "last_seen": "2026-12-14",
+   "last_seen": "2026-12-16",
    "state": "open"
   },
   {
@@ -7821,7 +7821,7 @@
    "first_seen": "2026-11-28",
    "initial": false,
    "detail_checked": false,
-   "last_seen": "2026-12-14",
+   "last_seen": "2026-12-16",
    "state": "open"
   },
   {
@@ -8004,7 +8004,7 @@
    "first_seen": "2026-11-29",
    "initial": false,
    "detail_checked": false,
-   "last_seen": "2026-12-14",
+   "last_seen": "2026-12-16",
    "state": "open"
   },
   {
@@ -8030,7 +8030,7 @@
    "first_seen": "2026-11-29",
    "initial": false,
    "detail_checked": false,
-   "last_seen": "2026-12-14",
+   "last_seen": "2026-12-16",
    "state": "closed"
   },
   {
@@ -8084,7 +8084,7 @@
    "first_seen": "2026-11-29",
    "initial": false,
    "detail_checked": false,
-   "last_seen": "2026-12-14",
+   "last_seen": "2026-12-16",
    "state": "closed"
   },
   {
@@ -8175,7 +8175,7 @@
    "first_seen": "2026-11-30",
    "initial": false,
    "detail_checked": false,
-   "last_seen": "2026-12-14",
+   "last_seen": "2026-12-16",
    "state": "open"
   },
   {
@@ -8213,7 +8213,7 @@
    "first_seen": "2026-11-30",
    "initial": false,
    "detail_checked": false,
-   "last_seen": "2026-12-14",
+   "last_seen": "2026-12-16",
    "state": "open"
   },
   {
@@ -8244,7 +8244,7 @@
    "first_seen": "2026-11-30",
    "initial": false,
    "detail_checked": false,
-   "last_seen": "2026-12-14",
+   "last_seen": "2026-12-16",
    "state": "open"
   },
   {
@@ -8275,7 +8275,7 @@
    "first_seen": "2026-11-30",
    "initial": false,
    "detail_checked": false,
-   "last_seen": "2026-12-14",
+   "last_seen": "2026-12-16",
    "state": "open"
   },
   {
@@ -8312,7 +8312,7 @@
    "first_seen": "2026-11-30",
    "initial": false,
    "detail_checked": true,
-   "last_seen": "2026-12-14",
+   "last_seen": "2026-12-16",
    "state": "closed"
   },
   {
@@ -8341,7 +8341,7 @@
    "first_seen": "2026-11-30",
    "initial": false,
    "detail_checked": true,
-   "last_seen": "2026-12-14",
+   "last_seen": "2026-12-16",
    "state": "closed"
   },
   {
@@ -8399,7 +8399,7 @@
    "first_seen": "2026-11-30",
    "initial": false,
    "detail_checked": false,
-   "last_seen": "2026-12-14",
+   "last_seen": "2026-12-16",
    "state": "open"
   },
   {
@@ -8489,7 +8489,7 @@
    "first_seen": "2026-12-01",
    "initial": false,
    "detail_checked": false,
-   "last_seen": "2026-12-14",
+   "last_seen": "2026-12-16",
    "state": "open"
   },
   {
@@ -8519,7 +8519,7 @@
    "first_seen": "2026-12-01",
    "initial": false,
    "detail_checked": false,
-   "last_seen": "2026-12-14",
+   "last_seen": "2026-12-16",
    "state": "open"
   },
   {
@@ -8580,7 +8580,7 @@
    "first_seen": "2026-12-01",
    "initial": false,
    "detail_checked": false,
-   "last_seen": "2026-12-14",
+   "last_seen": "2026-12-16",
    "state": "open"
   },
   {
@@ -8610,7 +8610,7 @@
    "first_seen": "2026-12-01",
    "initial": false,
    "detail_checked": false,
-   "last_seen": "2026-12-14",
+   "last_seen": "2026-12-16",
    "state": "open"
   },
   {
@@ -8642,7 +8642,7 @@
    "first_seen": "2026-12-01",
    "initial": false,
    "detail_checked": false,
-   "last_seen": "2026-12-14",
+   "last_seen": "2026-12-16",
    "state": "open"
   },
   {
@@ -8739,7 +8739,7 @@
    "initial": false,
    "detail_checked": false,
    "last_seen": "2026-12-14",
-   "state": "open"
+   "state": "closed"
   },
   {
    "source": "링커리어",
@@ -8799,7 +8799,7 @@
    "first_seen": "2026-12-01",
    "initial": false,
    "detail_checked": false,
-   "last_seen": "2026-12-14",
+   "last_seen": "2026-12-16",
    "state": "open"
   },
   {
@@ -8830,7 +8830,7 @@
    "first_seen": "2026-12-01",
    "initial": false,
    "detail_checked": false,
-   "last_seen": "2026-12-14",
+   "last_seen": "2026-12-16",
    "state": "open"
   },
   {
@@ -8923,7 +8923,7 @@
    "first_seen": "2026-12-01",
    "initial": false,
    "detail_checked": false,
-   "last_seen": "2026-12-14",
+   "last_seen": "2026-12-16",
    "state": "open"
   },
   {
@@ -9152,7 +9152,7 @@
    "first_seen": "2026-12-01",
    "initial": false,
    "detail_checked": false,
-   "last_seen": "2026-12-14",
+   "last_seen": "2026-12-16",
    "state": "open"
   },
   {
@@ -9212,7 +9212,7 @@
    "first_seen": "2026-12-01",
    "initial": false,
    "detail_checked": false,
-   "last_seen": "2026-12-14",
+   "last_seen": "2026-12-16",
    "state": "open"
   },
   {
@@ -9241,7 +9241,7 @@
    "first_seen": "2026-12-01",
    "initial": false,
    "detail_checked": true,
-   "last_seen": "2026-12-14",
+   "last_seen": "2026-12-16",
    "state": "closed"
   },
   {
@@ -9272,7 +9272,7 @@
    "first_seen": "2026-12-01",
    "initial": false,
    "detail_checked": true,
-   "last_seen": "2026-12-14",
+   "last_seen": "2026-12-16",
    "state": "closed"
   },
   {
@@ -9309,7 +9309,7 @@
    "first_seen": "2026-12-01",
    "initial": false,
    "detail_checked": true,
-   "last_seen": "2026-12-14",
+   "last_seen": "2026-12-16",
    "state": "closed"
   },
   {
@@ -9339,7 +9339,7 @@
    "initial": false,
    "detail_checked": false,
    "last_seen": "2026-12-01",
-   "state": "upcoming"
+   "state": "closed"
   },
   {
    "source": "위비티",
@@ -9349,7 +9349,7 @@
    ],
    "team": null,
    "start": null,
-   "deadline": "2027-02-28",
+   "deadline": "2027-03-01",
    "reward": null,
    "org": "B김준기문화재단",
    "status_hint": "open",
@@ -9367,7 +9367,7 @@
    "first_seen": "2026-12-01",
    "initial": false,
    "detail_checked": false,
-   "last_seen": "2026-12-14",
+   "last_seen": "2026-12-16",
    "state": "open"
   },
   {
@@ -9424,7 +9424,7 @@
    "first_seen": "2026-12-01",
    "initial": false,
    "detail_checked": false,
-   "last_seen": "2026-12-14",
+   "last_seen": "2026-12-16",
    "state": "closed"
   },
   {
@@ -9787,7 +9787,7 @@
    "first_seen": "2026-12-03",
    "initial": false,
    "detail_checked": false,
-   "last_seen": "2026-12-14",
+   "last_seen": "2026-12-16",
    "state": "upcoming"
   },
   {
@@ -9854,7 +9854,7 @@
    "first_seen": "2026-12-03",
    "initial": false,
    "detail_checked": false,
-   "last_seen": "2026-12-14",
+   "last_seen": "2026-12-16",
    "state": "open"
   },
   {
@@ -9932,7 +9932,7 @@
    "initial": false,
    "detail_checked": false,
    "last_seen": "2026-12-14",
-   "state": "open"
+   "state": "closed"
   },
   {
    "source": "링커리어",
@@ -9990,7 +9990,7 @@
    "first_seen": "2026-12-03",
    "initial": false,
    "detail_checked": true,
-   "last_seen": "2026-12-14",
+   "last_seen": "2026-12-16",
    "state": "open"
   },
   {
@@ -10025,7 +10025,7 @@
    "first_seen": "2026-12-03",
    "initial": false,
    "detail_checked": true,
-   "last_seen": "2026-12-14",
+   "last_seen": "2026-12-16",
    "state": "open"
   },
   {
@@ -10055,7 +10055,7 @@
    "first_seen": "2026-12-04",
    "initial": false,
    "detail_checked": false,
-   "last_seen": "2026-12-14",
+   "last_seen": "2026-12-16",
    "state": "open"
   },
   {
@@ -10191,7 +10191,7 @@
    "first_seen": "2026-12-04",
    "initial": false,
    "detail_checked": false,
-   "last_seen": "2026-12-14",
+   "last_seen": "2026-12-16",
    "state": "open"
   },
   {
@@ -10255,7 +10255,7 @@
    "first_seen": "2026-12-04",
    "initial": false,
    "detail_checked": false,
-   "last_seen": "2026-12-14",
+   "last_seen": "2026-12-16",
    "state": "open"
   },
   {
@@ -10286,7 +10286,7 @@
    "first_seen": "2026-12-04",
    "initial": false,
    "detail_checked": false,
-   "last_seen": "2026-12-14",
+   "last_seen": "2026-12-16",
    "state": "open"
   },
   {
@@ -10347,7 +10347,7 @@
    "first_seen": "2026-12-04",
    "initial": false,
    "detail_checked": true,
-   "last_seen": "2026-12-14",
+   "last_seen": "2026-12-16",
    "state": "open"
   },
   {
@@ -10378,7 +10378,7 @@
    "first_seen": "2026-12-04",
    "initial": false,
    "detail_checked": true,
-   "last_seen": "2026-12-14",
+   "last_seen": "2026-12-16",
    "state": "closed"
   },
   {
@@ -10420,7 +10420,7 @@
    ],
    "team": null,
    "start": null,
-   "deadline": "2026-12-16",
+   "deadline": "2026-12-17",
    "reward": null,
    "org": "경찰대학 치안정책연구소",
    "status_hint": "open",
@@ -10437,7 +10437,7 @@
    "first_seen": "2026-12-04",
    "initial": false,
    "detail_checked": false,
-   "last_seen": "2026-12-14",
+   "last_seen": "2026-12-16",
    "state": "open"
   },
   {
@@ -10448,7 +10448,7 @@
    ],
    "team": null,
    "start": null,
-   "deadline": "2026-12-18",
+   "deadline": "2026-12-19",
    "reward": null,
    "org": "제주중앙여자중학교",
    "status_hint": "open",
@@ -10465,7 +10465,7 @@
    "first_seen": "2026-12-04",
    "initial": false,
    "detail_checked": false,
-   "last_seen": "2026-12-14",
+   "last_seen": "2026-12-16",
    "state": "open"
   },
   {
@@ -10494,7 +10494,7 @@
    "first_seen": "2026-12-04",
    "initial": false,
    "detail_checked": false,
-   "last_seen": "2026-12-14",
+   "last_seen": "2026-12-16",
    "state": "closed"
   },
   {
@@ -10506,7 +10506,7 @@
    ],
    "team": null,
    "start": null,
-   "deadline": "2026-12-17",
+   "deadline": "2026-12-18",
    "reward": null,
    "org": "자양종합사회복지관",
    "status_hint": "open",
@@ -10523,7 +10523,7 @@
    "first_seen": "2026-12-04",
    "initial": false,
    "detail_checked": false,
-   "last_seen": "2026-12-14",
+   "last_seen": "2026-12-16",
    "state": "open"
   },
   {
@@ -10553,7 +10553,7 @@
    "first_seen": "2026-12-04",
    "initial": false,
    "detail_checked": false,
-   "last_seen": "2026-12-14",
+   "last_seen": "2026-12-16",
    "state": "open"
   },
   {
@@ -10589,7 +10589,7 @@
    "first_seen": "2026-12-04",
    "initial": false,
    "detail_checked": false,
-   "last_seen": "2026-12-14",
+   "last_seen": "2026-12-16",
    "state": "upcoming"
   },
   {
@@ -10728,7 +10728,7 @@
    "first_seen": "2026-12-04",
    "initial": false,
    "detail_checked": false,
-   "last_seen": "2026-12-14",
+   "last_seen": "2026-12-16",
    "state": "open"
   },
   {
@@ -10799,7 +10799,7 @@
    "first_seen": "2026-12-04",
    "initial": false,
    "detail_checked": false,
-   "last_seen": "2026-12-14",
+   "last_seen": "2026-12-16",
    "state": "open"
   },
   {
@@ -10866,7 +10866,7 @@
    "first_seen": "2026-12-04",
    "initial": false,
    "detail_checked": true,
-   "last_seen": "2026-12-14",
+   "last_seen": "2026-12-16",
    "state": "closed"
   },
   {
@@ -10935,7 +10935,7 @@
    "targets": [],
    "team": null,
    "start": null,
-   "deadline": "2026-12-24",
+   "deadline": "2026-12-25",
    "reward": null,
    "org": "사단법인 한국주거복지포럼",
    "status_hint": "open",
@@ -10952,7 +10952,7 @@
    "first_seen": "2026-12-04",
    "initial": false,
    "detail_checked": false,
-   "last_seen": "2026-12-14",
+   "last_seen": "2026-12-16",
    "state": "open"
   },
   {
@@ -10990,7 +10990,7 @@
    "first_seen": "2026-12-05",
    "initial": false,
    "detail_checked": false,
-   "last_seen": "2026-12-14",
+   "last_seen": "2026-12-16",
    "state": "open"
   },
   {
@@ -11059,7 +11059,7 @@
    "first_seen": "2026-12-05",
    "initial": false,
    "detail_checked": false,
-   "last_seen": "2026-12-14",
+   "last_seen": "2026-12-16",
    "state": "open"
   },
   {
@@ -11089,7 +11089,7 @@
    "first_seen": "2026-12-05",
    "initial": false,
    "detail_checked": false,
-   "last_seen": "2026-12-14",
+   "last_seen": "2026-12-16",
    "state": "open"
   },
   {
@@ -11160,7 +11160,7 @@
    "first_seen": "2026-12-05",
    "initial": false,
    "detail_checked": false,
-   "last_seen": "2026-12-14",
+   "last_seen": "2026-12-16",
    "state": "open"
   },
   {
@@ -11198,7 +11198,7 @@
    "first_seen": "2026-12-05",
    "initial": false,
    "detail_checked": false,
-   "last_seen": "2026-12-14",
+   "last_seen": "2026-12-16",
    "state": "open"
   },
   {
@@ -11298,7 +11298,7 @@
    "targets": [],
    "team": null,
    "start": null,
-   "deadline": "2026-12-31",
+   "deadline": "2027-01-01",
    "reward": null,
    "org": "커넥츠",
    "status_hint": "open",
@@ -11315,7 +11315,7 @@
    "first_seen": "2026-12-05",
    "initial": false,
    "detail_checked": false,
-   "last_seen": "2026-12-14",
+   "last_seen": "2026-12-16",
    "state": "open"
   },
   {
@@ -11343,7 +11343,7 @@
    "first_seen": "2026-12-06",
    "initial": false,
    "detail_checked": false,
-   "last_seen": "2026-12-14",
+   "last_seen": "2026-12-16",
    "state": "closed"
   },
   {
@@ -11371,7 +11371,7 @@
    "first_seen": "2026-12-06",
    "initial": false,
    "detail_checked": false,
-   "last_seen": "2026-12-14",
+   "last_seen": "2026-12-16",
    "state": "closed"
   },
   {
@@ -11432,7 +11432,7 @@
    "first_seen": "2026-12-07",
    "initial": false,
    "detail_checked": false,
-   "last_seen": "2026-12-14",
+   "last_seen": "2026-12-16",
    "state": "upcoming"
   },
   {
@@ -11462,7 +11462,7 @@
    "first_seen": "2026-12-07",
    "initial": false,
    "detail_checked": false,
-   "last_seen": "2026-12-14",
+   "last_seen": "2026-12-16",
    "state": "upcoming"
   },
   {
@@ -11501,7 +11501,7 @@
    "first_seen": "2026-12-07",
    "initial": false,
    "detail_checked": true,
-   "last_seen": "2026-12-14",
+   "last_seen": "2026-12-16",
    "state": "closed"
   },
   {
@@ -11565,7 +11565,7 @@
    "first_seen": "2026-12-07",
    "initial": false,
    "detail_checked": false,
-   "last_seen": "2026-12-14",
+   "last_seen": "2026-12-16",
    "state": "open"
   },
   {
@@ -11595,7 +11595,7 @@
    "first_seen": "2026-12-08",
    "initial": false,
    "detail_checked": false,
-   "last_seen": "2026-12-14",
+   "last_seen": "2026-12-16",
    "state": "open"
   },
   {
@@ -11625,7 +11625,7 @@
    "first_seen": "2026-12-08",
    "initial": false,
    "detail_checked": false,
-   "last_seen": "2026-12-14",
+   "last_seen": "2026-12-16",
    "state": "open"
   },
   {
@@ -11695,7 +11695,7 @@
    "first_seen": "2026-12-08",
    "initial": false,
    "detail_checked": false,
-   "last_seen": "2026-12-14",
+   "last_seen": "2026-12-16",
    "state": "open"
   },
   {
@@ -11735,7 +11735,7 @@
    "initial": false,
    "detail_checked": false,
    "last_seen": "2026-12-14",
-   "state": "open"
+   "state": "closed"
   },
   {
    "source": "링커리어",
@@ -11765,7 +11765,7 @@
    "first_seen": "2026-12-08",
    "initial": false,
    "detail_checked": false,
-   "last_seen": "2026-12-14",
+   "last_seen": "2026-12-16",
    "state": "upcoming"
   },
   {
@@ -11796,7 +11796,7 @@
    "first_seen": "2026-12-08",
    "initial": false,
    "detail_checked": false,
-   "last_seen": "2026-12-14",
+   "last_seen": "2026-12-16",
    "state": "open"
   },
   {
@@ -11834,7 +11834,7 @@
    "initial": false,
    "detail_checked": false,
    "last_seen": "2026-12-14",
-   "state": "open"
+   "state": "closed"
   },
   {
    "source": "링커리어",
@@ -11870,7 +11870,7 @@
    "first_seen": "2026-12-08",
    "initial": false,
    "detail_checked": false,
-   "last_seen": "2026-12-14",
+   "last_seen": "2026-12-16",
    "state": "open"
   },
   {
@@ -11960,7 +11960,7 @@
    "first_seen": "2026-12-08",
    "initial": false,
    "detail_checked": false,
-   "last_seen": "2026-12-14",
+   "last_seen": "2026-12-16",
    "state": "open"
   },
   {
@@ -11991,7 +11991,7 @@
    "initial": false,
    "detail_checked": false,
    "last_seen": "2026-12-14",
-   "state": "open"
+   "state": "closed"
   },
   {
    "source": "링커리어",
@@ -12027,7 +12027,7 @@
    "first_seen": "2026-12-08",
    "initial": false,
    "detail_checked": false,
-   "last_seen": "2026-12-14",
+   "last_seen": "2026-12-16",
    "state": "open"
   },
   {
@@ -12087,7 +12087,7 @@
    "first_seen": "2026-12-08",
    "initial": false,
    "detail_checked": true,
-   "last_seen": "2026-12-14",
+   "last_seen": "2026-12-16",
    "state": "closed"
   },
   {
@@ -12103,7 +12103,7 @@
    "deadline": "2026-12-15",
    "reward": null,
    "org": "서귀포시",
-   "status_hint": "open",
+   "status_hint": "closed",
    "id": "ck-202612010022",
    "title": "제8기 서귀포시 청년정책협의체 위원 모집",
    "url": "https://www.contestkorea.com/sub/view.php?int_gbn=2&Txt_bcode=040610001&str_no=202612010022",
@@ -12118,8 +12118,8 @@
    "first_seen": "2026-12-08",
    "initial": false,
    "detail_checked": true,
-   "last_seen": "2026-12-14",
-   "state": "open"
+   "last_seen": "2026-12-16",
+   "state": "closed"
   },
   {
    "source": "콘테스트코리아",
@@ -12134,7 +12134,7 @@
    "deadline": "2026-12-14",
    "reward": null,
    "org": "천안시",
-   "status_hint": "open",
+   "status_hint": "closed",
    "id": "ck-202612010029",
    "title": "제4기 천안시 청년정책네트워크 위원 모집",
    "url": "https://www.contestkorea.com/sub/view.php?int_gbn=2&Txt_bcode=040610001&str_no=202612010029",
@@ -12149,8 +12149,8 @@
    "first_seen": "2026-12-08",
    "initial": false,
    "detail_checked": true,
-   "last_seen": "2026-12-14",
-   "state": "open"
+   "last_seen": "2026-12-16",
+   "state": "closed"
   },
   {
    "source": "위비티",
@@ -12163,7 +12163,7 @@
    "deadline": "2026-12-14",
    "reward": null,
    "org": "가평군",
-   "status_hint": "open",
+   "status_hint": "closed",
    "id": "wevity-112718",
    "title": "우리 동네 무명(無名) 공간 명칭 아이디어 공모",
    "url": "https://www.wevity.com/?c=find&s=1&gub=1&gbn=view&ix=112718",
@@ -12178,8 +12178,8 @@
    "first_seen": "2026-12-08",
    "initial": false,
    "detail_checked": false,
-   "last_seen": "2026-12-14",
-   "state": "open"
+   "last_seen": "2026-12-16",
+   "state": "closed"
   },
   {
    "source": "위비티",
@@ -12206,7 +12206,7 @@
    "first_seen": "2026-12-08",
    "initial": false,
    "detail_checked": false,
-   "last_seen": "2026-12-14",
+   "last_seen": "2026-12-16",
    "state": "closed"
   },
   {
@@ -12243,7 +12243,7 @@
    "first_seen": "2026-12-08",
    "initial": false,
    "detail_checked": false,
-   "last_seen": "2026-12-14",
+   "last_seen": "2026-12-16",
    "state": "open"
   },
   {
@@ -12273,7 +12273,7 @@
    "first_seen": "2026-12-09",
    "initial": false,
    "detail_checked": false,
-   "last_seen": "2026-12-14",
+   "last_seen": "2026-12-16",
    "state": "open"
   },
   {
@@ -12304,7 +12304,7 @@
    "first_seen": "2026-12-09",
    "initial": false,
    "detail_checked": false,
-   "last_seen": "2026-12-14",
+   "last_seen": "2026-12-16",
    "state": "open"
   },
   {
@@ -12335,7 +12335,7 @@
    "first_seen": "2026-12-09",
    "initial": false,
    "detail_checked": false,
-   "last_seen": "2026-12-14",
+   "last_seen": "2026-12-16",
    "state": "open"
   },
   {
@@ -12397,7 +12397,7 @@
    "first_seen": "2026-12-09",
    "initial": false,
    "detail_checked": false,
-   "last_seen": "2026-12-14",
+   "last_seen": "2026-12-16",
    "state": "open"
   },
   {
@@ -12424,7 +12424,7 @@
    "first_seen": "2026-12-09",
    "initial": false,
    "detail_checked": true,
-   "last_seen": "2026-12-14",
+   "last_seen": "2026-12-16",
    "state": "closed"
   },
   {
@@ -12486,7 +12486,7 @@
    "first_seen": "2026-12-09",
    "initial": false,
    "detail_checked": false,
-   "last_seen": "2026-12-14",
+   "last_seen": "2026-12-16",
    "state": "open"
   },
   {
@@ -12518,7 +12518,7 @@
    "first_seen": "2026-12-10",
    "initial": false,
    "detail_checked": false,
-   "last_seen": "2026-12-14",
+   "last_seen": "2026-12-16",
    "state": "open"
   },
   {
@@ -12557,7 +12557,7 @@
    "first_seen": "2026-12-10",
    "initial": false,
    "detail_checked": false,
-   "last_seen": "2026-12-14",
+   "last_seen": "2026-12-16",
    "state": "open"
   },
   {
@@ -12600,7 +12600,7 @@
    "first_seen": "2026-12-10",
    "initial": false,
    "detail_checked": false,
-   "last_seen": "2026-12-14",
+   "last_seen": "2026-12-16",
    "state": "open"
   },
   {
@@ -12631,7 +12631,7 @@
    "first_seen": "2026-12-10",
    "initial": false,
    "detail_checked": false,
-   "last_seen": "2026-12-14",
+   "last_seen": "2026-12-16",
    "state": "open"
   },
   {
@@ -12661,7 +12661,7 @@
    "first_seen": "2026-12-10",
    "initial": false,
    "detail_checked": false,
-   "last_seen": "2026-12-14",
+   "last_seen": "2026-12-16",
    "state": "open"
   },
   {
@@ -12691,7 +12691,7 @@
    "first_seen": "2026-12-10",
    "initial": false,
    "detail_checked": false,
-   "last_seen": "2026-12-14",
+   "last_seen": "2026-12-16",
    "state": "open"
   },
   {
@@ -12722,7 +12722,7 @@
    "first_seen": "2026-12-10",
    "initial": false,
    "detail_checked": false,
-   "last_seen": "2026-12-14",
+   "last_seen": "2026-12-16",
    "state": "open"
   },
   {
@@ -12752,7 +12752,7 @@
    "first_seen": "2026-12-10",
    "initial": false,
    "detail_checked": false,
-   "last_seen": "2026-12-14",
+   "last_seen": "2026-12-16",
    "state": "open"
   },
   {
@@ -12782,7 +12782,7 @@
    "first_seen": "2026-12-10",
    "initial": false,
    "detail_checked": false,
-   "last_seen": "2026-12-14",
+   "last_seen": "2026-12-16",
    "state": "open"
   },
   {
@@ -12812,7 +12812,7 @@
    "first_seen": "2026-12-10",
    "initial": false,
    "detail_checked": false,
-   "last_seen": "2026-12-14",
+   "last_seen": "2026-12-16",
    "state": "open"
   },
   {
@@ -12857,7 +12857,7 @@
    "deadline": "2026-12-14",
    "reward": null,
    "org": "시흥시",
-   "status_hint": "open",
+   "status_hint": "closed",
    "id": "ck-202612040031",
    "title": "2027 시흥시 제11기 청년정책위원회 신규위원 모집",
    "url": "https://www.contestkorea.com/sub/view.php?int_gbn=2&Txt_bcode=040610001&str_no=202612040031",
@@ -12872,8 +12872,8 @@
    "first_seen": "2026-12-10",
    "initial": false,
    "detail_checked": true,
-   "last_seen": "2026-12-14",
-   "state": "open"
+   "last_seen": "2026-12-16",
+   "state": "closed"
   },
   {
    "source": "위비티",
@@ -12881,7 +12881,7 @@
    "targets": [],
    "team": null,
    "start": null,
-   "deadline": "2026-12-31",
+   "deadline": "2027-01-01",
    "reward": null,
    "org": "제주특별자치도관광협회",
    "status_hint": "open",
@@ -12898,7 +12898,7 @@
    "first_seen": "2026-12-10",
    "initial": false,
    "detail_checked": false,
-   "last_seen": "2026-12-14",
+   "last_seen": "2026-12-16",
    "state": "open"
   },
   {
@@ -12929,7 +12929,7 @@
    "first_seen": "2026-12-10",
    "initial": false,
    "detail_checked": false,
-   "last_seen": "2026-12-14",
+   "last_seen": "2026-12-16",
    "state": "open"
   },
   {
@@ -12940,7 +12940,7 @@
    ],
    "team": null,
    "start": null,
-   "deadline": "2026-12-27",
+   "deadline": "2026-12-28",
    "reward": null,
    "org": "국민연금공단 국민연금연구원",
    "status_hint": "open",
@@ -12957,7 +12957,7 @@
    "first_seen": "2026-12-10",
    "initial": false,
    "detail_checked": false,
-   "last_seen": "2026-12-14",
+   "last_seen": "2026-12-16",
    "state": "open"
   },
   {
@@ -12988,7 +12988,7 @@
    "first_seen": "2026-12-11",
    "initial": false,
    "detail_checked": false,
-   "last_seen": "2026-12-14",
+   "last_seen": "2026-12-16",
    "state": "open"
   },
   {
@@ -13026,7 +13026,7 @@
    "first_seen": "2026-12-11",
    "initial": false,
    "detail_checked": false,
-   "last_seen": "2026-12-14",
+   "last_seen": "2026-12-16",
    "state": "open"
   },
   {
@@ -13088,7 +13088,7 @@
    "first_seen": "2026-12-11",
    "initial": false,
    "detail_checked": false,
-   "last_seen": "2026-12-14",
+   "last_seen": "2026-12-16",
    "state": "open"
   },
   {
@@ -13118,7 +13118,7 @@
    "first_seen": "2026-12-11",
    "initial": false,
    "detail_checked": false,
-   "last_seen": "2026-12-14",
+   "last_seen": "2026-12-16",
    "state": "open"
   },
   {
@@ -13181,7 +13181,7 @@
    "first_seen": "2026-12-11",
    "initial": false,
    "detail_checked": false,
-   "last_seen": "2026-12-14",
+   "last_seen": "2026-12-16",
    "state": "open"
   },
   {
@@ -13211,7 +13211,7 @@
    "first_seen": "2026-12-12",
    "initial": false,
    "detail_checked": false,
-   "last_seen": "2026-12-14",
+   "last_seen": "2026-12-16",
    "state": "open"
   },
   {
@@ -13242,7 +13242,7 @@
    "first_seen": "2026-12-12",
    "initial": false,
    "detail_checked": false,
-   "last_seen": "2026-12-14",
+   "last_seen": "2026-12-16",
    "state": "open"
   },
   {
@@ -13272,7 +13272,7 @@
    "first_seen": "2026-12-12",
    "initial": false,
    "detail_checked": false,
-   "last_seen": "2026-12-14",
+   "last_seen": "2026-12-16",
    "state": "open"
   },
   {
@@ -13302,7 +13302,7 @@
    "first_seen": "2026-12-14",
    "initial": false,
    "detail_checked": false,
-   "last_seen": "2026-12-14",
+   "last_seen": "2026-12-16",
    "state": "open"
   },
   {
@@ -13332,7 +13332,7 @@
    "first_seen": "2026-12-14",
    "initial": false,
    "detail_checked": false,
-   "last_seen": "2026-12-14",
+   "last_seen": "2026-12-16",
    "state": "open"
   },
   {
@@ -13392,7 +13392,7 @@
    "first_seen": "2026-12-14",
    "initial": false,
    "detail_checked": false,
-   "last_seen": "2026-12-14",
+   "last_seen": "2026-12-16",
    "state": "open"
   },
   {
@@ -13422,7 +13422,7 @@
    "first_seen": "2026-12-14",
    "initial": false,
    "detail_checked": false,
-   "last_seen": "2026-12-14",
+   "last_seen": "2026-12-16",
    "state": "open"
   },
   {
@@ -13452,7 +13452,7 @@
    "first_seen": "2026-12-14",
    "initial": false,
    "detail_checked": false,
-   "last_seen": "2026-12-14",
+   "last_seen": "2026-12-16",
    "state": "open"
   },
   {
@@ -13483,7 +13483,7 @@
    "first_seen": "2026-12-14",
    "initial": false,
    "detail_checked": false,
-   "last_seen": "2026-12-14",
+   "last_seen": "2026-12-16",
    "state": "open"
   },
   {
@@ -13512,10 +13512,16 @@
     "문화기획",
     "문화정책"
    ],
+   "also": [
+    {
+     "source": "위비티",
+     "url": "https://www.wevity.com/?c=find&s=1&gub=1&gbn=view&ix=112917"
+    }
+   ],
    "first_seen": "2026-12-14",
    "initial": false,
    "detail_checked": false,
-   "last_seen": "2026-12-14",
+   "last_seen": "2026-12-16",
    "state": "open"
   },
   {
@@ -13545,7 +13551,7 @@
    "first_seen": "2026-12-14",
    "initial": false,
    "detail_checked": false,
-   "last_seen": "2026-12-14",
+   "last_seen": "2026-12-16",
    "state": "open"
   },
   {
@@ -13575,7 +13581,7 @@
    "first_seen": "2026-12-14",
    "initial": false,
    "detail_checked": false,
-   "last_seen": "2026-12-14",
+   "last_seen": "2026-12-16",
    "state": "open"
   },
   {
@@ -13606,7 +13612,7 @@
    "first_seen": "2026-12-14",
    "initial": false,
    "detail_checked": false,
-   "last_seen": "2026-12-14",
+   "last_seen": "2026-12-16",
    "state": "open"
   },
   {
@@ -13638,7 +13644,7 @@
    "first_seen": "2026-12-14",
    "initial": false,
    "detail_checked": false,
-   "last_seen": "2026-12-14",
+   "last_seen": "2026-12-16",
    "state": "open"
   },
   {
@@ -13668,6 +13674,442 @@
    "initial": false,
    "detail_checked": false,
    "last_seen": "2026-12-14",
+   "state": "open"
+  },
+  {
+   "source": "링커리어",
+   "source_id": "linkareer",
+   "targets": [
+    "일반인"
+   ],
+   "team": "개인·팀",
+   "start": "2026-12-11",
+   "deadline": "2027-01-07",
+   "reward": "총 3,200만원",
+   "org": "(주)인공지능팩토리",
+   "status_hint": null,
+   "id": "linkareer-371415",
+   "title": "AI Co-Scientist Challenge Korea 2027 (AI 연구동료 경진대회)",
+   "url": "https://linkareer.com/activity/371415",
+   "org_type": "중소기업",
+   "form": "기획서",
+   "kind": "공모전",
+   "categories": "과학/공학 학술",
+   "interests": "과학/공학/기술/IT",
+   "parser": "linkareer",
+   "fields": [
+    "브랜드·마케팅"
+   ],
+   "also": [
+    {
+     "source": "링커리어",
+     "url": "https://linkareer.com/activity/370965"
+    }
+   ],
+   "first_seen": "2026-12-16",
+   "initial": false,
+   "detail_checked": false,
+   "last_seen": "2026-12-16",
+   "state": "open"
+  },
+  {
+   "source": "링커리어",
+   "source_id": "linkareer",
+   "targets": [
+    "대학생"
+   ],
+   "team": "팀",
+   "start": "2026-12-14",
+   "deadline": "2026-12-27",
+   "reward": null,
+   "org": "스마트크리에이터",
+   "status_hint": null,
+   "id": "linkareer-371391",
+   "title": "2026 JST공유대학(원) 드림업(Dream Up) 기업분석 & 창업아이디어 경진대회",
+   "url": "https://linkareer.com/activity/371391",
+   "org_type": "중소기업",
+   "form": "기획서",
+   "kind": "공모전",
+   "categories": "기획/아이디어 창업",
+   "interests": "교육 경영/컨설팅/마케팅",
+   "parser": "linkareer",
+   "fields": [
+    "브랜드·마케팅"
+   ],
+   "first_seen": "2026-12-16",
+   "initial": false,
+   "detail_checked": false,
+   "last_seen": "2026-12-16",
+   "state": "open"
+  },
+  {
+   "source": "링커리어",
+   "source_id": "linkareer",
+   "targets": [
+    "대학생"
+   ],
+   "team": null,
+   "start": "2026-11-09",
+   "deadline": "2026-12-31",
+   "reward": "총 170만원",
+   "org": "예원예술대학",
+   "status_hint": null,
+   "id": "linkareer-371377",
+   "title": "2026 예원예술대 인권 공모전",
+   "url": "https://linkareer.com/activity/371377",
+   "org_type": "기타",
+   "form": "결과물",
+   "kind": "공모전",
+   "categories": "캐릭터/만화/게임",
+   "interests": "디자인/사진/예술/영상",
+   "parser": "linkareer",
+   "fields": [
+    "문화기획"
+   ],
+   "first_seen": "2026-12-16",
+   "initial": false,
+   "detail_checked": false,
+   "last_seen": "2026-12-16",
+   "state": "open"
+  },
+  {
+   "source": "링커리어",
+   "source_id": "linkareer",
+   "targets": [
+    "일반인"
+   ],
+   "team": null,
+   "start": "2026-12-03",
+   "deadline": "2026-12-20",
+   "reward": null,
+   "org": "관악문화재단",
+   "status_hint": null,
+   "id": "linkareer-371329",
+   "title": "2027 관악아트홀 전시실 기획대관사업 공모",
+   "url": "https://linkareer.com/activity/371329",
+   "org_type": "비영리단체/협회/재단",
+   "form": null,
+   "kind": "공모전",
+   "categories": "건축/건설/인테리어",
+   "interests": "디자인/사진/예술/영상",
+   "parser": "linkareer",
+   "fields": [
+    "문화기획",
+    "문화정책"
+   ],
+   "first_seen": "2026-12-16",
+   "initial": false,
+   "detail_checked": false,
+   "last_seen": "2026-12-16",
+   "state": "open"
+  },
+  {
+   "source": "링커리어",
+   "source_id": "linkareer",
+   "targets": [
+    "일반인"
+   ],
+   "team": "팀",
+   "start": "2026-12-08",
+   "deadline": "2027-02-01",
+   "reward": "총 10,000만원",
+   "org": "대구광역시",
+   "status_hint": null,
+   "id": "linkareer-371254",
+   "title": "2027 대구핫페스티벌 퍼레이드 참가자 모집",
+   "url": "https://linkareer.com/activity/371254",
+   "org_type": "공공기관/공기업",
+   "form": "결과물",
+   "kind": "공모전",
+   "categories": "기타 디자인/순수미술/공예",
+   "interests": "행사/페스티벌",
+   "parser": "linkareer",
+   "fields": [
+    "문화기획"
+   ],
+   "first_seen": "2026-12-16",
+   "initial": false,
+   "detail_checked": false,
+   "last_seen": "2026-12-16",
+   "state": "open"
+  },
+  {
+   "source": "링커리어",
+   "source_id": "linkareer",
+   "targets": [
+    "대학생"
+   ],
+   "team": null,
+   "start": "2026-12-14",
+   "deadline": "2027-01-18",
+   "reward": "총 12,000만원",
+   "org": "재단법인 천만문화재단",
+   "status_hint": null,
+   "id": "linkareer-371158",
+   "title": "2027년 천만문화재단 CHUNMAN ART for YOUNG 공모",
+   "url": "https://linkareer.com/activity/371158",
+   "org_type": "비영리단체/협회/재단",
+   "form": "결과물",
+   "kind": "공모전",
+   "categories": "디자인/순수미술/공예",
+   "interests": "디자인/사진/예술/영상",
+   "parser": "linkareer",
+   "fields": [
+    "문화기획",
+    "문화정책"
+   ],
+   "first_seen": "2026-12-16",
+   "initial": false,
+   "detail_checked": false,
+   "last_seen": "2026-12-16",
+   "state": "open"
+  },
+  {
+   "source": "링커리어",
+   "source_id": "linkareer",
+   "targets": [
+    "대학생",
+    "일반인"
+   ],
+   "team": null,
+   "start": "2026-12-14",
+   "deadline": "2027-01-07",
+   "reward": null,
+   "org": "CICA Museum",
+   "status_hint": null,
+   "id": "linkareer-371146",
+   "title": "CICA 미술관 국제전 “Text-ure 2027” 공모",
+   "url": "https://linkareer.com/activity/371146",
+   "org_type": "중소기업",
+   "form": "결과물",
+   "kind": "공모전",
+   "categories": "디자인/순수미술/공예",
+   "interests": "디자인/사진/예술/영상",
+   "parser": "linkareer",
+   "fields": [
+    "문화기획",
+    "브랜드·마케팅"
+   ],
+   "first_seen": "2026-12-16",
+   "initial": false,
+   "detail_checked": false,
+   "last_seen": "2026-12-16",
+   "state": "open"
+  },
+  {
+   "source": "링커리어",
+   "source_id": "linkareer",
+   "targets": [
+    "대학생",
+    "청년"
+   ],
+   "team": "개인",
+   "start": "2026-12-15",
+   "deadline": "2026-12-27",
+   "reward": null,
+   "org": "(사)아시아교류협회",
+   "status_hint": null,
+   "id": "linkareer-371322",
+   "title": "[KT&G장학재단] 아시아 6개국 청년과 함께하는 6박 7일 ❄️ 글로벌 문화 리더십 프로그램 스텝 모집 (~12/27)",
+   "url": "https://linkareer.com/activity/371322",
+   "org_type": "비영리단체/협회/재단",
+   "form": "서포터즈",
+   "kind": "대외활동",
+   "categories": "서포터즈 봉사단-국내",
+   "interests": "문화/역사 사회공헌/교류",
+   "parser": "linkareer",
+   "fields": [
+    "문화기획"
+   ],
+   "first_seen": "2026-12-16",
+   "initial": false,
+   "detail_checked": false,
+   "last_seen": "2026-12-16",
+   "state": "open"
+  },
+  {
+   "source": "링커리어",
+   "source_id": "linkareer",
+   "targets": [
+    "일반인"
+   ],
+   "team": null,
+   "start": "2026-12-15",
+   "deadline": "2027-01-03",
+   "reward": null,
+   "org": "한중일3국협력사무국 (TCS)",
+   "status_hint": null,
+   "id": "linkareer-371317",
+   "title": "[한중일3국협력사무국][참가자 모집] 2027 한중일 STEM 혁신교류",
+   "url": "https://linkareer.com/activity/371317",
+   "org_type": "비영리단체/협회/재단",
+   "form": "대외활동",
+   "kind": "대외활동",
+   "categories": "강연 멘토링",
+   "interests": "과학/공학/기술/IT 창업/자기계발",
+   "parser": "linkareer",
+   "fields": [
+    "공공문제·정책제안"
+   ],
+   "first_seen": "2026-12-16",
+   "initial": false,
+   "detail_checked": false,
+   "last_seen": "2026-12-16",
+   "state": "open"
+  },
+  {
+   "source": "링커리어",
+   "source_id": "linkareer",
+   "targets": [
+    "일반인"
+   ],
+   "team": "개인",
+   "start": "2026-12-15",
+   "deadline": "2026-12-27",
+   "reward": null,
+   "org": "주식회사 리브위드",
+   "status_hint": null,
+   "id": "linkareer-371288",
+   "title": "수원시 STILL ME 스틸미 캠페인 서포터즈 모집",
+   "url": "https://linkareer.com/activity/371288",
+   "org_type": "중소기업",
+   "form": "서포터즈",
+   "kind": "대외활동",
+   "categories": "서포터즈 봉사단-국내",
+   "interests": "교육 사회공헌/교류",
+   "parser": "linkareer",
+   "fields": [
+    "브랜드·마케팅"
+   ],
+   "first_seen": "2026-12-16",
+   "initial": false,
+   "detail_checked": false,
+   "last_seen": "2026-12-16",
+   "state": "open"
+  },
+  {
+   "source": "링커리어",
+   "source_id": "linkareer",
+   "targets": [
+    "대학생",
+    "일반인"
+   ],
+   "team": "개인",
+   "start": "2026-12-14",
+   "deadline": "2026-12-21",
+   "reward": null,
+   "org": "롱메트라지필름",
+   "status_hint": null,
+   "id": "linkareer-371137",
+   "title": "제7회 고양무빙이미지페스티벌 서포터즈 모집",
+   "url": "https://linkareer.com/activity/371137",
+   "org_type": "중소기업",
+   "form": "서포터즈",
+   "kind": "대외활동",
+   "categories": "서포터즈",
+   "interests": "행사/페스티벌 콘텐츠",
+   "parser": "linkareer",
+   "fields": [
+    "문화기획"
+   ],
+   "also": [
+    {
+     "source": "위비티",
+     "url": "https://www.wevity.com/?c=find&s=1&gub=1&gbn=view&ix=112868"
+    }
+   ],
+   "first_seen": "2026-12-16",
+   "initial": false,
+   "detail_checked": false,
+   "last_seen": "2026-12-16",
+   "state": "open"
+  },
+  {
+   "source": "콘테스트코리아",
+   "source_id": "contestkorea",
+   "targets": [
+    "대학생",
+    "일반인",
+    "청소년"
+   ],
+   "team": null,
+   "start": "2026-12-07",
+   "deadline": "2026-12-20",
+   "reward": null,
+   "org": "청송군",
+   "status_hint": "open",
+   "id": "ck-202612080009",
+   "title": "2027 SNS 홍보단 온통청송 모집",
+   "url": "https://www.contestkorea.com/sub/view.php?int_gbn=2&Txt_bcode=040710001&str_no=202612080009",
+   "form": "서포터즈",
+   "categories": "기획 • 홍보 • 마케팅",
+   "kind": "대외활동",
+   "posted": "2026-12-08",
+   "parser": "contestkorea",
+   "fields": [
+    "브랜드·마케팅"
+   ],
+   "first_seen": "2026-12-16",
+   "initial": false,
+   "detail_checked": true,
+   "last_seen": "2026-12-16",
+   "state": "open"
+  },
+  {
+   "source": "위비티",
+   "source_id": "wevity",
+   "targets": [
+    "일반인"
+   ],
+   "team": null,
+   "start": null,
+   "deadline": "2026-12-22",
+   "reward": null,
+   "org": "(재)광주광역시경제진흥상생일자리재단",
+   "status_hint": "open",
+   "id": "wevity-112925",
+   "title": "양동시장 브랜드슬로건 공모전",
+   "url": "https://www.wevity.com/?c=find&s=1&gub=1&gbn=view&ix=112925",
+   "form": "아이디어 제안",
+   "categories": "네이밍/슬로건",
+   "kind": "공모전",
+   "parser": "wevity",
+   "fields": [
+    "브랜드·마케팅",
+    "공공문제·정책제안"
+   ],
+   "first_seen": "2026-12-16",
+   "initial": false,
+   "detail_checked": false,
+   "last_seen": "2026-12-16",
+   "state": "open"
+  },
+  {
+   "source": "위비티",
+   "source_id": "wevity",
+   "targets": [
+    "대학생"
+   ],
+   "team": null,
+   "start": null,
+   "deadline": "2027-01-04",
+   "reward": null,
+   "org": "한국환경공단",
+   "status_hint": "open",
+   "id": "wevity-112911",
+   "title": "제 16기 한국환경공단 대학생 기자단 푸루미(美) 모집",
+   "url": "https://www.wevity.com/?c=find&s=1&gub=1&gbn=view&ix=112911",
+   "form": "서포터즈",
+   "categories": "대외활동/서포터즈",
+   "kind": "대외활동",
+   "parser": "wevity",
+   "fields": [
+    "공공문제·정책제안"
+   ],
+   "first_seen": "2026-12-16",
+   "initial": false,
+   "detail_checked": false,
+   "last_seen": "2026-12-16",
    "state": "open"
   }
  ]
