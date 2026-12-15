@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-16T00:05+09:00",
+ "updated": "2026-12-16T01:13+09:00",
  "contests": [
   {
    "source": "링커리어",
@@ -13145,7 +13145,7 @@
    "first_seen": "2026-12-11",
    "initial": false,
    "detail_checked": true,
-   "last_seen": "2026-12-14",
+   "last_seen": "2026-12-16",
    "state": "open"
   },
   {
@@ -14029,8 +14029,7 @@
    "source_id": "contestkorea",
    "targets": [
     "대학생",
-    "일반인",
-    "청소년"
+    "일반인"
    ],
    "team": null,
    "start": "2026-12-07",
@@ -14105,6 +14104,35 @@
    "parser": "wevity",
    "fields": [
     "공공문제·정책제안"
+   ],
+   "first_seen": "2026-12-16",
+   "initial": false,
+   "detail_checked": false,
+   "last_seen": "2026-12-16",
+   "state": "open"
+  },
+  {
+   "source": "위비티",
+   "source_id": "wevity",
+   "targets": [
+    "일반인",
+    "대학생"
+   ],
+   "team": null,
+   "start": null,
+   "deadline": "2027-01-04",
+   "reward": null,
+   "org": "월드아트페스타",
+   "status_hint": "open",
+   "id": "wevity-112930",
+   "title": "World ARTFESTA 2027 아트링커 7기 모집",
+   "url": "https://www.wevity.com/?c=find&s=1&gub=1&gbn=view&ix=112930",
+   "form": "서포터즈",
+   "categories": "대외활동/서포터즈",
+   "kind": "대외활동",
+   "parser": "wevity",
+   "fields": [
+    "문화기획"
    ],
    "first_seen": "2026-12-16",
    "initial": false,
