@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-16T01:13+09:00",
+ "updated": "2026-12-16T18:18+09:00",
  "contests": [
   {
    "source": "링커리어",
@@ -6308,7 +6308,7 @@
    "targets": [],
    "team": null,
    "start": null,
-   "deadline": "2027-01-01",
+   "deadline": "2026-12-31",
    "reward": null,
    "org": "영남대학교 법학전문대학원",
    "status_hint": "open",
@@ -6507,7 +6507,7 @@
    ],
    "team": null,
    "start": null,
-   "deadline": "2026-12-21",
+   "deadline": "2026-12-20",
    "reward": null,
    "org": "세종사이버대학교 상담심리학부",
    "status_hint": "open",
@@ -6536,7 +6536,7 @@
    ],
    "team": null,
    "start": null,
-   "deadline": "2027-01-01",
+   "deadline": "2026-12-31",
    "reward": null,
    "org": "관악구장애인종합복지관",
    "status_hint": "open",
@@ -9349,7 +9349,7 @@
    ],
    "team": null,
    "start": null,
-   "deadline": "2027-03-01",
+   "deadline": "2027-02-28",
    "reward": null,
    "org": "B김준기문화재단",
    "status_hint": "open",
@@ -10420,7 +10420,7 @@
    ],
    "team": null,
    "start": null,
-   "deadline": "2026-12-17",
+   "deadline": "2026-12-16",
    "reward": null,
    "org": "경찰대학 치안정책연구소",
    "status_hint": "open",
@@ -10448,7 +10448,7 @@
    ],
    "team": null,
    "start": null,
-   "deadline": "2026-12-19",
+   "deadline": "2026-12-18",
    "reward": null,
    "org": "제주중앙여자중학교",
    "status_hint": "open",
@@ -10506,7 +10506,7 @@
    ],
    "team": null,
    "start": null,
-   "deadline": "2026-12-18",
+   "deadline": "2026-12-17",
    "reward": null,
    "org": "자양종합사회복지관",
    "status_hint": "open",
@@ -10935,7 +10935,7 @@
    "targets": [],
    "team": null,
    "start": null,
-   "deadline": "2026-12-25",
+   "deadline": "2026-12-24",
    "reward": null,
    "org": "사단법인 한국주거복지포럼",
    "status_hint": "open",
@@ -11298,7 +11298,7 @@
    "targets": [],
    "team": null,
    "start": null,
-   "deadline": "2027-01-01",
+   "deadline": "2026-12-31",
    "reward": null,
    "org": "커넥츠",
    "status_hint": "open",
@@ -12881,7 +12881,7 @@
    "targets": [],
    "team": null,
    "start": null,
-   "deadline": "2027-01-01",
+   "deadline": "2026-12-31",
    "reward": null,
    "org": "제주특별자치도관광협회",
    "status_hint": "open",
@@ -12940,7 +12940,7 @@
    ],
    "team": null,
    "start": null,
-   "deadline": "2026-12-28",
+   "deadline": "2026-12-27",
    "reward": null,
    "org": "국민연금공단 국민연금연구원",
    "status_hint": "open",
@@ -14128,6 +14128,439 @@
    "title": "World ARTFESTA 2027 아트링커 7기 모집",
    "url": "https://www.wevity.com/?c=find&s=1&gub=1&gbn=view&ix=112930",
    "form": "서포터즈",
+   "categories": "대외활동/서포터즈",
+   "kind": "대외활동",
+   "parser": "wevity",
+   "fields": [
+    "문화기획"
+   ],
+   "first_seen": "2026-12-16",
+   "initial": false,
+   "detail_checked": false,
+   "last_seen": "2026-12-16",
+   "state": "open"
+  },
+  {
+   "source": "링커리어",
+   "source_id": "linkareer",
+   "targets": [
+    "일반인"
+   ],
+   "team": null,
+   "start": "2026-12-16",
+   "deadline": "2026-12-21",
+   "reward": "총 20만원",
+   "org": "(재)광주광역시경제진흥상생일자리재단",
+   "status_hint": null,
+   "id": "linkareer-371671",
+   "title": "양동시장 브랜드슬로건 공모전",
+   "url": "https://linkareer.com/activity/371671",
+   "org_type": "비영리단체/협회/재단",
+   "form": "아이디어 제안",
+   "kind": "공모전",
+   "categories": "네이밍/슬로건",
+   "interests": "콘텐츠",
+   "parser": "linkareer",
+   "fields": [
+    "브랜드·마케팅",
+    "공공문제·정책제안"
+   ],
+   "also": [
+    {
+     "source": "위비티",
+     "url": "https://www.wevity.com/?c=find&s=1&gub=1&gbn=view&ix=112925"
+    }
+   ],
+   "first_seen": "2026-12-16",
+   "initial": false,
+   "detail_checked": false,
+   "last_seen": "2026-12-16",
+   "state": "open"
+  },
+  {
+   "source": "링커리어",
+   "source_id": "linkareer",
+   "targets": [
+    "일반인"
+   ],
+   "team": "개인",
+   "start": "2026-12-14",
+   "deadline": "2026-12-30",
+   "reward": null,
+   "org": "제주시교육지원청",
+   "status_hint": null,
+   "id": "linkareer-371579",
+   "title": "2028년 신설 공립 초등학교 교명 공모",
+   "url": "https://linkareer.com/activity/371579",
+   "org_type": "공공기관/공기업",
+   "form": "아이디어 제안",
+   "kind": "공모전",
+   "categories": "기획/아이디어",
+   "interests": "기타",
+   "parser": "linkareer",
+   "fields": [
+    "공공문제·정책제안"
+   ],
+   "first_seen": "2026-12-16",
+   "initial": false,
+   "detail_checked": false,
+   "last_seen": "2026-12-16",
+   "state": "open"
+  },
+  {
+   "source": "링커리어",
+   "source_id": "linkareer",
+   "targets": [
+    "대학생",
+    "일반인"
+   ],
+   "team": "개인·팀",
+   "start": "2026-12-01",
+   "deadline": "2027-02-04",
+   "reward": "총 2,100만원",
+   "org": "한솔제지",
+   "status_hint": null,
+   "id": "linkareer-371578",
+   "title": "한솔제지 제9회 인스퍼어워드(9th INSPER Awards)",
+   "url": "https://linkareer.com/activity/371578",
+   "org_type": "대기업",
+   "form": "결과물",
+   "kind": "공모전",
+   "categories": "디자인/순수미술/공예 기획/아이디어",
+   "interests": "디자인/사진/예술/영상 기타",
+   "parser": "linkareer",
+   "fields": [
+    "문화기획"
+   ],
+   "also": [
+    {
+     "source": "링커리어",
+     "url": "https://linkareer.com/activity/371446"
+    }
+   ],
+   "first_seen": "2026-12-16",
+   "initial": false,
+   "detail_checked": false,
+   "last_seen": "2026-12-16",
+   "state": "open"
+  },
+  {
+   "source": "링커리어",
+   "source_id": "linkareer",
+   "targets": [
+    "일반인"
+   ],
+   "team": null,
+   "start": "2026-12-15",
+   "deadline": "2026-12-26",
+   "reward": null,
+   "org": "서울시립영등포장애인복지관",
+   "status_hint": null,
+   "id": "linkareer-371576",
+   "title": "[서울시립영등포장애인복지관] 2026년 지역주민과 함께하는 제4회 힐링포스팅",
+   "url": "https://linkareer.com/activity/371576",
+   "org_type": "공공기관/공기업",
+   "form": "아이디어 제안",
+   "kind": "공모전",
+   "categories": "기획/아이디어",
+   "interests": "기타",
+   "parser": "linkareer",
+   "fields": [
+    "공공문제·정책제안"
+   ],
+   "first_seen": "2026-12-16",
+   "initial": false,
+   "detail_checked": false,
+   "last_seen": "2026-12-16",
+   "state": "open"
+  },
+  {
+   "source": "링커리어",
+   "source_id": "linkareer",
+   "targets": [
+    "일반인"
+   ],
+   "team": null,
+   "start": "2026-12-15",
+   "deadline": "2027-01-10",
+   "reward": "총 7만원",
+   "org": "프랙탈 인터랙트",
+   "status_hint": null,
+   "id": "linkareer-371504",
+   "title": "모찌가드 제1회 전국 딴짓 변명대회",
+   "url": "https://linkareer.com/activity/371504",
+   "org_type": "중소기업",
+   "form": "결과물",
+   "kind": "공모전",
+   "categories": "기획/아이디어 사진/영상/UCC",
+   "interests": "디자인/사진/예술/영상 콘텐츠",
+   "parser": "linkareer",
+   "fields": [
+    "문화기획"
+   ],
+   "first_seen": "2026-12-16",
+   "initial": false,
+   "detail_checked": false,
+   "last_seen": "2026-12-16",
+   "state": "open"
+  },
+  {
+   "source": "링커리어",
+   "source_id": "linkareer",
+   "targets": [
+    "일반인"
+   ],
+   "team": null,
+   "start": "2026-11-30",
+   "deadline": "2026-12-31",
+   "reward": null,
+   "org": "연플",
+   "status_hint": null,
+   "id": "linkareer-371705",
+   "title": "기말 끝! 겨울방학 10일, 마케팅 첫 스펙 만들기 (하루 1시간)",
+   "url": "https://linkareer.com/activity/371705",
+   "org_type": "중소기업",
+   "form": "대외활동",
+   "kind": "대외활동",
+   "categories": "마케터 강연",
+   "interests": "교육 경영/컨설팅/마케팅",
+   "parser": "linkareer",
+   "fields": [
+    "브랜드·마케팅"
+   ],
+   "first_seen": "2026-12-16",
+   "initial": false,
+   "detail_checked": false,
+   "last_seen": "2026-12-16",
+   "state": "open"
+  },
+  {
+   "source": "링커리어",
+   "source_id": "linkareer",
+   "targets": [
+    "대학생"
+   ],
+   "team": "개인",
+   "start": "2026-12-15",
+   "deadline": "2027-01-03",
+   "reward": null,
+   "org": "한국환경공단",
+   "status_hint": null,
+   "id": "linkareer-371622",
+   "title": "[한국환경공단] 제 16기 한국환경공단 대학생 기자단 푸루미(美) 모집",
+   "url": "https://linkareer.com/activity/371622",
+   "org_type": "공공기관/공기업",
+   "form": "서포터즈",
+   "kind": "대외활동",
+   "categories": "서포터즈 기타",
+   "interests": "언론/미디어 환경/에너지",
+   "parser": "linkareer",
+   "fields": [
+    "공공문제·정책제안"
+   ],
+   "also": [
+    {
+     "source": "위비티",
+     "url": "https://www.wevity.com/?c=find&s=1&gub=1&gbn=view&ix=112911"
+    }
+   ],
+   "first_seen": "2026-12-16",
+   "initial": false,
+   "detail_checked": false,
+   "last_seen": "2026-12-16",
+   "state": "open"
+  },
+  {
+   "source": "링커리어",
+   "source_id": "linkareer",
+   "targets": [
+    "대학생",
+    "일반인"
+   ],
+   "team": null,
+   "start": "2026-12-14",
+   "deadline": "2027-01-17",
+   "reward": null,
+   "org": "비커넥트랩",
+   "status_hint": null,
+   "id": "linkareer-371604",
+   "title": "아웃바운더 로컬턴 IN 김천 | 로컬 스몰 브랜드 기획부터 현장 실증까지",
+   "url": "https://linkareer.com/activity/371604",
+   "org_type": "스타트업",
+   "form": "대외활동",
+   "kind": "대외활동",
+   "categories": "기타",
+   "interests": "교육 경영/컨설팅/마케팅",
+   "parser": "linkareer",
+   "fields": [
+    "문화기획",
+    "브랜드·마케팅"
+   ],
+   "first_seen": "2026-12-16",
+   "initial": false,
+   "detail_checked": false,
+   "last_seen": "2026-12-16",
+   "state": "open"
+  },
+  {
+   "source": "링커리어",
+   "source_id": "linkareer",
+   "targets": [
+    "대학생"
+   ],
+   "team": "개인",
+   "start": "2026-12-15",
+   "deadline": "2027-01-12",
+   "reward": null,
+   "org": "한국PR협회",
+   "status_hint": null,
+   "id": "linkareer-371596",
+   "title": "[한국PR협회] 2027 한국PR협회 대학생PR위원회 5기 모집",
+   "url": "https://linkareer.com/activity/371596",
+   "org_type": "비영리단체/협회/재단",
+   "form": "서포터즈",
+   "kind": "대외활동",
+   "categories": "서포터즈 멘토링",
+   "interests": "언론/미디어 경영/컨설팅/마케팅",
+   "parser": "linkareer",
+   "fields": [
+    "브랜드·마케팅"
+   ],
+   "first_seen": "2026-12-16",
+   "initial": false,
+   "detail_checked": false,
+   "last_seen": "2026-12-16",
+   "state": "open"
+  },
+  {
+   "source": "링커리어",
+   "source_id": "linkareer",
+   "targets": [
+    "대학생",
+    "일반인"
+   ],
+   "team": "개인",
+   "start": "2026-12-15",
+   "deadline": "2027-01-03",
+   "reward": null,
+   "org": "ARTFESTA",
+   "status_hint": null,
+   "id": "linkareer-371593",
+   "title": "[ARTFESTA] World ARTFESTA 2027 아트링커 7기 모집",
+   "url": "https://linkareer.com/activity/371593",
+   "org_type": "기타",
+   "form": "서포터즈",
+   "kind": "대외활동",
+   "categories": "서포터즈 기타",
+   "interests": "행사/페스티벌 디자인/사진/예술/영상",
+   "parser": "linkareer",
+   "fields": [
+    "문화기획"
+   ],
+   "also": [
+    {
+     "source": "위비티",
+     "url": "https://www.wevity.com/?c=find&s=1&gub=1&gbn=view&ix=112930"
+    }
+   ],
+   "first_seen": "2026-12-16",
+   "initial": false,
+   "detail_checked": false,
+   "last_seen": "2026-12-16",
+   "state": "open"
+  },
+  {
+   "source": "링커리어",
+   "source_id": "linkareer",
+   "targets": [
+    "대학생",
+    "일반인"
+   ],
+   "team": "개인",
+   "start": "2026-12-04",
+   "deadline": "2026-12-30",
+   "reward": null,
+   "org": "굿네이버스 경기2사업본부",
+   "status_hint": null,
+   "id": "linkareer-371550",
+   "title": "[굿네이버스] 2027년 콘텐츠 설계 스펙의 시작ㅣ 사회문제해결 서포터즈 모집",
+   "url": "https://linkareer.com/activity/371550",
+   "org_type": "비영리단체/협회/재단",
+   "form": "서포터즈",
+   "kind": "대외활동",
+   "categories": "서포터즈 마케터",
+   "interests": "교육 경영/컨설팅/마케팅",
+   "parser": "linkareer",
+   "fields": [
+    "문화기획",
+    "공공문제·정책제안"
+   ],
+   "also": [
+    {
+     "source": "링커리어",
+     "url": "https://linkareer.com/activity/370726"
+    }
+   ],
+   "first_seen": "2026-12-16",
+   "initial": false,
+   "detail_checked": false,
+   "last_seen": "2026-12-16",
+   "state": "open"
+  },
+  {
+   "source": "링커리어",
+   "source_id": "linkareer",
+   "targets": [
+    "대학생",
+    "일반인"
+   ],
+   "team": "개인",
+   "start": "2026-12-16",
+   "deadline": "2026-12-27",
+   "reward": null,
+   "org": "주식회사 사야컴퍼니",
+   "status_hint": null,
+   "id": "linkareer-371545",
+   "title": "[사야컴퍼니] <우피치미술관 특별전> 서포터즈 모집",
+   "url": "https://linkareer.com/activity/371545",
+   "org_type": "중소기업",
+   "form": "서포터즈",
+   "kind": "대외활동",
+   "categories": "서포터즈",
+   "interests": "경영/컨설팅/마케팅 콘텐츠",
+   "parser": "linkareer",
+   "fields": [
+    "문화기획"
+   ],
+   "also": [
+    {
+     "source": "콘테스트코리아",
+     "url": "https://www.contestkorea.com/sub/view.php?int_gbn=2&Txt_bcode=040110001&str_no=202612160002"
+    }
+   ],
+   "first_seen": "2026-12-16",
+   "initial": false,
+   "detail_checked": false,
+   "last_seen": "2026-12-16",
+   "state": "open"
+  },
+  {
+   "source": "위비티",
+   "source_id": "wevity",
+   "targets": [
+    "일반인",
+    "대학생"
+   ],
+   "team": null,
+   "start": null,
+   "deadline": "2027-01-08",
+   "reward": null,
+   "org": "대구광역시",
+   "status_hint": "open",
+   "id": "wevity-112937",
+   "title": "2027 대구핫페스티벌 시민기획단 핫메이커스 모집",
+   "url": "https://www.wevity.com/?c=find&s=1&gub=1&gbn=view&ix=112937",
+   "form": "대외활동",
    "categories": "대외활동/서포터즈",
    "kind": "대외활동",
    "parser": "wevity",
