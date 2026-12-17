@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-17T10:34+09:00",
+ "updated": "2026-12-17T11:47+09:00",
  "contests": [
   {
    "source": "링커리어",
@@ -14730,6 +14730,38 @@
    "fields": [
     "문화기획",
     "브랜드·마케팅",
+    "공공문제·정책제안"
+   ],
+   "first_seen": "2026-12-17",
+   "initial": false,
+   "detail_checked": false,
+   "last_seen": "2026-12-17",
+   "state": "open"
+  },
+  {
+   "source": "링커리어",
+   "source_id": "linkareer",
+   "targets": [
+    "대학생",
+    "일반인",
+    "청년"
+   ],
+   "team": null,
+   "start": "2026-12-02",
+   "deadline": "2026-12-27",
+   "reward": null,
+   "org": "청년참여연대",
+   "status_hint": null,
+   "id": "linkareer-371827",
+   "title": "[청년참여연대] 청년공익활동가학교 31기 모집",
+   "url": "https://linkareer.com/activity/371827",
+   "org_type": "비영리단체/협회/재단",
+   "form": "대외활동",
+   "kind": "대외활동",
+   "categories": "기타",
+   "interests": "정치/사회/법률 사회공헌/교류",
+   "parser": "linkareer",
+   "fields": [
     "공공문제·정책제안"
    ],
    "first_seen": "2026-12-17",
