@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-18T08:48+09:00",
+ "updated": "2026-12-18T10:44+09:00",
  "contests": [
   {
    "source": "링커리어",
@@ -15023,6 +15023,38 @@
    "first_seen": "2026-12-18",
    "initial": false,
    "detail_checked": false,
+   "last_seen": "2026-12-18",
+   "state": "open"
+  },
+  {
+   "source": "콘테스트코리아",
+   "source_id": "contestkorea",
+   "targets": [
+    "대학생",
+    "일반인",
+    "청년",
+    "청소년"
+   ],
+   "team": null,
+   "start": "2026-12-09",
+   "deadline": "2026-12-22",
+   "reward": null,
+   "org": "시흥시",
+   "status_hint": "open",
+   "id": "ck-202612110014",
+   "title": "2027년 시흥시 청년정책 서포터즈 시흥어스 모집",
+   "url": "https://www.contestkorea.com/sub/view.php?int_gbn=2&Txt_bcode=040110001&str_no=202612110014",
+   "form": "서포터즈",
+   "categories": "서포터즈 • 기자단",
+   "kind": "대외활동",
+   "posted": "2026-12-11",
+   "parser": "contestkorea",
+   "fields": [
+    "공공문제·정책제안"
+   ],
+   "first_seen": "2026-12-18",
+   "initial": false,
+   "detail_checked": true,
    "last_seen": "2026-12-18",
    "state": "open"
   }
