@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-23T09:41+09:00",
+ "updated": "2026-12-23T11:54+09:00",
  "contests": [
   {
    "source": "링커리어",
@@ -16283,8 +16283,7 @@
    "source_id": "contestkorea",
    "targets": [
     "대학생",
-    "일반인",
-    "청소년"
+    "일반인"
    ],
    "team": null,
    "start": "2026-12-19",
@@ -16306,6 +16305,104 @@
    "first_seen": "2026-12-23",
    "initial": false,
    "detail_checked": true,
+   "last_seen": "2026-12-23",
+   "state": "open"
+  },
+  {
+   "source": "링커리어",
+   "source_id": "linkareer",
+   "targets": [
+    "대학생",
+    "일반인"
+   ],
+   "team": null,
+   "start": "2026-12-21",
+   "deadline": "2027-01-08",
+   "reward": "총 50만원",
+   "org": "시흥시",
+   "status_hint": null,
+   "id": "linkareer-373090",
+   "title": "[시흥시] 2027년 봄편 「쓰담글판」 문안 공모",
+   "url": "https://linkareer.com/activity/373090",
+   "org_type": "공공기관/공기업",
+   "form": "아이디어 제안",
+   "kind": "공모전",
+   "categories": "네이밍/슬로건 문학/시나리오",
+   "interests": "기타",
+   "parser": "linkareer",
+   "fields": [
+    "공공문제·정책제안"
+   ],
+   "first_seen": "2026-12-23",
+   "initial": false,
+   "detail_checked": false,
+   "last_seen": "2026-12-23",
+   "state": "open"
+  },
+  {
+   "source": "링커리어",
+   "source_id": "linkareer",
+   "targets": [
+    "대학생",
+    "일반인"
+   ],
+   "team": null,
+   "start": "2027-01-04",
+   "deadline": "2027-01-24",
+   "reward": null,
+   "org": "케이베스트투어",
+   "status_hint": null,
+   "id": "linkareer-373065",
+   "title": "[데뷔캔버스] 2027년 1기 신인 작가 25명 모집",
+   "url": "https://linkareer.com/activity/373065",
+   "org_type": "중소기업",
+   "form": "결과물",
+   "kind": "공모전",
+   "categories": "디자인/순수미술/공예",
+   "interests": "디자인/사진/예술/영상",
+   "parser": "linkareer",
+   "fields": [
+    "문화기획"
+   ],
+   "first_seen": "2026-12-23",
+   "initial": false,
+   "detail_checked": false,
+   "last_seen": "2026-12-23",
+   "state": "upcoming"
+  },
+  {
+   "source": "링커리어",
+   "source_id": "linkareer",
+   "targets": [
+    "대학생"
+   ],
+   "team": "팀",
+   "start": "2026-12-23",
+   "deadline": "2027-01-08",
+   "reward": null,
+   "org": "서울특별시치과의사회",
+   "status_hint": null,
+   "id": "linkareer-373036",
+   "title": "서울특별시 치과의사회 대학생 홍보단 \"설덴프(서울덴탈프렌즈)\" 4기 모집",
+   "url": "https://linkareer.com/activity/373036",
+   "org_type": "비영리단체/협회/재단",
+   "form": "서포터즈",
+   "kind": "대외활동",
+   "categories": "기자단 서포터즈",
+   "interests": "의료/보건 콘텐츠",
+   "parser": "linkareer",
+   "fields": [
+    "브랜드·마케팅"
+   ],
+   "also": [
+    {
+     "source": "콘테스트코리아",
+     "url": "https://www.contestkorea.com/sub/view.php?int_gbn=2&Txt_bcode=040110001&str_no=202612230003"
+    }
+   ],
+   "first_seen": "2026-12-23",
+   "initial": false,
+   "detail_checked": false,
    "last_seen": "2026-12-23",
    "state": "open"
   }
