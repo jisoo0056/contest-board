@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-24T09:43+09:00",
+ "updated": "2026-12-24T11:55+09:00",
  "contests": [
   {
    "source": "링커리어",
@@ -13138,7 +13138,7 @@
    "first_seen": "2026-12-11",
    "initial": false,
    "detail_checked": true,
-   "last_seen": "2026-12-23",
+   "last_seen": "2026-12-24",
    "state": "open"
   },
   {
@@ -16619,6 +16619,36 @@
    "parser": "wevity",
    "fields": [
     "공공문제·정책제안"
+   ],
+   "first_seen": "2026-12-24",
+   "initial": false,
+   "detail_checked": false,
+   "last_seen": "2026-12-24",
+   "state": "open"
+  },
+  {
+   "source": "링커리어",
+   "source_id": "linkareer",
+   "targets": [
+    "대학생"
+   ],
+   "team": null,
+   "start": "2026-12-22",
+   "deadline": "2027-01-10",
+   "reward": "총 450만원",
+   "org": "makeitall",
+   "status_hint": null,
+   "id": "linkareer-373390",
+   "title": "NEXT PRODUCT : 피지컬 AI 메이커톤",
+   "url": "https://linkareer.com/activity/373390",
+   "org_type": "중소기업",
+   "form": "아이디어 제안",
+   "kind": "공모전",
+   "categories": "기획/아이디어 과학/공학",
+   "interests": "과학/공학/기술/IT 창업/자기계발",
+   "parser": "linkareer",
+   "fields": [
+    "브랜드·마케팅"
    ],
    "first_seen": "2026-12-24",
    "initial": false,
