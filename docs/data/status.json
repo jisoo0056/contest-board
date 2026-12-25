@@ -1,9 +1,9 @@
 {
- "updated": "2026-12-25T09:38+09:00",
+ "updated": "2026-12-25T11:45+09:00",
  "sources": {
   "linkareer": {
    "ok": true,
-   "count": 852
+   "count": 851
   },
   "contestkorea": {
    "ok": true,
@@ -14,8 +14,8 @@
    "count": 328
   },
   "mcst": {
-   "ok": true,
-   "count": 1
+   "ok": false,
+   "error": "ConnectTimeout: HTTPSConnectionPool(host='www.mcst.go.kr', port=443): Max retries exceeded with url: /kor/s_notice/notice/noticeList.jsp (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.mcst.go.kr', port=443"
   },
   "kocca": {
    "ok": true,

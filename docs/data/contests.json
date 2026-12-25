@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-25T09:38+09:00",
+ "updated": "2026-12-25T11:45+09:00",
  "contests": [
   {
    "source": "링커리어",
@@ -16831,8 +16831,7 @@
    "source_id": "contestkorea",
    "targets": [
     "대학생",
-    "일반인",
-    "청소년"
+    "일반인"
    ],
    "team": null,
    "start": "2026-12-14",
