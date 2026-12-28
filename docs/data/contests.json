@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-28T09:11+09:00",
+ "updated": "2026-12-28T11:22+09:00",
  "contests": [
   {
    "source": "링커리어",
@@ -17040,6 +17040,37 @@
      "source": "콘테스트코리아",
      "url": "https://www.contestkorea.com/sub/view.php?int_gbn=1&Txt_bcode=031410001&str_no=202611250027"
     }
+   ],
+   "first_seen": "2026-12-28",
+   "initial": false,
+   "detail_checked": false,
+   "last_seen": "2026-12-28",
+   "state": "open"
+  },
+  {
+   "source": "링커리어",
+   "source_id": "linkareer",
+   "targets": [
+    "일반인"
+   ],
+   "team": null,
+   "start": "2026-12-23",
+   "deadline": "2027-01-07",
+   "reward": null,
+   "org": "오픈놀",
+   "status_hint": null,
+   "id": "linkareer-373818",
+   "title": "[~1/7] 최애 브랜드로 시작하는 겨울방학 10일 콘텐츠 마케팅 챌린지!",
+   "url": "https://linkareer.com/activity/373818",
+   "org_type": "중소기업",
+   "form": "대외활동",
+   "kind": "대외활동",
+   "categories": "멘토링 기타",
+   "interests": "경영/컨설팅/마케팅 콘텐츠",
+   "parser": "linkareer",
+   "fields": [
+    "문화기획",
+    "브랜드·마케팅"
    ],
    "first_seen": "2026-12-28",
    "initial": false,
