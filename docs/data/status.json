@@ -1,9 +1,9 @@
 {
- "updated": "2027-01-01T12:12+09:00",
+ "updated": "2027-01-02T10:32+09:00",
  "sources": {
   "linkareer": {
    "ok": true,
-   "count": 715
+   "count": 708
   },
   "contestkorea": {
    "ok": true,
@@ -11,7 +11,7 @@
   },
   "wevity": {
    "ok": true,
-   "count": 330
+   "count": 331
   },
   "mcst": {
    "ok": true,
